@@ -52,14 +52,32 @@ def find_article_image(article_url):
         "Accept": "text/html,application/xhtml+xml"
     })
     try:
-        with urllib.request.urlopen(request, timeout=8) as response:
+        with urllib.request.urlopen(request, timeout=12) as response:
+            # Google News can return its own generic preview page. Only accept
+            # metadata after the redirect reaches the actual publisher domain.
+            final_url = response.geturl()
+            final_host = (urlparse(final_url).hostname or "").lower()
+            if (final_host == "news.google.com" or final_host.endswith(".google.com")
+                    or final_host.endswith(".googleusercontent.com")
+                    or final_host.endswith(".gstatic.com")):
+                print(f"Link ainda está no Google News; sem imagem editorial: {article_url}")
+                return None
             content_type = response.headers.get("Content-Type", "").lower()
             if "text/html" not in content_type:
                 return None
-            html = response.read(700_000).decode("utf-8", errors="replace")
+            html = response.read(900_000).decode("utf-8", errors="replace")
         parser = ImageMetaParser()
         parser.feed(html)
-        return parser.image
+        image_url = parser.image
+        if not image_url:
+            return None
+        image_host = (urlparse(image_url).hostname or "").lower()
+        if (not image_host or image_host == "google.com"
+                or image_host.endswith(".google.com")
+                or image_host.endswith(".googleusercontent.com")
+                or image_host.endswith(".gstatic.com")):
+            return None
+        return image_url
     except Exception as exc:
         print(f"Imagem indisponível para {article_url}: {type(exc).__name__}")
         return None
@@ -112,7 +130,9 @@ def main():
             if not generated:
                 print("Ignorada por falta de dados suficientes: " + item.get("title", ""))
                 continue
-            image_url = item.get("image_url")
+            # RSS image fields are frequently empty. Resolve the Google News
+            # redirect and inspect only the publisher's social-preview metadata.
+            image_url = item.get("image_url") or find_article_image(item["url"])
             new_article = {
                 "id": item["url"], "game": item.get("game", "E-sports"),
                 "title": generated["title"].strip(), "excerpt": generated["excerpt"].strip(),
@@ -128,19 +148,21 @@ def main():
             added += 1
         except Exception as exc:
             print(f"Falha ao gerar '{item.get('title', '')}': {type(exc).__name__}: {exc}")
-    # Replace old generic Google News preview URLs with article-specific RSS images.
-    feed_by_url = {x.get("url"): x for x in feed.get("items", []) if x.get("url")}
-    used_images = set()
+    # Backfill images for existing articles too. Accept only publisher-hosted
+    # social-preview metadata; never reuse generic Google News preview images.
     for article in articles:
-        source_item = feed_by_url.get(article.get("source_url"))
-        candidate = source_item.get("image_url") if source_item else None
-        if candidate and candidate not in used_images:
-            article["image_url"] = candidate
-            article["image_credit"] = article.get("source", "Fonte original")
-            used_images.add(candidate)
-        else:
+        current = article.get("image_url")
+        current_host = (urlparse(current).hostname or "").lower() if current else ""
+        if (not current or current_host == "google.com"
+                or current_host.endswith(".google.com")
+                or current_host.endswith(".googleusercontent.com")
+                or current_host.endswith(".gstatic.com")):
             article.pop("image_url", None)
             article.pop("image_credit", None)
+            image_url = find_article_image(article.get("source_url"))
+            if image_url:
+                article["image_url"] = image_url
+                article["image_credit"] = article.get("source", "Fonte original")
 
     articles = articles[:300]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
