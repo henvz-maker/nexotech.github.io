@@ -44,12 +44,20 @@ function render(){
 }
 async function load(){
  try{
-  const response=await fetch(FEED_URL+'?t='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw new Error('Feed ainda não publicado');
-  const data=await response.json();allItems=Array.isArray(data.items)?data.items:[];
-  status.textContent='Atualizado em '+(data.updated_at?new Date(data.updated_at).toLocaleString('pt-BR'):'aguardando primeira coleta')+' · '+allItems.length+' manchetes encontradas. As matérias são publicadas pelos veículos originais.';
+  const articleResponse=await fetch('./data/esports-articles.json?t='+Date.now(),{cache:'no-store'});
+  let articleData={articles:[]};
+  if(articleResponse.ok)articleData=await articleResponse.json();
+  if(Array.isArray(articleData.articles)&&articleData.articles.length){
+   allItems=articleData.articles.map(a=>({game:a.game,title:a.title,summary:a.excerpt,source:a.source,url:a.source_url,published_at:a.published_at||a.generated_at}));
+   status.textContent='Matérias produzidas com apoio de IA · '+allItems.length+' publicações. Consulte a fonte original em cada matéria.';
+  }else{
+   const response=await fetch(FEED_URL+'?t='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('Feed ainda não publicado');
+   const data=await response.json();allItems=Array.isArray(data.items)?data.items:[];
+   status.textContent='Manchetes coletadas · '+allItems.length+' itens. As matérias completas aparecerão após o processamento pela IA.';
+  }
   render();
- }catch(e){status.textContent='O feed ainda está aguardando a primeira execução da coleta automática.';news.innerHTML='<div class="empty">A estrutura está pronta. Assim que o GitHub Actions executar o coletor, as manchetes aparecerão aqui.</div>';render();}
+ }catch(e){status.textContent='O feed ainda está aguardando a primeira execução da coleta automática.';news.innerHTML='<div class="empty">A estrutura está pronta. Assim que o GitHub Actions executar o coletor, as notícias aparecerão aqui.</div>';render();}
 }
 load();setInterval(load,5*60*1000);
 </script>
