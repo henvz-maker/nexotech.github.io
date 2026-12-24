@@ -1,0 +1,38 @@
+name: Atualizar notícias de E-sports
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: esports-news-feed
+  cancel-in-progress: true
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Coletar manchetes públicas
+        run: python scripts/collect_esports_news.py
+      - name: Salvar feed atualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/esports-news.json
+          if git diff --cached --quiet; then
+            echo "Nenhuma alteração no feed."
+          else
+            git commit -m "Atualiza feed de notícias de E-sports"
+            git push
+          fi
