@@ -223,6 +223,74 @@ def find_commons_image(article):
     return None
 
 
+
+def find_openverse_image(article):
+    """Find a relevant image with a reusable CC/PD license via Openverse."""
+    game = str(article.get("game") or "").strip()
+    terms = {
+        "CS2": ["Counter-Strike 2 esports", "Counter-Strike Global Offensive gameplay"],
+        "Counter-Strike 2": ["Counter-Strike 2 esports", "Counter-Strike Global Offensive gameplay"],
+        "League of Legends": ["League of Legends esports", "League of Legends gameplay"],
+        "Valorant": ["Valorant esports", "Valorant gameplay"],
+        "Dota 2": ["Dota 2 esports", "Dota 2 gameplay"],
+        "Rainbow Six Siege": ["Rainbow Six Siege esports", "Rainbow Six Siege gameplay"],
+    }
+    searches = next((v for k, v in terms.items() if k.lower() in game.lower()),
+                    [f"{game} esports", f"{game} video game"])
+    user_agent = "NEXO-TECH-NewsBot/1.0 (openly licensed news images)"
+    for search_term in searches:
+        params = urllib.parse.urlencode({
+            "q": search_term,
+            "license": "by,by-sa,cc0,pdm",
+            "mature": "false",
+            "page_size": 10,
+            "aspect_ratio": "wide",
+            "extension": "jpg,jpeg,png,webp",
+        })
+        request = urllib.request.Request(
+            "https://api.openverse.org/v1/images/?" + params,
+            headers={"User-Agent": user_agent, "Accept": "application/json"}
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=20) as response:
+                data = json.loads(response.read().decode("utf-8"))
+            for result in data.get("results", []):
+                image_url = result.get("url") or result.get("thumbnail")
+                parsed = urlparse(image_url or "")
+                filetype = str(result.get("filetype") or "").lower()
+                if (parsed.scheme != "https" or not parsed.hostname
+                        or not (filetype.startswith("image/") or
+                                parsed.path.lower().endswith((".jpg", ".jpeg", ".png", ".webp")))):
+                    continue
+                license_slug = str(result.get("license") or "").lower()
+                if license_slug not in ("by", "by-sa", "cc0", "pdm"):
+                    continue
+                license_version = str(result.get("license_version") or "").strip()
+                license_label = {
+                    "by": "CC BY", "by-sa": "CC BY-SA",
+                    "cc0": "CC0", "pdm": "Public Domain Mark"
+                }.get(license_slug, license_slug)
+                if license_version:
+                    license_label += " " + license_version
+                creator = clean_metadata(result.get("creator") or "")
+                title = clean_metadata(result.get("title") or "")
+                credit = creator or "Autor não identificado"
+                landing = result.get("foreign_landing_url") or result.get("detail_url")
+                return {
+                    "image_url": image_url,
+                    "image_credit": f"{title + ' — ' if title else ''}{credit} — {license_label} (Openverse)",
+                    "image_origin": "Openverse",
+                    "image_license": license_label,
+                    "image_license_url": result.get("license_url"),
+                    "image_page": landing,
+                    "image_creator_url": result.get("creator_url"),
+                }
+        except Exception as exc:
+            print(f"Busca de imagem no Openverse falhou ({search_term}): {type(exc).__name__}")
+    print(f"Nenhuma imagem Openverse com licença compatível para: {game}")
+    return None
+
+
 def generate(item, api_key):
     prompt = f"""
 Você é editor do NEXO TECH. Escreva uma nota curta e original em português brasileiro
@@ -327,18 +395,23 @@ def main():
                 article["image_origin"] = "Publisher"
                 used_images.add(image_url)
                 current = image_url
-        # Retry failed fallbacks weekly, avoiding repeated Commons lookups every run.
+        # Retry once immediately after this fallback upgrade, then at most daily.
+        # This invalidates old weekly checks without repeating the searches every 30 minutes.
         checked_at = article.get("image_fallback_checked_at")
-        retry_due = True
-        if checked_at:
+        checked_version = article.get("image_fallback_version", 0)
+        retry_due = checked_version < 2
+        if not retry_due and checked_at:
             try:
                 checked = datetime.fromisoformat(checked_at.replace("Z", "+00:00"))
-                retry_due = (datetime.now(timezone.utc) - checked).total_seconds() >= 7 * 86400
+                retry_due = (datetime.now(timezone.utc) - checked).total_seconds() >= 86400
             except ValueError:
                 retry_due = True
         if not current and retry_due:
             fallback = find_commons_image(article)
+            if not fallback:
+                fallback = find_openverse_image(article)
             article["image_fallback_checked_at"] = datetime.now(timezone.utc).isoformat()
+            article["image_fallback_version"] = 2
             if fallback and fallback["image_url"] not in used_images:
                 article.update(fallback)
                 used_images.add(fallback["image_url"])
