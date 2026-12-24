@@ -1,0 +1,46 @@
+name: Atualizar partidas ao vivo
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/collect_live_matches.py"
+      - ".github/workflows/live-matches.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexo-live-matches
+  cancel-in-progress: true
+
+jobs:
+  update-live-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Consultar partidas na PandaScore
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+        run: python scripts/collect_live_matches.py
+      - name: Publicar feed sem credenciais
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/live-matches.json
+          if git diff --cached --quiet; then
+            echo "Feed sem alterações."
+          else
+            git commit -m "Atualiza partidas ao vivo"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          fi
