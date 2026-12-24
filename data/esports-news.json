@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:31:34.023902+00:00",
+  "updated_at": "2026-12-24T22:04:57.630392+00:00",
   "count": 8,
   "items": [
     {
@@ -83,7 +83,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Dota 2: HTTPError"
-  ]
+  "collection_notes": []
 }
