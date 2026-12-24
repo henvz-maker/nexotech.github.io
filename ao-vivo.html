@@ -51,6 +51,16 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .esports-card[data-game="Dota 2"],.live-home-card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
 .esports-card[data-game="Rainbow Six Siege"],.live-home-card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
 
+
+/* Paleta individual aplicada aos cards de qualquer editoria competitiva */
+.card[data-game]{border-top:3px solid var(--game-primary,var(--theme-primary));background:linear-gradient(145deg,color-mix(in srgb,var(--game-primary,var(--theme-primary)) 10%,#101a2a),#0b111c 62%)}
+.card[data-game="CS2"]{--game-primary:#ffe600;--game-secondary:#3b82f6}
+.card[data-game="Valorant"]{--game-primary:#ff5ca8;--game-secondary:#a855f7}
+.card[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}
+.card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
+.card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
+.card[data-game] .game,.card[data-game] .tag{color:var(--game-primary,var(--theme-primary))}
+
 </style>
 </head>
 <body>
