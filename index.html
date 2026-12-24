@@ -87,6 +87,22 @@
     .esports-status{color:var(--muted);font-size:.8rem;margin:0 0 14px}
     @media(max-width:850px){.esports-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:560px){.esports-grid{grid-template-columns:1fr}.esports-thumb{height:150px}}
+
+    .live-home-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .live-home-card{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:16px;min-width:0}
+    .live-home-top{display:flex;justify-content:space-between;gap:8px;align-items:center}
+    .live-home-game{color:var(--blue);font-size:.68rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+    .live-home-pulse{color:#ff647c;font-size:.66rem;font-weight:900;letter-spacing:.08em}
+    .live-home-teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center;margin:17px 0 12px}
+    .live-home-team{font-size:.88rem;font-weight:800;overflow-wrap:anywhere}
+    .live-home-team:last-child{text-align:right}
+    .live-home-vs{font-size:.68rem;color:var(--muted);font-weight:900}
+    .live-home-score{font-size:1.18rem;font-weight:900;letter-spacing:.06em}
+    .live-home-event{font-size:.75rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
+    .live-home-empty{grid-column:1/-1;border:1px dashed #34465d;border-radius:16px;padding:20px;color:var(--muted);font-size:.86rem}
+    .live-home-link{display:inline-flex;margin-top:15px;color:var(--blue);font-size:.84rem;font-weight:800}
+    @media(max-width:850px){.live-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.live-home-grid{grid-template-columns:1fr}}
     .ad-slot{margin:28px 0;border:1px dashed #34465d;border-radius:14px;min-height:105px;display:grid;place-items:center;text-align:center;color:#657a94;background:rgba(12,20,33,.55);font-size:.75rem;letter-spacing:.08em}
     .two-col{display:grid;grid-template-columns:1.5fr .75fr;gap:22px}
     .list{display:grid;gap:12px}
@@ -140,6 +156,14 @@
       <div class="section-head"><div><span class="eyebrow">Cenário competitivo</span><h2>Últimas notícias de E-sports</h2><p>Atualizações de CS2, LoL, Valorant, Dota 2 e Rainbow Six Siege.</p></div><a class="see-all" href="./esports.html">Ver todas →</a></div>
       <div class="esports-status" id="esportsStatus">Carregando notícias de E-sports…</div>
       <div class="esports-grid" id="esportsCards"><div class="esports-status">Buscando matérias…</div></div>
+    </section>
+
+
+    <section class="section" id="live-home">
+      <div class="section-head"><div><span class="eyebrow">Acompanhe agora</span><h2>Central de Partidas ao Vivo <span style="color:#ff647c;font-size:.72rem;vertical-align:middle">● AO VIVO</span></h2><p>Partidas em andamento, placares e campeonatos.</p></div><a class="see-all" href="./ao-vivo.html">Abrir central completa →</a></div>
+      <div class="esports-status" id="liveHomeStatus">Carregando partidas…</div>
+      <div class="live-home-grid" id="liveHomeMatches"><div class="live-home-empty">Consultando partidas em andamento…</div></div>
+      <a class="live-home-link" href="./ao-vivo.html">Ver todos os jogos e filtros →</a>
     </section>
 
     <section class="section" id="games-home">
@@ -210,6 +234,37 @@
     }
     loadHomeEsports();
     setInterval(loadHomeEsports, 5 * 60 * 1000);
+
+
+    async function loadHomeLiveMatches(){
+      const target=document.getElementById('liveHomeMatches');
+      const status=document.getElementById('liveHomeStatus');
+      const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      try{
+        const response=await fetch('./data/live-matches.json?t='+Date.now(),{cache:'no-store'});
+        if(!response.ok)throw new Error('Feed indisponível');
+        const data=await response.json();
+        const matches=Array.isArray(data.matches)?data.matches:[];
+        const updated=data.updated_at?new Date(data.updated_at):null;
+        status.textContent=matches.length+' partida(s) em andamento'+(updated&&!Number.isNaN(updated.getTime())?' · Atualizado em '+updated.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}):'')+'.';
+        if(!matches.length){
+          target.innerHTML='<div class="live-home-empty">Nenhuma partida em andamento foi identificada agora. A central continua monitorando os jogos e será atualizada automaticamente.</div>';
+          return;
+        }
+        target.innerHTML=matches.slice(0,3).map(match=>{
+          const teams=Array.isArray(match.opponents)?match.opponents:[];
+          const a=teams[0]||{name:'Equipe a confirmar'},b=teams[1]||{name:'Equipe a confirmar'};
+          const scores=Array.isArray(match.results)?match.results.map(r=>r.score):[];
+          const event=[match.league,match.serie,match.tournament].filter(Boolean).join(' · ')||match.name||'Competição não informada';
+          return '<article class="live-home-card"><div class="live-home-top"><span class="live-home-game">'+esc(match.game||'E-sports')+'</span><span class="live-home-pulse">● EM ANDAMENTO</span></div><div class="live-home-teams"><span class="live-home-team">'+esc(a.name)+'</span><span class="live-home-vs">VS</span><span class="live-home-team">'+esc(b.name)+'</span></div><div class="live-home-score">'+(scores.length? scores.map(esc).join(' : '):'Placar indisponível')+'</div><div class="live-home-event">'+esc(event)+'</div></article>';
+        }).join('');
+      }catch(error){
+        status.textContent='Não foi possível carregar as partidas neste momento.';
+        target.innerHTML='<div class="live-home-empty">A central completa continua disponível para consulta. Tente novamente em instantes.</div>';
+      }
+    }
+    loadHomeLiveMatches();
+    setInterval(loadHomeLiveMatches,60*1000);
 
     async function loadHomeGames(){
       const target=document.getElementById('gamesCards'), status=document.getElementById('gamesStatus');
