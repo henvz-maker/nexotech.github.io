@@ -2,8 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Acompanhe partidas de e-sports em andamento no NEXO TECH.">
-<meta name="theme-color" content="#080d18"><title>AO VIVO — NEXO TECH</title>
+<meta name="description" content="Acompanhe partidas de e-sports em andamento no NINE.">
+<meta name="theme-color" content="#080d18"><title>AO VIVO — NINE</title>
 <style>
 :root{color-scheme:dark;--bg:#070b13;--panel:#101a2a;--line:#1c2c43;--text:#edf5ff;--muted:#91a3bb;--accent:#ffe600;--green:#63e6be}
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,rgba(255,230,0,.09),transparent 36%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,Segoe UI,sans-serif}
@@ -29,7 +29,7 @@ h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.05;margin:10px 0}.intro{max-
 footer{border-top:1px solid var(--line);padding:20px 0;color:#71839b;font-size:.75rem}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:32px}.team{font-size:.88rem}}
 
-/* Tema global sincronizado entre todas as páginas NEXO TECH */
+/* Tema global sincronizado entre todas as páginas NINE */
 :root{--theme-primary:#ffe600;--theme-secondary:#3b82f6;--theme-glow:rgba(255,230,0,.14)}
 body{transition:background .25s ease,border-color .25s ease}
 body[data-theme="Valorant"]{--theme-primary:#ff5ca8;--theme-secondary:#a855f7;--theme-glow:rgba(255,92,168,.14)}
@@ -156,7 +156,7 @@ function openMatchDetails(match){
   '<section class="detail-section"><h3>Mapa e andamento</h3><p class="detail-muted">Mapa atual: não disponibilizado pelo feed Fixtures gratuito.</p><p class="detail-muted">Round atual: requer dados Live Basic da PandaScore para CS2.</p><p class="detail-muted">Veto e ordem de picks/bans: não constam nos dados recebidos desta partida.</p></section>'+
   '<section class="detail-section"><h3>Equipes e jogadores</h3>'+(teams||'<p class="detail-muted">Equipes ainda não identificadas.</p>')+'</section>'+
   '<section class="detail-section"><h3>Estatísticas individuais</h3><p class="detail-muted">K/D/A, dano, economia, vida e desempenho por round não são fornecidos pelo plano Fixtures. Quando houver cobertura Live compatível, estes dados poderão ser adicionados.</p></section>'+
-  '</div><div class="detail-links">'+streams+'</div><div class="detail-footnote">Os nomes exibidos em “Equipes e jogadores” representam o elenco cadastrado da equipe na fonte, não uma confirmação de escalação titular para esta partida. O NEXO TECH não estima rounds, vetos ou estatísticas ausentes.</div>';
+  '</div><div class="detail-links">'+streams+'</div><div class="detail-footnote">Os nomes exibidos em “Equipes e jogadores” representam o elenco cadastrado da equipe na fonte, não uma confirmação de escalação titular para esta partida. O NINE não estima rounds, vetos ou estatísticas ausentes.</div>';
  modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('closeDetail').focus();
 }
 function closeMatchDetails(){document.getElementById('matchDetail').classList.remove('open');document.body.style.overflow='';}
