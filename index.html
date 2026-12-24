@@ -183,6 +183,13 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
 .card[data-game] .game,.card[data-game] .tag{color:var(--game-primary,var(--theme-primary))}
 
+
+    .live-home-card-link{display:block;color:inherit;text-decoration:none;border-radius:16px}
+    .live-home-card-link:focus-visible{outline:2px solid var(--theme-primary);outline-offset:4px}
+    .live-home-card-link:hover .live-home-card{transform:translateY(-3px);border-color:var(--theme-primary);box-shadow:0 12px 30px color-mix(in srgb,var(--theme-secondary) 16%,transparent)}
+    .live-home-card{transition:transform .18s,border-color .18s,box-shadow .18s}
+    .live-home-cta{margin-top:12px;color:var(--game-primary,var(--theme-primary));font-size:.7rem;font-weight:900;letter-spacing:.06em}
+
 </style>
 </head>
 <body>
@@ -336,7 +343,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
           const a=teams[0]||{name:'Equipe a confirmar'},b=teams[1]||{name:'Equipe a confirmar'};
           const scores=Array.isArray(match.results)?match.results.map(r=>r.score):[];
           const event=[match.league,match.serie,match.tournament].filter(Boolean).join(' · ')||match.name||'Competição não informada';
-          return '<article class="live-home-card" data-game="' + esc(match.game || '') + '"><div class="live-home-top"><span class="live-home-game">'+esc(match.game||'E-sports')+'</span><span class="live-home-pulse">● EM ANDAMENTO</span></div><div class="live-home-teams"><span class="live-home-team">'+esc(a.name)+'</span><span class="live-home-vs">VS</span><span class="live-home-team">'+esc(b.name)+'</span></div><div class="live-home-score">'+(scores.length? scores.map(esc).join(' : '):'Placar indisponível')+'</div><div class="live-home-event">'+esc(event)+'</div></article>';
+          return '<a class="live-home-card-link" href="./ao-vivo.html?match=' + encodeURIComponent(match.id || '') + '" aria-label="Ver detalhes da partida"><article class="live-home-card" data-game="' + esc(match.game || '') + '"><div class="live-home-top"><span class="live-home-game">'+esc(match.game||'E-sports')+'</span><span class="live-home-pulse">● EM ANDAMENTO</span></div><div class="live-home-teams"><span class="live-home-team">'+esc(a.name)+'</span><span class="live-home-vs">VS</span><span class="live-home-team">'+esc(b.name)+'</span></div><div class="live-home-score">'+(scores.length? scores.map(esc).join(' : '):'Placar indisponível')+'</div><div class="live-home-event">'+esc(event)+'</div><div class="live-home-cta">VER DETALHES DA PARTIDA ↗</div></article></a>';
         }).join('');
       }catch(error){
         status.textContent='Não foi possível carregar as partidas neste momento.';
