@@ -73,6 +73,30 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
 .card[data-game] .game,.card[data-game] .tag{color:var(--game-primary,var(--theme-primary))}
 
+
+/* Cards ilustrados e painel detalhado */
+.card{padding:0;overflow:hidden;cursor:pointer;text-align:left;color:inherit}
+.card:focus-visible{outline:2px solid var(--game-secondary,var(--accent));outline-offset:3px}
+.card-banner{height:126px;position:relative;display:flex;align-items:end;padding:13px 16px;background:linear-gradient(120deg,color-mix(in srgb,var(--game-primary,var(--accent)) 26%,#101a2a),#0b111c 72%);background-size:cover;background-position:center}
+.card-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,9,16,.9),transparent 80%)}
+.card-banner-label{position:relative;z-index:1;font-size:.7rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
+.card-content{padding:15px 17px 17px}
+.team-logos{display:flex;align-items:center;gap:7px;margin-top:11px}
+.team-logos img{width:28px;height:28px;object-fit:contain;background:#0a111d;border:1px solid var(--line);border-radius:50%;padding:3px}
+.team-logos span{font-size:.72rem;color:var(--muted)}
+.detail-backdrop{position:fixed;inset:0;background:rgba(2,6,12,.82);backdrop-filter:blur(8px);z-index:1000;display:none;overflow:auto;padding:24px}
+.detail-backdrop.open{display:block}
+.detail-panel{width:min(900px,100%);margin:3vh auto;background:#0d1624;border:1px solid #2a3b52;border-radius:20px;overflow:hidden;box-shadow:0 25px 90px #000a}
+.detail-banner{min-height:210px;background:linear-gradient(120deg,#17263b,#0a111c);background-size:cover;background-position:center;position:relative;display:flex;align-items:end;padding:24px}
+.detail-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,9,16,.96),rgba(5,9,16,.08))}
+.detail-banner-inner{position:relative;z-index:1}.detail-banner h2{font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.12;margin:7px 0}
+.detail-close{position:absolute;z-index:2;right:14px;top:14px;border:1px solid #ffffff55;background:#08111dcc;color:white;border-radius:50%;width:40px;height:40px;font-size:1.3rem;cursor:pointer}
+.detail-body{padding:22px}.detail-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}.detail-section{margin:22px 0}.detail-section h3{font-size:1.08rem;margin:0 0 12px}.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.team-item{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--line);border-radius:12px;background:#101b2b;min-width:0}
+.team-item img{width:42px;height:42px;object-fit:contain;flex:none}.team-item strong{font-size:.82rem;line-height:1.25;display:block}.team-item small{font-size:.68rem;color:var(--muted)}
+.player-list{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.player-chip{font-size:.67rem;color:#b8c9dc;border:1px solid #26384f;border-radius:999px;padding:3px 7px}
+.detail-note{font-size:.78rem;color:var(--muted);line-height:1.5}
+@media(max-width:600px){.detail-backdrop{padding:8px}.detail-panel{margin:1vh auto}.detail-banner{min-height:165px;padding:18px}.detail-body{padding:16px}.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card-banner{height:110px}}
 </style>
 </head>
 <body>
@@ -86,6 +110,11 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 <h2 class="section-title">Próximos campeonatos</h2>
 <section class="grid" id="upcoming"><div class="empty">Consultando próximos campeonatos…</div></section>
 </main>
+<div class="detail-backdrop" id="detailBackdrop" aria-hidden="true">
+ <section class="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+  <div id="detailContent"></div>
+ </section>
+</div>
 <footer><div class="wrap">Dados de calendário: PandaScore · Atualização automática aproximada a cada 30 minutos.</div></footer>
 
 <script>
@@ -107,9 +136,39 @@ const filters=document.getElementById('filters'),statusEl=document.getElementByI
 const running=document.getElementById('running'),upcoming=document.getElementById('upcoming');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function dateRange(t){const a=t.begin_at?new Date(t.begin_at):null,b=t.end_at?new Date(t.end_at):null;const fmt=d=>d&&!Number.isNaN(d.getTime())?d.toLocaleDateString('pt-BR',{day:'2-digit',month:'short',year:'numeric'}):'';if(a&&b)return fmt(a)+' — '+fmt(b);return fmt(a)||'Data a confirmar';}
-function card(t){const prize=t.prizepool?'<span class="pill">Premiação: '+esc(t.prizepool)+'</span>':'';const teams=Number.isFinite(Number(t.team_count))&&t.team_count!==null?'<span class="pill">'+esc(t.team_count)+' equipes</span>':'';const loc=t.location?'<span class="pill">'+esc(t.location)+'</span>':'';const tier=t.tier?'<span class="pill">Nível '+esc(t.tier)+'</span>':'';const names=Array.isArray(t.teams)&&t.teams.length?'<div class="teams">Participantes: '+t.teams.map(esc).join(' · ')+(t.team_count>t.teams.length?' e outras equipes':'')+'</div>':'';const url=typeof t.url==='string'&&/^https?:\/\//i.test(t.url)?t.url:'';return '<article class="card" data-game="'+esc(t.game)+'"><div class="top"><span class="game">'+esc(t.game)+'</span><span class="state '+(t.status==='upcoming'?'upcoming':'')+'">'+(t.status==='running'?'EM ANDAMENTO':'EM BREVE')+'</span></div><h3>'+esc(t.name)+'</h3><div class="league">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div><div class="dates">'+esc(dateRange(t))+'</div><div class="details">'+prize+teams+loc+tier+'</div>'+names+(url?'<div style="margin-top:12px"><a class="back" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Página do evento ↗</a></div>':'')+'</article>';}
-function render(){filters.innerHTML=games.map(g=>'<button class="filter '+(active===g?'active':'')+'" data-game="'+esc(g)+'">'+esc(g)+'</button>').join('');filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;window.setNexoTheme(active);render();}));const list=all.filter(t=>active==='Todos'||t.game===active);const live=list.filter(t=>t.status==='running');const next=list.filter(t=>t.status==='upcoming').sort((a,b)=>String(a.begin_at||'9999').localeCompare(String(b.begin_at||'9999')));running.innerHTML=live.length?live.map(card).join(''):'<div class="empty">Nenhum campeonato em andamento foi retornado para este filtro.</div>';upcoming.innerHTML=next.length?next.map(card).join(''):'<div class="empty">Nenhum próximo campeonato foi retornado para este filtro.</div>';}
+function safeImage(value){return typeof value==='string'&&/^https:\/\//i.test(value)?value:'';}
+function card(t){
+ const banner=safeImage(t.image_url||t.serie_image_url||t.league_image_url);
+ const logos=(Array.isArray(t.teams)?t.teams:[]).filter(x=>safeImage(x.image_url)).slice(0,5);
+ const teamPreview=logos.length?'<div class="team-logos">'+logos.map(x=>'<img src="'+esc(safeImage(x.image_url))+'" alt="" loading="lazy">').join('')+(t.team_count>logos.length?'<span>+'+(t.team_count-logos.length)+'</span>':'')+'</div>':'';
+ const prize=t.prizepool?'<span class="pill">Premiação: '+esc(t.prizepool)+'</span>':'';
+ const teams=Number.isFinite(Number(t.team_count))&&t.team_count!==null?'<span class="pill">'+esc(t.team_count)+' equipes</span>':'';
+ const loc=t.location?'<span class="pill">'+esc(t.location)+'</span>':'';
+ const tier=t.tier?'<span class="pill">Nível '+esc(t.tier)+'</span>':'';
+ return '<article class="card" role="button" tabindex="0" data-id="'+esc(t.id)+'" data-game="'+esc(t.game)+'"><div class="card-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.76),rgba(5,9,16,.1)),url(\''+esc(banner)+'\')"':'')+'><span class="card-banner-label">'+esc(t.league||t.serie||t.game)+'</span></div><div class="card-content"><div class="top"><span class="game">'+esc(t.game)+'</span><span class="state '+(t.status==='upcoming'?'upcoming':'')+'">'+(t.status==='running'?'EM ANDAMENTO':'EM BREVE')+'</span></div><h3>'+esc(t.name)+'</h3><div class="league">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div><div class="dates">'+esc(dateRange(t))+'</div><div class="details">'+prize+teams+loc+tier+'</div>'+teamPreview+'<div class="teams">Clique para ver equipes e detalhes →</div></div></article>';
+}
+function tournamentDetails(t){
+ const banner=safeImage(t.image_url||t.serie_image_url||t.league_image_url);
+ const teams=Array.isArray(t.teams)?t.teams:[];
+ const teamHtml=teams.length?'<div class="team-grid">'+teams.map(team=>{
+  const logo=safeImage(team.image_url);const players=Array.isArray(team.players)?team.players:[];
+  return '<div class="team-item">'+(logo?'<img src="'+esc(logo)+'" alt="Escudo '+esc(team.name)+'" loading="lazy">':'<div class="list-icon" style="width:42px;height:42px;font-size:1rem">🏆</div>')+'<div style="min-width:0"><strong>'+esc(team.name)+'</strong><small>'+esc(team.location||team.acronym||'Equipe participante')+'</small>'+(players.length?'<div class="player-list">'+players.slice(0,6).map(p=>'<span class="player-chip">'+esc(p.nickname||p.name)+'</span>').join('')+'</div>':'')+'</div></div>';
+ }).join('')+'</div>':'<p class="detail-note">A lista de participantes ainda não foi disponibilizada pela fonte para este campeonato.</p>';
+ const meta=[dateRange(t),t.prizepool?'Premiação: '+t.prizepool:'',t.location,t.venue,t.tier?'Nível '+t.tier:'',t.format].filter(Boolean);
+ const link=typeof t.url==='string'&&/^https?:\/\//i.test(t.url)?'<p><a class="back" href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">Site oficial do campeonato ↗</a></p>':'';
+ return '<div class="detail-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.92),rgba(5,9,16,.12)),url(\''+esc(banner)+'\')"':'')+'><button class="detail-close" id="detailClose" aria-label="Fechar">×</button><div class="detail-banner-inner"><div class="eyebrow">'+esc(t.game)+' · '+(t.status==='running'?'EM ANDAMENTO':'PRÓXIMO CAMPEONATO')+'</div><h2 id="detailTitle">'+esc(t.name)+'</h2><div class="detail-note">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div></div></div><div class="detail-body"><div class="detail-meta">'+meta.map(x=>'<span class="pill">'+esc(x)+'</span>').join('')+'</div><section class="detail-section"><h3>Equipes participantes ('+(t.team_count??teams.length)+')</h3>'+teamHtml+'</section><section class="detail-section"><h3>Sobre o campeonato</h3><p class="detail-note">'+(t.has_bracket?'A competição possui chaveamento cadastrado na fonte.':'Informações de chaveamento não disponíveis para este evento.')+' A programação e os participantes podem ser atualizados pela organização.</p><p class="detail-note">Os jogadores exibidos, quando disponíveis, pertencem ao cadastro da equipe e não representam confirmação de escalação titular para cada partida.</p>'+link+'</section></div>';
+}
+function openTournament(id){
+ const t=all.find(x=>String(x.id)===String(id));if(!t)return;
+ document.getElementById('detailContent').innerHTML=tournamentDetails(t);
+ const backdrop=document.getElementById('detailBackdrop');backdrop.classList.add('open');backdrop.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+ document.getElementById('detailClose').addEventListener('click',closeTournament);
+}
+function closeTournament(){const b=document.getElementById('detailBackdrop');b.classList.remove('open');b.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+
+function render(){filters.innerHTML=games.map(g=>'<button class="filter '+(active===g?'active':'')+'" data-game="'+esc(g)+'">'+esc(g)+'</button>').join('');filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;window.setNexoTheme(active);render();}));const list=all.filter(t=>active==='Todos'||t.game===active);const live=list.filter(t=>t.status==='running');const next=list.filter(t=>t.status==='upcoming').sort((a,b)=>String(a.begin_at||'9999').localeCompare(String(b.begin_at||'9999')));running.innerHTML=live.length?live.map(card).join(''):'<div class="empty">Nenhum campeonato em andamento foi retornado para este filtro.</div>';upcoming.innerHTML=next.length?next.map(card).join(''):'<div class="empty">Nenhum próximo campeonato foi retornado para este filtro.</div>';
+ document.querySelectorAll('.card[role="button"]').forEach(el=>{const go=()=>openTournament(el.dataset.id);el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});}
 async function load(){try{const r=await fetch('./data/tournaments.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('Feed indisponível');const d=await r.json();all=Array.isArray(d.tournaments)?d.tournaments:[];statusEl.textContent=all.length+' campeonato(s) no calendário'+(d.updated_at?' · Atualizado em '+new Date(d.updated_at).toLocaleString('pt-BR'):'')+'. Fonte: PandaScore.';render();}catch(e){statusEl.textContent='Não foi possível carregar o calendário agora.';running.innerHTML='<div class="empty">A coleta automática ainda está sendo configurada.</div>';upcoming.innerHTML='<div class="empty">Tente novamente em alguns minutos.</div>';}}
-load();setInterval(load,5*60*1000);
+document.getElementById('detailBackdrop').addEventListener('click',e=>{if(e.target.id==='detailBackdrop')closeTournament();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeTournament();});\nload();setInterval(load,5*60*1000);
 </script>
 </body></html>
