@@ -147,6 +147,79 @@ def find_article_image(article_url):
         print(f"Imagem indisponível para {article_url}: {type(exc).__name__}")
         return None
 
+
+def clean_metadata(value):
+    value = re.sub(r"<[^>]+>", "", str(value or ""))
+    return re.sub(r"\\s+", " ", urllib.parse.unquote(value)).strip()
+
+
+def find_commons_image(article):
+    """Find a relevant, openly licensed fallback image on Wikimedia Commons."""
+    game = str(article.get("game") or "").strip()
+    title = str(article.get("title") or "").strip()
+    game_terms = {
+        "Counter-Strike 2": "Counter-Strike esports",
+        "CS2": "Counter-Strike esports",
+        "League of Legends": "League of Legends esports",
+        "Valorant": "Valorant esports",
+        "Dota 2": "Dota 2 esports",
+        "Rainbow Six Siege": "Rainbow Six Siege esports",
+    }
+    fallback_term = next((v for k, v in game_terms.items()
+                          if k.lower() in game.lower()), "esports gaming")
+    searches = []
+    if title:
+        searches.append(f'"{title}" {fallback_term}')
+    searches.append(fallback_term)
+    allowed_licenses = ("CC BY", "CC BY-SA", "CC0", "Public domain")
+    user_agent = "NEXO-TECH-NewsBot/1.0 (news image attribution; GitHub Pages project)"
+
+    for search_term in searches:
+        params = urllib.parse.urlencode({
+            "action": "query", "generator": "search", "gsrsearch": search_term,
+            "gsrnamespace": 6, "gsrlimit": 10, "prop": "imageinfo",
+            "iiprop": "url|extmetadata", "iiurlwidth": 1200, "format": "json"
+        })
+        request = urllib.request.Request(
+            "https://commons.wikimedia.org/w/api.php?" + params,
+            headers={"User-Agent": user_agent, "Accept": "application/json"}
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=15) as response:
+                data = json.loads(response.read().decode("utf-8"))
+            pages = data.get("query", {}).get("pages", {})
+            for page in pages.values():
+                info_list = page.get("imageinfo", [])
+                if not info_list:
+                    continue
+                info = info_list[0]
+                original = info.get("url", "")
+                thumbnail = info.get("thumburl", original)
+                parsed = urlparse(thumbnail)
+                if (parsed.scheme != "https" or not parsed.hostname
+                        or not parsed.path.lower().endswith((".jpg", ".jpeg", ".png", ".webp"))):
+                    continue
+                metadata = info.get("extmetadata", {})
+                license_name = clean_metadata(
+                    metadata.get("LicenseShortName", {}).get("value", "")
+                )
+                if not any(license_name.startswith(name) for name in allowed_licenses):
+                    continue
+                artist = clean_metadata(metadata.get("Artist", {}).get("value", ""))
+                credit = artist or "Wikimedia Commons"
+                return {
+                    "image_url": thumbnail,
+                    "image_credit": f"{credit} — {license_name}",
+                    "image_origin": "Wikimedia Commons",
+                    "image_license": license_name,
+                    "image_page": info.get("descriptionurl") or page.get("title")
+                }
+        except Exception as exc:
+            print(f"Busca de imagem no Wikimedia Commons falhou: {type(exc).__name__}")
+            break
+    return None
+
+
 def generate(item, api_key):
     prompt = f"""
 Você é editor do NEXO TECH. Escreva uma nota curta e original em português brasileiro
@@ -198,6 +271,12 @@ def main():
             # redirect first, then inspect metadata on the publisher's article page.
             publisher_url = resolve_publisher_url(item["url"])
             image_url = item.get("image_url") or find_article_image(publisher_url)
+            image_fallback = None
+            if not image_url:
+                image_fallback = find_commons_image({
+                    "game": item.get("game"), "title": generated.get("title") or item.get("title")
+                })
+                image_url = image_fallback.get("image_url") if image_fallback else None
             new_article = {
                 "id": item["url"], "game": item.get("game", "E-sports"),
                 "title": generated["title"].strip(), "excerpt": generated["excerpt"].strip(),
@@ -208,7 +287,10 @@ def main():
             }
             if image_url:
                 new_article["image_url"] = image_url
-                new_article["image_credit"] = item.get("source", "Fonte original")
+                if image_fallback:
+                    new_article.update(image_fallback)
+                else:
+                    new_article["image_credit"] = item.get("source", "Fonte original")
             articles.insert(0, new_article)
             known.add(item["url"])
             added += 1
@@ -239,7 +321,24 @@ def main():
             if image_url and image_url not in used_images:
                 article["image_url"] = image_url
                 article["image_credit"] = article.get("source", "Fonte original")
+                article["image_origin"] = "Publisher"
                 used_images.add(image_url)
+                current = image_url
+        # Retry failed fallbacks weekly, avoiding repeated Commons lookups every run.
+        checked_at = article.get("image_fallback_checked_at")
+        retry_due = True
+        if checked_at:
+            try:
+                checked = datetime.fromisoformat(checked_at.replace("Z", "+00:00"))
+                retry_due = (datetime.now(timezone.utc) - checked).total_seconds() >= 7 * 86400
+            except ValueError:
+                retry_due = True
+        if not current and retry_due:
+            fallback = find_commons_image(article)
+            article["image_fallback_checked_at"] = datetime.now(timezone.utc).isoformat()
+            if fallback and fallback["image_url"] not in used_images:
+                article.update(fallback)
+                used_images.add(fallback["image_url"])
     articles = articles[:300]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({"updated_at": datetime.now(timezone.utc).isoformat(),
