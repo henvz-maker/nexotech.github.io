@@ -150,7 +150,7 @@ def find_article_image(article_url):
 
 def clean_metadata(value):
     value = re.sub(r"<[^>]+>", "", str(value or ""))
-    return re.sub(r"\\s+", " ", urllib.parse.unquote(value)).strip()
+    return re.sub(r"\s+", " ", urllib.parse.unquote(value)).strip()
 
 
 def find_commons_image(article):
