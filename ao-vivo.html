@@ -9,7 +9,7 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,rgba(255,230,0,.09),transparent 36%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,Segoe UI,sans-serif}
 a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
 header{border-bottom:1px solid var(--line);background:#080e19}.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{font-weight:900;letter-spacing:.08em}.brand b{color:var(--accent)}.back{color:var(--accent);font-size:.9rem}
+.brand{display:inline-flex;align-items:center;gap:9px;font-weight:900;letter-spacing:.08em}.nine-mark{width:25px;height:27px;display:block;flex:none;color:#765039;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}.footer-signature{display:inline-flex;align-items:center;gap:7px}.footer-signature .nine-mark{width:17px;height:19px;opacity:.8}.brand b{color:var(--accent)}.back{color:var(--accent);font-size:.9rem}
 .hero{padding:45px 0 20px}.eyebrow{color:var(--accent);font-weight:800;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
 h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.05;margin:10px 0}.intro{max-width:720px;color:var(--muted)}
 .toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}.filter{border:1px solid var(--line);background:#0c1421;color:#b8c9dc;border-radius:999px;padding:8px 14px;cursor:pointer}.filter.active,.filter:hover{border-color:var(--accent);color:var(--accent)}
@@ -69,7 +69,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 </style>
 </head>
 <body>
-<header><div class="wrap head"><a class="brand" href="./">NEXO <b>TECH</b> / AO VIVO</a><a class="back" href="./">← Voltar ao portal</a></div></header>
+<header><div class="wrap head"><a class="brand" href="./"><svg class="nine-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5 21 13Q24 11 27 13L37 5 34 23Q33 32 24 35Q15 32 14 23Z" fill="currentColor"/><path d="M17 24Q24 20 31 24L29 30Q24 34 19 30Z" fill="#2a1b16"/><path d="M19 24h.2M29 24h.2" stroke="#e4c49b" stroke-width="2.2" stroke-linecap="round"/><path d="M22 29Q24 31 26 29" fill="none" stroke="#e4c49b" stroke-width="1.4" stroke-linecap="round"/><path d="M12 39Q24 31 36 39L39 45H9Z" fill="currentColor"/></svg><span>NINE <b>/ AO VIVO</b></span></a><a class="back" href="./">← Voltar ao portal</a></div></header>
 <main class="wrap">
 <section class="hero"><div class="eyebrow">Central de partidas</div><h1>NEXO <span style="color:var(--accent)">AO VIVO</span></h1><p class="intro">Acompanhe partidas competitivas em andamento, equipes, campeonatos e placares disponibilizados pela PandaScore.</p></section>
 <div class="toolbar" id="filters" aria-label="Filtrar partidas por jogo"></div>
@@ -83,7 +83,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
   <div id="detailBody"></div>
  </div>
 </div>
-<footer><div class="wrap">Dados de partidas: PandaScore. Atualização automática aproximada a cada 5 minutos.</div></footer>
+<footer><div class="wrap"><span class="footer-signature"><svg class="nine-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M11 5 21 13Q24 11 27 13L37 5 34 23Q33 32 24 35Q15 32 14 23Z" fill="currentColor"/><path d="M17 24Q24 20 31 24L29 30Q24 34 19 30Z" fill="#2a1b16"/><path d="M19 24h.2M29 24h.2" stroke="#e4c49b" stroke-width="2.2" stroke-linecap="round"/><path d="M22 29Q24 31 26 29" fill="none" stroke="#e4c49b" stroke-width="1.4" stroke-linecap="round"/><path d="M12 39Q24 31 36 39L39 45H9Z" fill="currentColor"/></svg><strong>NINE</strong></span> · Dados de partidas: PandaScore. Atualização automática aproximada a cada 5 minutos.</div></footer>
 
 <script>
 (function(){
