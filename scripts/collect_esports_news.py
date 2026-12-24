@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import json
 import re
+import html
+from html.parser import HTMLParser
 import time
 import urllib.parse
 import urllib.request
@@ -42,6 +44,44 @@ BASE = "https://news.google.com/rss/search"
 OUTPUT = Path("data/esports-news.json")
 MAX_AGE = timedelta(days=3)
 MAX_ITEMS = 120
+
+
+class RSSImageParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.images = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "img":
+            values = dict(attrs)
+            src = values.get("src") or values.get("data-src")
+            if src:
+                self.images.append(html.unescape(src.strip()))
+
+
+def image_from_rss_item(node) -> str | None:
+    candidates = []
+    for tag in ("{http://search.yahoo.com/mrss/}content",
+                "{http://search.yahoo.com/mrss/}thumbnail", "enclosure"):
+        for element in node.findall(tag):
+            url = element.attrib.get("url")
+            mime = element.attrib.get("type", "")
+            if url and (tag != "enclosure" or mime.startswith("image/")):
+                candidates.append(url.strip())
+    description = node.findtext("description") or ""
+    parser = RSSImageParser()
+    try:
+        parser.feed(description)
+        candidates.extend(parser.images)
+    except Exception:
+        pass
+    for candidate in candidates:
+        parsed = urllib.parse.urlparse(candidate)
+        if parsed.scheme == "https" and parsed.netloc and not any(
+            bad in parsed.netloc.lower() for bad in ("google.com", "gstatic.com")
+        ):
+            return candidate
+    return None
 
 
 def clean(value: str) -> str:
@@ -99,6 +139,7 @@ def main() -> None:
                         "source": source or "Google Notícias",
                         "url": link,
                         "published_at": published.isoformat(),
+                        "image_url": image_from_rss_item(node),
                     }
                     # Keep one entry per canonical link, preserving its first game match.
                     items.setdefault(key, candidate)
