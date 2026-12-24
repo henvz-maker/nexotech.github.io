@@ -65,7 +65,7 @@ def main():
     ordered=sorted(items.values(),key=lambda x:x["published_at"],reverse=True)[:MAX_ITEMS]
     OUTPUT.parent.mkdir(parents=True,exist_ok=True)
     OUTPUT.write_text(json.dumps({"updated_at":now.isoformat(),"count":len(ordered),
-        "items":ordered,"collection_notes":errors[:10]},ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        "items":ordered,"collection_notes":errors[:10]},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Salvas {len(ordered)} manchetes de PC e consoles em {OUTPUT}")
 
 if __name__=="__main__": main()
