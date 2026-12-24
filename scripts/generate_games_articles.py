@@ -45,7 +45,7 @@ def main():
     articles=articles[:300]
     OUTPUT.parent.mkdir(parents=True,exist_ok=True)
     OUTPUT.write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),
-        "count":len(articles),"articles":articles},ensure_ascii=False,indent=2)+"\\n",encoding="utf-8")
+        "count":len(articles),"articles":articles},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Novas matérias de Games: {added}; total no arquivo: {len(articles)}")
 
 if __name__=="__main__": main()
