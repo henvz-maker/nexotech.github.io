@@ -1,2 +1,2 @@
-# SEUUSUARIO.github.io
+# nexotech.github.io
 Portal de tecnologia, games e inteligência artificial
