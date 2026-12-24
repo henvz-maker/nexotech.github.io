@@ -112,6 +112,17 @@
     .tournament-home-state.live{color:#ff647c}
     @media(max-width:850px){.tournament-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:560px){.tournament-home-grid{grid-template-columns:1fr}}
+
+    /* Paletas próprias para cada modalidade no calendário */
+    .tournament-home-card{border-top:3px solid var(--game-primary,#ffe600);background:linear-gradient(145deg,color-mix(in srgb,var(--game-primary,#ffe600) 10%,#101a2a),#0b111c 62%)}
+    .tournament-home-card[data-game="CS2"]{--game-primary:#ffe600;--game-secondary:#3b82f6}
+    .tournament-home-card[data-game="Valorant"]{--game-primary:#ff5ca8;--game-secondary:#a855f7}
+    .tournament-home-card[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}
+    .tournament-home-card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
+    .tournament-home-card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
+    .tournament-home-card .esports-label{color:var(--game-primary,#ffe600)}
+    .tournament-home-card h3{color:var(--text)}
+
     .ad-slot{margin:28px 0;border:1px dashed #34465d;border-radius:14px;min-height:105px;display:grid;place-items:center;text-align:center;color:#657a94;background:rgba(12,20,33,.55);font-size:.75rem;letter-spacing:.08em}
     .two-col{display:grid;grid-template-columns:1.5fr .75fr;gap:22px}
     .list{display:grid;gap:12px}
@@ -300,7 +311,7 @@
           const end=t.end_at?new Date(t.end_at).toLocaleDateString('pt-BR'):'';
           const state=t.status==='running';
           const meta=[begin+(end?' — '+end:''),t.prizepool,t.location].filter(Boolean).map(esc).join(' · ');
-          return '<article class="tournament-home-card"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div></article>';
+          return '<article class="tournament-home-card" data-game="'+esc(t.game||'')+'"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div></article>';
         }).join('');
         status.textContent=featured.length+' campeonato(s) em destaque · Atualização automática.';
       }catch(e){status.textContent='O calendário aparecerá aqui assim que a primeira coleta for concluída.';target.innerHTML='<div class="live-home-empty">Acesse a página completa para consultar o calendário.</div>';}
