@@ -44,5 +44,8 @@ jobs:
             echo "Nenhuma alteração no feed."
           else
             git commit -m "Atualiza feed de notícias de E-sports"
-            git push
+            # Integrate commits that may have landed while this workflow was running.
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
