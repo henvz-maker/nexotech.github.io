@@ -70,6 +70,16 @@
     .card h3{font-size:1.08rem;line-height:1.32;margin:10px 0}
     .card p{font-size:.85rem;color:var(--muted);margin:0 0 15px}
     .card .meta{font-size:.72rem}
+
+    .esports-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .esports-card{border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:18px;display:flex;flex-direction:column;min-height:220px}
+    .esports-card h3{font-size:1.05rem;line-height:1.32;margin:10px 0}
+    .esports-card p{font-size:.84rem;color:var(--muted);margin:0 0 15px}
+    .esports-card .meta{margin-top:auto;flex-wrap:wrap;font-size:.72rem}
+    .esports-label{color:var(--blue);font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    .esports-status{color:var(--muted);font-size:.8rem;margin:0 0 14px}
+    @media(max-width:850px){.esports-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.esports-grid{grid-template-columns:1fr}}
     .ad-slot{margin:28px 0;border:1px dashed #34465d;border-radius:14px;min-height:105px;display:grid;place-items:center;text-align:center;color:#657a94;background:rgba(12,20,33,.55);font-size:.75rem;letter-spacing:.08em}
     .two-col{display:grid;grid-template-columns:1.5fr .75fr;gap:22px}
     .list{display:grid;gap:12px}
@@ -155,6 +165,13 @@
       <div class="ad-slot">ESPAÇO RESERVADO PARA PUBLICIDADE<br><small>O código do AdSense será inserido após a aprovação do site.</small></div>
     </section>
 
+
+    <section class="section" id="esports-home">
+      <div class="section-head"><div><span class="eyebrow">Cenário competitivo</span><h2>Últimas notícias de E-sports</h2><p>Atualizações de CS2, LoL, Valorant, Dota 2 e Rainbow Six Siege.</p></div><a class="see-all" href="./esports.html">Ver todas →</a></div>
+      <div class="esports-status" id="esportsStatus">Carregando notícias de E-sports…</div>
+      <div class="esports-grid" id="esportsCards"><div class="esports-status">Buscando matérias…</div></div>
+    </section>
+
     <section class="section two-col" id="tecnologia">
       <div>
         <div class="section-head"><div><span class="eyebrow">Mais para explorar</span><h2>Guias e análises</h2></div><a class="see-all" href="#analises">Explorar →</a></div>
@@ -184,6 +201,33 @@
   </footer>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    async function loadHomeEsports(){
+      const target = document.getElementById('esportsCards');
+      const status = document.getElementById('esportsStatus');
+      const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      try {
+        const response = await fetch('./data/esports-articles.json?t=' + Date.now(), {cache:'no-store'});
+        if (!response.ok) throw new Error('Feed indisponível');
+        const data = await response.json();
+        const articles = Array.isArray(data) ? data : (Array.isArray(data.articles) ? data.articles : []);
+        articles.sort((a,b) => new Date(b.published_at || b.generated_at || 0) - new Date(a.published_at || a.generated_at || 0));
+        const latest = articles.slice(0,6);
+        if (!latest.length) throw new Error('Nenhuma matéria publicada');
+        target.innerHTML = latest.map(article => {
+          const date = article.published_at || article.generated_at;
+          const dateLabel = date && !Number.isNaN(new Date(date).getTime()) ? new Date(date).toLocaleDateString('pt-BR') : '';
+          return '<article class="esports-card"><span class="esports-label">' + escapeHtml(article.game || 'E-sports') + '</span><h3>' + escapeHtml(article.title) + '</h3><p>' + escapeHtml(article.excerpt || article.body || 'Confira os detalhes na fonte original.') + '</p><div class="meta"><span>' + escapeHtml(article.source || 'Fonte original') + (dateLabel ? ' · ' + dateLabel : '') + '</span><a class="see-all" href="' + escapeHtml(article.source_url || '#') + '" target="_blank" rel="noopener noreferrer">Ler matéria ↗</a></div></article>';
+        }).join('');
+        status.textContent = 'As ' + latest.length + ' matérias mais recentes, atualizadas automaticamente.';
+      } catch (error) {
+        status.textContent = 'As notícias de E-sports aparecerão aqui assim que forem publicadas.';
+        target.innerHTML = '<div class="esports-status">Acesse a página dedicada para acompanhar as atualizações.</div>';
+      }
+    }
+    loadHomeEsports();
+    setInterval(loadHomeEsports, 5 * 60 * 1000);
+
     const filters = document.querySelectorAll('.filter');
     const cards = document.querySelectorAll('#newsCards .card');
     filters.forEach(btn => btn.addEventListener('click', () => {
