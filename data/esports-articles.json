@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:51:04.864696+00:00",
+  "updated_at": "2026-12-24T17:00:10.287680+00:00",
   "count": 7,
   "articles": [
     {
@@ -22,7 +22,9 @@
       "source": "Terra",
       "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZksydjZjUUNwRENqYXRJVHBtV1ZBdDR3UHFQWUJxR1JjRjFBYk1sWDh0NEF6LWNrc0Y2Z1lIR2RlQ1ZET0Q2WDFXOEhmTmRFU1FDLS12Wk9LOERkUTZfOGFxbnE2a0RMRG9rXzhMUzRYQ3BWSEx2Y2tJdW9COFJWQl84NFItMEVydGdBaDItVFFRYzllZERZTkJFajVMX1h4WGpFamRxU1JNMW9XNUx6T3lxQTQwOF9NMlZvVzNvczhvcGhU?oc=5",
       "published_at": "2026-12-23T16:16:00+00:00",
-      "generated_at": "2026-12-24T16:51:02.336144+00:00"
+      "generated_at": "2026-12-24T16:51:02.336144+00:00",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_credit": "Terra"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmREMk1RYmI4S25fWUlsOWxEdVp4T3czUldLRGdvLUdzQ1JZTFpDaUlUMEd1QW5LRExKd0tEQm5hQWM0MjFsaVI4RGRSSG9IdFo3X19Ta25SZ2tkaHB1RVJpX3RaZ1MydjBSb19lYTFFbzNQMzV0VjBhT3lLSXJmSVFfaVpzU2xlYlJWdlNKMGZ4RGhaS21BRHo3S05uUXloRkFwQzRRb0U?oc=5",
@@ -33,7 +35,9 @@
       "source": "Sheep Esports",
       "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmREMk1RYmI4S25fWUlsOWxEdVp4T3czUldLRGdvLUdzQ1JZTFpDaUlUMEd1QW5LRExKd0tEQm5hQWM0MjFsaVI4RGRSSG9IdFo3X19Ta25SZ2tkaHB1RVJpX3RaZ1MydjBSb19lYTFFbzNQMzV0VjBhT3lLSXJmSVFfaVpzU2xlYlJWdlNKMGZ4RGhaS21BRHo3S05uUXloRkFwQzRRb0U?oc=5",
       "published_at": "2026-12-22T01:54:53+00:00",
-      "generated_at": "2026-12-24T16:50:15.429413+00:00"
+      "generated_at": "2026-12-24T16:50:15.429413+00:00",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_credit": "Sheep Esports"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR2cDh4bm9DVTZmQlBOUnhGWlp0a1MzVG9pRDhUa3dwWTNQWDRUbnA4RWpqOGhlTWdlSnl3eFJrbFE2a0FxTy14blU1UHlaZTdIbHBoUW1raS1ZQ0VsaHpuSUlDakRGU0NXLUZPMVVuU1plbjB3WWVDZlg2WF9yY2NlUW1VVi1XWE1QTFhVZzhOdTVPaEY2ZA?oc=5",
@@ -44,7 +48,9 @@
       "source": "Critical Hits",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR2cDh4bm9DVTZmQlBOUnhGWlp0a1MzVG9pRDhUa3dwWTNQWDRUbnA4RWpqOGhlTWdlSnl3eFJrbFE2a0FxTy14blU1UHlaZTdIbHBoUW1raS1ZQ0VsaHpuSUlDakRGU0NXLUZPMVVuU1plbjB3WWVDZlg2WF9yY2NlUW1VVi1XWE1QTFhVZzhOdTVPaEY2ZA?oc=5",
       "published_at": "2026-12-22T11:36:02+00:00",
-      "generated_at": "2026-12-24T16:50:12.918675+00:00"
+      "generated_at": "2026-12-24T16:50:12.918675+00:00",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_credit": "Critical Hits"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWZNejctbW1BeGpzMkxQR3hCYTlmaHZGTThMUTVkSkVEX3NKTVlUX0R2Wmp1Z3d1S0E2QzZPTjhrWXFUNmw0U0hCcU8tbDQ4OGFfOTU2U1pYb2doM25rakJYQjkxN2xMVmpYV01BTEViZnRiT0RWX0VPdm9pRm5STTVNaHllNDlvX1RMT0RUeXA?oc=5",
@@ -55,7 +61,9 @@
       "source": "Dust2",
       "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWZNejctbW1BeGpzMkxQR3hCYTlmaHZGTThMUTVkSkVEX3NKTVlUX0R2Wmp1Z3d1S0E2QzZPTjhrWXFUNmw0U0hCcU8tbDQ4OGFfOTU2U1pYb2doM25rakJYQjkxN2xMVmpYV01BTEViZnRiT0RWX0VPdm9pRm5STTVNaHllNDlvX1RMT0RUeXA?oc=5",
       "published_at": "2026-12-22T18:59:00+00:00",
-      "generated_at": "2026-12-24T16:50:10.521829+00:00"
+      "generated_at": "2026-12-24T16:50:10.521829+00:00",
+      "image_url": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image_credit": "Dust2"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wQ2JocUhVdGJrUVJTelc4bE5Dbzk4T2twSkg3NUFzTFlUdHhzZDJrWEtxNzkxZ3JpS0VJ?oc=5",
