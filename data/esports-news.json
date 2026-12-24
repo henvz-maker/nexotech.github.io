@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T16:32:22.364631+00:00",
-  "count": 5,
+  "updated_at": "2026-12-24T16:34:43.559576+00:00",
+  "count": 6,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHNaaW8xMFQyZkNRV0VXWFZqbG1YS0hWeXlBYVZvTWx2R0UtVmg4LUdpcG1KZTVXNnJwazYzSWgwOUhabnFvQldtWGt0MTBSc0c0TERDaFVrNUt4RHIxNkozbDFveE1nampzakFrV3N6LXdPRlNxejFjTUtvdTFHNXdyQnVsd9IBiwFBVV95cUxQTTFXQ2hwNXU3R0F2T1ZaZ2RoUHVYUERKeEV3ZF9rOVF0VElzVHdEdUh3SnFFbXVYc0VoV3NUS29lTUhOY1FEdEJ5RC1KVU1TdjloN2FUajI3Y3BLVDlVckR3enlXY2EyRUdSd3VKZnAwYVRIOTRNazhTbnJjbUk1bkY4eHA4eTRiamRF?oc=5",
@@ -39,6 +39,15 @@
       "published_at": "2026-12-22T11:36:02+00:00"
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbGpwcS1ZV2Y3cS1KWXBPa1M2ejFtQm5rRlFjRTRZNHBkODZuY2liQldlMW01bWpzbk03TVdRbTVNMDNyZTVSeEE2OE8zUm9aT1EzZXlDb19BM0FqVHpkNEdCM180MnJTbzVuSG92VUxjcmVxNWhoRkh4d2hpakNWY2dJT0xsWU5RVmFjNFcwVHo4bXp2YWJ6cU1JX3dtdkxUcWFNX09KdThDVUgwWjVZdC10aUJRWE1XZ1lVNkhqcURYNmVSQWQ5NDdoOHZKajMyd1FMOEFIX2hBaGlRZ0NjUnd2ZVlad3BTeWM2dzFPYUpZdDhRVXV3SUNOcmo?oc=5",
+      "game": "CS2",
+      "title": "Bastidores da F1, desfecho no CS2 e início do verão movimentam os esportes não-olímpicos nesta segunda-feira - GF Esporte",
+      "summary": " Bastidores da F1, desfecho no CS2 e início do verão movimentam os esportes não-olímpicos nesta segunda-feira &nbsp;&nbsp; GF Esporte ",
+      "source": "GF Esporte",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbGpwcS1ZV2Y3cS1KWXBPa1M2ejFtQm5rRlFjRTRZNHBkODZuY2liQldlMW01bWpzbk03TVdRbTVNMDNyZTVSeEE2OE8zUm9aT1EzZXlDb19BM0FqVHpkNEdCM180MnJTbzVuSG92VUxjcmVxNWhoRkh4d2hpakNWY2dJT0xsWU5RVmFjNFcwVHo4bXp2YWJ6cU1JX3dtdkxUcWFNX09KdThDVUgwWjVZdC10aUJRWE1XZ1lVNkhqcURYNmVSQWQ5NDdoOHZKajMyd1FMOEFIX2hBaGlRZ0NjUnd2ZVlad3BTeWM2dzFPYUpZdDhRVXV3SUNOcmo?oc=5",
+      "published_at": "2026-12-22T01:58:57+00:00"
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmREMk1RYmI4S25fWUlsOWxEdVp4T3czUldLRGdvLUdzQ1JZTFpDaUlUMEd1QW5LRExKd0tEQm5hQWM0MjFsaVI4RGRSSG9IdFo3X19Ta25SZ2tkaHB1RVJpX3RaZ1MydjBSb19lYTFFbzNQMzV0VjBhT3lLSXJmSVFfaVpzU2xlYlJWdlNKMGZ4RGhaS21BRHo3S05uUXloRkFwQzRRb0U?oc=5",
       "game": "League of Legends",
       "title": "Sushee joins Maryville University's League of Legends program - Sheep Esports",
@@ -48,9 +57,5 @@
       "published_at": "2026-12-22T01:54:53+00:00"
     }
   ],
-  "collection_notes": [
-    "CS2: HTTPError",
-    "League of Legends: HTTPError",
-    "Dota 2: HTTPError"
-  ]
+  "collection_notes": []
 }
