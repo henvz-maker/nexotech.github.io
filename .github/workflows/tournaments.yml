@@ -1,0 +1,46 @@
+name: Atualizar calendário de campeonatos
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/collect_tournaments.py"
+      - ".github/workflows/tournaments.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexo-tournament-calendar
+  cancel-in-progress: true
+
+jobs:
+  update-tournaments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Consultar campeonatos na PandaScore
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+        run: python scripts/collect_tournaments.py
+      - name: Publicar calendário sem credenciais
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tournaments.json
+          if git diff --cached --quiet; then
+            echo "Calendário sem alterações."
+          else
+            git commit -m "Atualiza calendário de campeonatos"
+            git fetch origin main
+            git rebase --strategy-option=theirs origin/main
+            git push origin HEAD:main
+          fi
