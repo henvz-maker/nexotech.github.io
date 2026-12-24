@@ -1,0 +1,16 @@
+{
+  "updated_at": null,
+  "provider": "PandaScore",
+  "count": 0,
+  "tournaments": [],
+  "coverage": {
+    "games": [
+      "CS2",
+      "League of Legends",
+      "Valorant",
+      "Dota 2",
+      "Rainbow Six Siege"
+    ]
+  },
+  "errors": []
+}
