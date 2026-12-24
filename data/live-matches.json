@@ -1,0 +1,21 @@
+{
+  "updated_at": null,
+  "provider": "PandaScore",
+  "count": 0,
+  "matches": [],
+  "coverage": {
+    "available_games": [
+      "CS2",
+      "League of Legends",
+      "Valorant",
+      "Dota 2"
+    ],
+    "unavailable_games": [
+      {
+        "game": "Rainbow Six Siege",
+        "reason": "Cobertura não documentada no catálogo público da PandaScore."
+      }
+    ]
+  },
+  "errors": []
+}
