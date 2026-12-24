@@ -123,6 +123,29 @@
     .tournament-home-card .esports-label{color:var(--game-primary,#ffe600)}
     .tournament-home-card h3{color:var(--text)}
 
+    .home-tournament-card{width:100%;text-align:left;cursor:pointer;font:inherit}
+    .home-tournament-card:focus-visible{outline:2px solid var(--game-secondary,#ffe600);outline-offset:3px}
+    .home-tournament-backdrop{position:fixed;inset:0;z-index:1000;display:none;overflow:auto;padding:24px;background:rgba(2,6,12,.84);backdrop-filter:blur(8px)}
+    .home-tournament-backdrop.open{display:block}
+    .home-tournament-panel{width:min(900px,100%);margin:3vh auto;background:#0d1624;border:1px solid #2a3b52;border-radius:20px;overflow:hidden;box-shadow:0 25px 90px #000a}
+    .home-tournament-banner{min-height:210px;background:linear-gradient(120deg,#17263b,#0a111c);background-size:cover;background-position:center;position:relative;display:flex;align-items:end;padding:24px}
+    .home-tournament-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,9,16,.96),rgba(5,9,16,.08))}
+    .home-tournament-banner-inner{position:relative;z-index:1}
+    .home-tournament-banner h2{font-size:clamp(1.5rem,4vw,2.5rem);line-height:1.12;margin:7px 0}
+    .home-tournament-close{position:absolute;z-index:2;right:14px;top:14px;border:1px solid #ffffff55;background:#08111dcc;color:white;border-radius:50%;width:40px;height:40px;font-size:1.3rem;cursor:pointer}
+    .home-tournament-body{padding:22px}
+    .home-tournament-meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+    .home-tournament-pill{border:1px solid var(--line);border-radius:999px;padding:4px 9px;color:#c1cede;font-size:.75rem}
+    .home-tournament-section{margin:22px 0}
+    .home-tournament-section h3{font-size:1.08rem;margin:0 0 12px}
+    .home-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+    .home-team-item{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--line);border-radius:12px;background:#101b2b;min-width:0}
+    .home-team-item img{width:42px;height:42px;object-fit:contain;flex:none}
+    .home-team-item strong{font-size:.82rem;line-height:1.25;display:block}
+    .home-team-item small,.home-tournament-note{font-size:.75rem;color:var(--muted);line-height:1.5}
+    .home-player-list{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+    .home-player-chip{font-size:.67rem;color:#b8c9dc;border:1px solid #26384f;border-radius:999px;padding:3px 7px}
+    @media(max-width:600px){.home-tournament-backdrop{padding:8px}.home-tournament-panel{margin:1vh auto}.home-tournament-banner{min-height:165px;padding:18px}.home-tournament-body{padding:16px}.home-team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     .ad-slot{margin:28px 0;border:1px dashed #34465d;border-radius:14px;min-height:105px;display:grid;place-items:center;text-align:center;color:#657a94;background:rgba(12,20,33,.55);font-size:.75rem;letter-spacing:.08em}
     .two-col{display:grid;grid-template-columns:1.5fr .75fr;gap:22px}
     .list{display:grid;gap:12px}
@@ -239,6 +262,12 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
       <a class="live-home-link" href="./campeonatos.html">Explorar todos os campeonatos →</a>
     </section>
 
+    <div class="home-tournament-backdrop" id="homeTournamentBackdrop" aria-hidden="true">
+      <section class="home-tournament-panel" role="dialog" aria-modal="true" aria-labelledby="homeTournamentTitle">
+        <div id="homeTournamentContent"></div>
+      </section>
+    </div>
+
     <section class="section" id="games-home">
       <div class="section-head"><div><span class="eyebrow">PC e consoles</span><h2>Últimas notícias de Games</h2><p>Lançamentos, atualizações e novidades de PC, PlayStation, Xbox e Nintendo.</p></div><a class="see-all" href="./games.html">Ver todas →</a></div>
       <div class="esports-status" id="gamesStatus">Carregando notícias de Games…</div>
@@ -354,6 +383,31 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
     setInterval(loadHomeLiveMatches,60*1000);
 
 
+    let homeTournamentData=[];
+    const homeTournamentEsc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const homeSafeImage=value=>typeof value==='string'&&/^https:\/\//i.test(value)?value:'';
+    function closeHomeTournament(){
+      const backdrop=document.getElementById('homeTournamentBackdrop');
+      backdrop.classList.remove('open');backdrop.setAttribute('aria-hidden','true');document.body.style.overflow='';
+    }
+    function openHomeTournament(id){
+      const t=homeTournamentData.find(x=>String(x.id)===String(id));if(!t)return;
+      const esc=homeTournamentEsc,banner=homeSafeImage(t.image_url||t.serie_image_url||t.league_image_url);
+      const teams=Array.isArray(t.teams)?t.teams:[];
+      const teamHtml=teams.length?'<div class="home-team-grid">'+teams.map(team=>{
+        const logo=homeSafeImage(team.image_url),players=Array.isArray(team.players)?team.players:[];
+        return '<div class="home-team-item">'+(logo?'<img src="'+esc(logo)+'" alt="Escudo '+esc(team.name)+'" loading="lazy">':'<span aria-hidden="true">🏆</span>')+'<div style="min-width:0"><strong>'+esc(team.name)+'</strong><small>'+esc(team.location||team.acronym||'Equipe participante')+'</small>'+(players.length?'<div class="home-player-list">'+players.slice(0,6).map(p=>'<span class="home-player-chip">'+esc(p.nickname||p.name)+'</span>').join('')+'</div>':'')+'</div></div>';
+      }).join('')+'</div>':'<p class="home-tournament-note">A lista de participantes ainda não foi disponibilizada pela fonte para este campeonato.</p>';
+      const fmt=d=>d&&!Number.isNaN(new Date(d).getTime())?new Date(d).toLocaleDateString('pt-BR'):'';
+      const date=[fmt(t.begin_at),fmt(t.end_at)].filter(Boolean).join(' — ')||'Data a confirmar';
+      const meta=[date,t.prizepool?'Premiação: '+t.prizepool:'',t.location,t.venue,t.tier?'Nível '+t.tier:'',t.format].filter(Boolean);
+      const url=typeof t.url==='string'&&/^https?:\/\//i.test(t.url)?'<p><a class="see-all" href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">Site oficial do campeonato ↗</a></p>':'';
+      document.getElementById('homeTournamentContent').innerHTML='<div class="home-tournament-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.92),rgba(5,9,16,.12)),url(\''+esc(banner)+'\')"':'')+'><button class="home-tournament-close" id="homeTournamentClose" aria-label="Fechar">×</button><div class="home-tournament-banner-inner"><div class="eyebrow">'+esc(t.game)+' · '+(t.status==='running'?'EM ANDAMENTO':'PRÓXIMO CAMPEONATO')+'</div><h2 id="homeTournamentTitle">'+esc(t.name)+'</h2><div class="home-tournament-note">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div></div></div><div class="home-tournament-body"><div class="home-tournament-meta">'+meta.map(x=>'<span class="home-tournament-pill">'+esc(x)+'</span>').join('')+'</div><section class="home-tournament-section"><h3>Equipes participantes ('+(t.team_count??teams.length)+')</h3>'+teamHtml+'</section><section class="home-tournament-section"><h3>Sobre o campeonato</h3><p class="home-tournament-note">'+(t.has_bracket?'A competição possui chaveamento cadastrado na fonte.':'Informações de chaveamento não disponíveis para este evento.')+' A programação e os participantes podem ser atualizados pela organização.</p><p class="home-tournament-note">Os jogadores exibidos pertencem ao cadastro da equipe e não representam confirmação de escalação titular para cada partida.</p>'+url+'</section></div>';
+      const backdrop=document.getElementById('homeTournamentBackdrop');
+      backdrop.classList.add('open');backdrop.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+      document.getElementById('homeTournamentClose').addEventListener('click',closeHomeTournament);
+    }
+
     async function loadHomeTournaments(){
       const target=document.getElementById('tournamentsHomeGrid'),status=document.getElementById('tournamentsHomeStatus');
       const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -362,6 +416,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
         if(!response.ok)throw new Error('Feed indisponível');
         const data=await response.json();
         const tournaments=Array.isArray(data.tournaments)?data.tournaments:[];
+        homeTournamentData=tournaments;
         tournaments.sort((a,b)=>(a.status==='running'?-1:1)-(b.status==='running'?-1:1)||String(a.begin_at||'9999').localeCompare(String(b.begin_at||'9999')));
         const featured=tournaments.slice(0,6);
         if(!featured.length)throw new Error('Calendário vazio');
@@ -370,11 +425,18 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
           const end=t.end_at?new Date(t.end_at).toLocaleDateString('pt-BR'):'';
           const state=t.status==='running';
           const meta=[begin+(end?' — '+end:''),t.prizepool,t.location].filter(Boolean).map(esc).join(' · ');
-          return '<a class="tournament-home-card" data-game="'+esc(t.game||'')+'" href="./campeonatos.html?id='+encodeURIComponent(t.id||'')+'"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div><div class="tournament-home-meta">Ver detalhes e equipes →</div></a>';
+          return '<button type="button" class="tournament-home-card home-tournament-card" data-tournament-id="'+esc(t.id)+'" data-game="'+esc(t.game||'')+'"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div><div class="tournament-home-meta">Ver detalhes e equipes →</div></button>';
         }).join('');
+        target.querySelectorAll('[data-tournament-id]').forEach(card=>{
+          const open=()=>openHomeTournament(card.dataset.tournamentId);
+          card.addEventListener('click',open);
+          card.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();open();}});
+        });
         status.textContent=featured.length+' campeonato(s) em destaque · Atualização automática.';
       }catch(e){status.textContent='O calendário aparecerá aqui assim que a primeira coleta for concluída.';target.innerHTML='<div class="live-home-empty">Acesse a página completa para consultar o calendário.</div>';}
     }
+    document.getElementById('homeTournamentBackdrop').addEventListener('click',event=>{if(event.target.id==='homeTournamentBackdrop')closeHomeTournament();});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape')closeHomeTournament();});
     loadHomeTournaments();
     setInterval(loadHomeTournaments,5*60*1000);
 
