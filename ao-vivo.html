@@ -23,6 +23,34 @@ h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.05;margin:10px 0}.intro{max-
 .notice{border:1px solid #5a4a12;background:rgba(255,230,0,.05);border-radius:14px;padding:15px;margin:0 0 30px;color:#c9c4a0;font-size:.82rem}
 footer{border-top:1px solid var(--line);padding:20px 0;color:#71839b;font-size:.75rem}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:32px}.team{font-size:.88rem}}
+
+/* Tema global sincronizado entre todas as páginas NEXO TECH */
+:root{--theme-primary:#ffe600;--theme-secondary:#3b82f6;--theme-glow:rgba(255,230,0,.14)}
+body{transition:background .25s ease,border-color .25s ease}
+body[data-theme="Valorant"]{--theme-primary:#ff5ca8;--theme-secondary:#a855f7;--theme-glow:rgba(255,92,168,.14)}
+body[data-theme="League of Legends"]{--theme-primary:#f8fafc;--theme-secondary:#d4af37;--theme-glow:rgba(212,175,55,.14)}
+body[data-theme="Dota 2"]{--theme-primary:#22c55e;--theme-secondary:#5eead4;--theme-glow:rgba(34,197,94,.14)}
+body[data-theme="Rainbow Six Siege"]{--theme-primary:#ffe600;--theme-secondary:#111827;--theme-glow:rgba(255,230,0,.14)}
+body{background-image:radial-gradient(ellipse at 82% 0,var(--theme-glow),transparent 39%)}
+header{border-bottom-color:color-mix(in srgb,var(--theme-primary) 28%,var(--line,#1c2c43))}
+.brand b,.back,.eyebrow,.tag,.game,.esports-label,.see-all,.live-home-link,.read{color:var(--theme-primary)!important}
+h1 span{color:var(--theme-primary)!important}
+.filter.active,.filter:hover{border-color:var(--theme-primary)!important;color:var(--theme-primary)!important;background:color-mix(in srgb,var(--theme-primary) 9%,transparent)!important}
+button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
+.card:hover,.esports-card-link:hover .esports-card{border-color:var(--theme-primary);box-shadow:0 12px 35px color-mix(in srgb,var(--theme-secondary) 18%,transparent)}
+.card-link:focus-visible,.esports-card-link:focus-visible{outline-color:var(--theme-primary)}
+.section-head h2,.section-title{ text-decoration-color:var(--theme-secondary)}
+.live-home-card,.tournament-home-card{border-top:3px solid var(--game-primary,var(--theme-primary))}
+.live-home-game,.tournament-home-card .esports-label{color:var(--game-primary,var(--theme-primary))}
+.live-home-score{color:var(--game-secondary,var(--theme-primary))}
+.esports-card[data-game],.live-home-card[data-game]{border-top:3px solid var(--game-primary,var(--theme-primary))}
+.esports-card[data-game] .esports-label,.live-home-card[data-game] .live-home-game{color:var(--game-primary,var(--theme-primary))}
+.esports-card[data-game="CS2"],.live-home-card[data-game="CS2"]{--game-primary:#ffe600;--game-secondary:#3b82f6}
+.esports-card[data-game="Valorant"],.live-home-card[data-game="Valorant"]{--game-primary:#ff5ca8;--game-secondary:#a855f7}
+.esports-card[data-game="League of Legends"],.live-home-card[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}
+.esports-card[data-game="Dota 2"],.live-home-card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
+.esports-card[data-game="Rainbow Six Siege"],.live-home-card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
+
 </style>
 </head>
 <body>
@@ -35,6 +63,20 @@ footer{border-top:1px solid var(--line);padding:20px 0;color:#71839b;font-size:.
 <div class="notice" id="coverage">A cobertura depende dos dados disponibilizados pela PandaScore. Esta primeira versão exibe partidas e placares, não eventos internos do jogo em tempo real.</div>
 </main>
 <footer><div class="wrap">Dados de partidas: PandaScore. Atualização automática aproximada a cada 5 minutos.</div></footer>
+
+<script>
+(function(){
+ const themes=['CS2','Valorant','League of Legends','Dota 2','Rainbow Six Siege'];
+ window.setNexoTheme=function(game){
+  const selected=themes.includes(game)?game:'default';
+  document.body.dataset.theme=selected==='default'?'':selected;
+  try{if(selected==='default')localStorage.removeItem('nexoThemeGame');else localStorage.setItem('nexoThemeGame',selected);}catch(e){}
+ };
+ let saved='default';try{saved=localStorage.getItem('nexoThemeGame')||'default';}catch(e){}
+ window.setNexoTheme(saved);
+})();
+</script>
+
 <script>
 const GAMES=['Todos','CS2','League of Legends','Valorant','Dota 2','Rainbow Six Siege'];
 let allMatches=[],active='Todos',lastUpdate=null;
@@ -42,7 +84,7 @@ const filters=document.getElementById('filters'),target=document.getElementById(
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function render(){
  filters.innerHTML=GAMES.map(g=>'<button class="filter '+(active===g?'active':'')+'" data-game="'+esc(g)+'">'+esc(g)+'</button>').join('');
- filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;render();}));
+ filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;window.setNexoTheme(active);render();}));
  const list=allMatches.filter(m=>active==='Todos'||m.game===active);
  if(!list.length){target.innerHTML='<div class="empty">'+(active==='Todos'?'Nenhuma partida em andamento foi retornada neste momento.':'Nenhuma partida em andamento encontrada para '+esc(active)+'.')+'</div>';return;}
  target.innerHTML=list.map(m=>{
@@ -52,7 +94,7 @@ function render(){
   const image=o=>o.image_url&&/^https:\/\//i.test(o.image_url)?'<img src="'+esc(o.image_url)+'" alt="" loading="lazy" onerror="this.remove()">':'';
   const competition=[m.league,m.serie,m.tournament].filter(Boolean).join(' · ');
   const date=m.begin_at?new Date(m.begin_at).toLocaleString('pt-BR'):'';
-  return '<article class="card"><div class="card-top"><span class="game">'+esc(m.game)+'</span><span class="live">● EM ANDAMENTO</span></div><div class="teams"><div class="team">'+image(a)+'<span>'+esc(a.name)+'</span></div><span class="versus">VS</span><div class="team">'+image(b)+'<span>'+esc(b.name)+'</span></div></div><div class="scoreline"><span class="score">'+(m.results||[]).map(r=>esc(r.score)).join(' : ')+'</span><span>'+esc(m.match_type||'Partida')+'</span><span>'+(m.number_of_games?'MD'+esc(m.number_of_games):'')+'</span></div><div class="competition">'+esc(competition||m.name||'Competição não informada')+(date?' · Início: '+esc(date):'')+'</div></article>';
+  return '<article class="card" data-game="'+esc(m.game)+'"><div class="card-top"><span class="game">'+esc(m.game)+'</span><span class="live">● EM ANDAMENTO</span></div><div class="teams"><div class="team">'+image(a)+'<span>'+esc(a.name)+'</span></div><span class="versus">VS</span><div class="team">'+image(b)+'<span>'+esc(b.name)+'</span></div></div><div class="scoreline"><span class="score">'+(m.results||[]).map(r=>esc(r.score)).join(' : ')+'</span><span>'+esc(m.match_type||'Partida')+'</span><span>'+(m.number_of_games?'MD'+esc(m.number_of_games):'')+'</span></div><div class="competition">'+esc(competition||m.name||'Competição não informada')+(date?' · Início: '+esc(date):'')+'</div></article>';
  }).join('');
 }
 async function load(){
