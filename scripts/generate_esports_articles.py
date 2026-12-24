@@ -112,7 +112,7 @@ def main():
             if not generated:
                 print("Ignorada por falta de dados suficientes: " + item.get("title", ""))
                 continue
-            image_url = find_article_image(item["url"])
+            image_url = item.get("image_url")
             new_article = {
                 "id": item["url"], "game": item.get("game", "E-sports"),
                 "title": generated["title"].strip(), "excerpt": generated["excerpt"].strip(),
@@ -128,20 +128,19 @@ def main():
             added += 1
         except Exception as exc:
             print(f"Falha ao gerar '{item.get('title', '')}': {type(exc).__name__}: {exc}")
-    # Backfill images for recent existing articles when the RSS still contains them.
+    # Replace old generic Google News preview URLs with article-specific RSS images.
     feed_by_url = {x.get("url"): x for x in feed.get("items", []) if x.get("url")}
-    image_checks = 0
-    for article in articles[:12]:
-        if article.get("image_url") or not article.get("source_url"):
-            continue
-        source_item = feed_by_url.get(article["source_url"])
-        if not source_item or image_checks >= 12:
-            continue
-        image_checks += 1
-        image_url = find_article_image(article["source_url"])
-        if image_url:
-            article["image_url"] = image_url
+    used_images = set()
+    for article in articles:
+        source_item = feed_by_url.get(article.get("source_url"))
+        candidate = source_item.get("image_url") if source_item else None
+        if candidate and candidate not in used_images:
+            article["image_url"] = candidate
             article["image_credit"] = article.get("source", "Fonte original")
+            used_images.add(candidate)
+        else:
+            article.pop("image_url", None)
+            article.pop("image_credit", None)
 
     articles = articles[:300]
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
