@@ -145,7 +145,35 @@
     .notice{font-size:.75rem;color:#8295ad;margin-top:14px}
     @media(max-width:850px){nav{display:none}.menu{display:block}.search{width:150px}.hero-grid,.two-col{grid-template-columns:1fr}.side-stack{grid-template-columns:1fr 1fr}.cards{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:560px){.wrap{width:min(100% - 24px,var(--max))}.head{min-height:68px}.search{display:none}.hero{padding-top:25px}.feature{min-height:430px}.feature-content{left:21px;right:21px;bottom:23px}.chip-art{right:7%;top:9%;width:160px;height:160px}.side-stack,.cards{grid-template-columns:1fr}.side-card{min-height:165px}.thumb{height:190px}.footer-grid{grid-template-columns:1fr}.ticker .wrap{font-size:.72rem}.section-head h2{font-size:1.35rem}}
-  </style>
+  
+/* Tema global sincronizado entre todas as páginas NEXO TECH */
+:root{--theme-primary:#ffe600;--theme-secondary:#3b82f6;--theme-glow:rgba(255,230,0,.14)}
+body{transition:background .25s ease,border-color .25s ease}
+body[data-theme="Valorant"]{--theme-primary:#ff5ca8;--theme-secondary:#a855f7;--theme-glow:rgba(255,92,168,.14)}
+body[data-theme="League of Legends"]{--theme-primary:#f8fafc;--theme-secondary:#d4af37;--theme-glow:rgba(212,175,55,.14)}
+body[data-theme="Dota 2"]{--theme-primary:#22c55e;--theme-secondary:#5eead4;--theme-glow:rgba(34,197,94,.14)}
+body[data-theme="Rainbow Six Siege"]{--theme-primary:#ffe600;--theme-secondary:#111827;--theme-glow:rgba(255,230,0,.14)}
+body{background-image:radial-gradient(ellipse at 82% 0,var(--theme-glow),transparent 39%)}
+header{border-bottom-color:color-mix(in srgb,var(--theme-primary) 28%,var(--line,#1c2c43))}
+.brand b,.back,.eyebrow,.tag,.game,.esports-label,.see-all,.live-home-link,.read{color:var(--theme-primary)!important}
+h1 span{color:var(--theme-primary)!important}
+.filter.active,.filter:hover{border-color:var(--theme-primary)!important;color:var(--theme-primary)!important;background:color-mix(in srgb,var(--theme-primary) 9%,transparent)!important}
+button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
+.card:hover,.esports-card-link:hover .esports-card{border-color:var(--theme-primary);box-shadow:0 12px 35px color-mix(in srgb,var(--theme-secondary) 18%,transparent)}
+.card-link:focus-visible,.esports-card-link:focus-visible{outline-color:var(--theme-primary)}
+.section-head h2,.section-title{ text-decoration-color:var(--theme-secondary)}
+.live-home-card,.tournament-home-card{border-top:3px solid var(--game-primary,var(--theme-primary))}
+.live-home-game,.tournament-home-card .esports-label{color:var(--game-primary,var(--theme-primary))}
+.live-home-score{color:var(--game-secondary,var(--theme-primary))}
+.esports-card[data-game],.live-home-card[data-game]{border-top:3px solid var(--game-primary,var(--theme-primary))}
+.esports-card[data-game] .esports-label,.live-home-card[data-game] .live-home-game{color:var(--game-primary,var(--theme-primary))}
+.esports-card[data-game="CS2"],.live-home-card[data-game="CS2"]{--game-primary:#ffe600;--game-secondary:#3b82f6}
+.esports-card[data-game="Valorant"],.live-home-card[data-game="Valorant"]{--game-primary:#ff5ca8;--game-secondary:#a855f7}
+.esports-card[data-game="League of Legends"],.live-home-card[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}
+.esports-card[data-game="Dota 2"],.live-home-card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
+.esports-card[data-game="Rainbow Six Siege"],.live-home-card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
+
+</style>
 </head>
 <body>
   <div class="topline"></div>
@@ -230,7 +258,21 @@
     </div>
     <div class="wrap copyright">© <span id="year"></span> NEXO TECH. Todos os direitos reservados. <span style="float:right">Protótipo inicial</span></div>
   </footer>
-  <script>
+  
+<script>
+(function(){
+ const themes=['CS2','Valorant','League of Legends','Dota 2','Rainbow Six Siege'];
+ window.setNexoTheme=function(game){
+  const selected=themes.includes(game)?game:'default';
+  document.body.dataset.theme=selected==='default'?'':selected;
+  try{if(selected==='default')localStorage.removeItem('nexoThemeGame');else localStorage.setItem('nexoThemeGame',selected);}catch(e){}
+ };
+ let saved='default';try{saved=localStorage.getItem('nexoThemeGame')||'default';}catch(e){}
+ window.setNexoTheme(saved);
+})();
+</script>
+
+<script>
     document.getElementById('year').textContent = new Date().getFullYear();
 
     async function loadHomeEsports(){
@@ -252,7 +294,7 @@
           const image = article.image_url && (article.image_url.startsWith('https://') || article.image_url.startsWith('http://'))
             ? '<img class="esports-thumb" src="' + escapeHtml(article.image_url) + '" alt="Imagem da notícia: ' + escapeHtml(article.title) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'
             : '';
-          return '<a class="esports-card-link" href="' + escapeHtml(destination || '#esports-home') + '" target="' + (destination ? '_blank' : '_self') + '" rel="noopener noreferrer" aria-label="Abrir notícia: ' + escapeHtml(article.title) + '"><article class="esports-card">' + image + '<div class="esports-card-content"><span class="esports-label">' + escapeHtml(article.game || 'E-sports') + '</span><h3>' + escapeHtml(article.title) + '</h3><p>' + escapeHtml(article.excerpt || article.body || 'Confira os detalhes na fonte original.') + '</p><div class="meta"><span>' + escapeHtml(article.source || 'Fonte original') + (dateLabel ? ' · ' + dateLabel : '') + '</span></div></div></article></a>';
+          return '<a class="esports-card-link" href="' + escapeHtml(destination || '#esports-home') + '" target="' + (destination ? '_blank' : '_self') + '" rel="noopener noreferrer" aria-label="Abrir notícia: ' + escapeHtml(article.title) + '"><article class="esports-card" data-game="' + escapeHtml(article.game || '') + '">' + image + '<div class="esports-card-content"><span class="esports-label">' + escapeHtml(article.game || 'E-sports') + '</span><h3>' + escapeHtml(article.title) + '</h3><p>' + escapeHtml(article.excerpt || article.body || 'Confira os detalhes na fonte original.') + '</p><div class="meta"><span>' + escapeHtml(article.source || 'Fonte original') + (dateLabel ? ' · ' + dateLabel : '') + '</span></div></div></article></a>';
         }).join('');
         status.textContent = 'As ' + latest.length + ' matérias mais recentes, atualizadas automaticamente.';
       } catch (error) {
@@ -284,7 +326,7 @@
           const a=teams[0]||{name:'Equipe a confirmar'},b=teams[1]||{name:'Equipe a confirmar'};
           const scores=Array.isArray(match.results)?match.results.map(r=>r.score):[];
           const event=[match.league,match.serie,match.tournament].filter(Boolean).join(' · ')||match.name||'Competição não informada';
-          return '<article class="live-home-card"><div class="live-home-top"><span class="live-home-game">'+esc(match.game||'E-sports')+'</span><span class="live-home-pulse">● EM ANDAMENTO</span></div><div class="live-home-teams"><span class="live-home-team">'+esc(a.name)+'</span><span class="live-home-vs">VS</span><span class="live-home-team">'+esc(b.name)+'</span></div><div class="live-home-score">'+(scores.length? scores.map(esc).join(' : '):'Placar indisponível')+'</div><div class="live-home-event">'+esc(event)+'</div></article>';
+          return '<article class="live-home-card" data-game="' + esc(match.game || '') + '"><div class="live-home-top"><span class="live-home-game">'+esc(match.game||'E-sports')+'</span><span class="live-home-pulse">● EM ANDAMENTO</span></div><div class="live-home-teams"><span class="live-home-team">'+esc(a.name)+'</span><span class="live-home-vs">VS</span><span class="live-home-team">'+esc(b.name)+'</span></div><div class="live-home-score">'+(scores.length? scores.map(esc).join(' : '):'Placar indisponível')+'</div><div class="live-home-event">'+esc(event)+'</div></article>';
         }).join('');
       }catch(error){
         status.textContent='Não foi possível carregar as partidas neste momento.';
