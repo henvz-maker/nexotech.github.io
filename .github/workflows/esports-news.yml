@@ -1,6 +1,10 @@
 name: Atualizar notícias de E-sports
 
 on:
+  push:
+    paths:
+      - 'scripts/collect_esports_news.py'
+      - '.github/workflows/esports-news.yml'
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
