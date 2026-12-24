@@ -22,7 +22,7 @@ MAX_AGE=timedelta(days=4)
 MAX_ITEMS=100
 
 def clean(value):
-    return re.sub(r"\\s+"," ",html.unescape(value or "")).strip()
+    return re.sub(r"\s+"," ",html.unescape(value or "")).strip()
 
 def fetch(query):
     params=urllib.parse.urlencode({"q":query,"hl":"pt-BR","gl":"BR","ceid":"BR:pt-419"})
@@ -52,7 +52,7 @@ def main():
                     source=clean(source_node.text if source_node is not None else "") or "Google Notícias"
                     if not title or not link or not published or published<cutoff: continue
                     # Exclude obvious competitive-scene headlines from the general games desk.
-                    if re.search(r"\\b(esports?|e-sports|campeonato|qualificat[oó]ria|roster|line[- ]?up)\\b",title,re.I):
+                    if re.search(r"\b(esports?|e-sports|campeonato|qualificat[oó]ria|roster|line[- ]?up)\b",title,re.I):
                         continue
                     items.setdefault(link.split("&",1)[0],{
                         "id":link.split("&",1)[0],"platform":platform,"game":platform,
