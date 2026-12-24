@@ -219,7 +219,7 @@
         target.innerHTML = latest.map(article => {
           const date = article.published_at || article.generated_at;
           const dateLabel = date && !Number.isNaN(new Date(date).getTime()) ? new Date(date).toLocaleDateString('pt-BR') : '';
-          const image = article.image_url && /^https?:\\/\\//i.test(article.image_url)
+          const image = article.image_url && (article.image_url.startsWith('https://') || article.image_url.startsWith('http://'))
             ? '<a href="' + escapeHtml(article.source_url || '#') + '" target="_blank" rel="noopener noreferrer"><img class="esports-thumb" src="' + escapeHtml(article.image_url) + '" alt="Imagem da notícia: ' + escapeHtml(article.title) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></a>'
             : '';
           return '<article class="esports-card">' + image + '<div class="esports-card-content"><span class="esports-label">' + escapeHtml(article.game || 'E-sports') + '</span><h3>' + escapeHtml(article.title) + '</h3><p>' + escapeHtml(article.excerpt || article.body || 'Confira os detalhes na fonte original.') + '</p><div class="meta"><span>' + escapeHtml(article.source || 'Fonte original') + (dateLabel ? ' · ' + dateLabel : '') + '</span><a class="see-all" href="' + escapeHtml(article.source_url || '#') + '" target="_blank" rel="noopener noreferrer">Ler matéria ↗</a></div></div></article>';
