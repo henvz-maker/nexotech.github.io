@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-24T18:40:25.101378+00:00",
-  "count": 7,
+  "updated_at": "2026-12-24T19:41:10.422351+00:00",
+  "count": 8,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
+      "game": "CS2",
+      "title": "Jogador da FURIA fica em 19º em ranking mundial de CS2",
+      "excerpt": "Atleta da equipe foi eleito o 19º melhor do mundo em 2026.",
+      "body": "Um jogador da FURIA foi eleito o 19º melhor do mundo de Counter-Strike 2 em 2026, segundo o título publicado pela Rádio Itatiaia. A informação disponível não identifica o atleta.",
+      "source": "Rádio Itatiaia",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
+      "published_at": "2026-12-24T19:15:17+00:00",
+      "generated_at": "2026-12-24T19:41:08.657567+00:00"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlk4elNBRW16OVA4YzlTUmxpRG9HMnRVMTN6MEZ4ajExVnpHdnFELUh5RXlFRWlKMm9vYUFWVUtSVEIxX1pBXzFhSXlrNTBQa2w1NS1FNkc1SlRYckFfRGgyaFN4SEs1NGRPVUlKVHNkZDZKTTFxSHR1aXdPbExXblZrX0dkWllvSWs3NjlITXYyY3dKd0dBRXFCRDQzUG1Q?oc=5",
       "game": "CS2",
