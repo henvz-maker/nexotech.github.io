@@ -41,6 +41,6 @@ jobs:
           else
             git commit -m "Atualiza partidas ao vivo"
             git fetch origin main
-            git rebase origin/main
+            git rebase --strategy-option=theirs origin/main
             git push origin HEAD:main
           fi
