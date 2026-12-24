@@ -14,13 +14,18 @@ header{border-bottom:1px solid var(--line);background:#080e19}.head{min-height:7
 h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.05;margin:10px 0}.intro{max-width:720px;color:var(--muted)}
 .toolbar{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0}.filter{border:1px solid var(--line);background:#0c1421;color:#b8c9dc;border-radius:999px;padding:8px 14px;cursor:pointer}.filter.active,.filter:hover{border-color:var(--accent);color:var(--accent)}
 .status{color:var(--muted);font-size:.82rem;margin:12px 0 18px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;padding-bottom:36px}
-.card{border:1px solid var(--line);border-radius:17px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:18px;min-width:0}
+.card{border:1px solid var(--line);border-radius:17px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:18px;min-width:0;width:100%;color:var(--text);font:inherit;text-align:left;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s}.card:hover{transform:translateY(-3px);border-color:var(--theme-primary);box-shadow:0 12px 30px color-mix(in srgb,var(--theme-secondary) 16%,transparent)}.card:focus-visible{outline:2px solid var(--theme-primary);outline-offset:3px}.card-cta{display:block;margin-top:12px;color:var(--theme-primary);font-size:.75rem;font-weight:800;letter-spacing:.04em}
 .card-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.game{color:var(--accent);font-size:.72rem;font-weight:900;letter-spacing:.1em;text-transform:uppercase}.live{color:#ff647c;font-size:.7rem;font-weight:900;letter-spacing:.1em}
 .teams{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:18px 0}.team{display:flex;align-items:center;gap:10px;min-width:0;font-weight:800}.team:last-child{justify-content:flex-end;text-align:right}.team img{width:34px;height:34px;object-fit:contain;border-radius:8px;background:#172438}.team span{overflow-wrap:anywhere}.versus{color:var(--muted);font-size:.75rem;font-weight:900}
 .scoreline{display:flex;gap:10px;align-items:center;color:var(--muted);font-size:.82rem;flex-wrap:wrap}.score{color:var(--text);font-size:1.1rem;font-weight:900}
 .competition{border-top:1px solid var(--line);margin-top:14px;padding-top:12px;color:var(--muted);font-size:.78rem}
 .empty{border:1px dashed #34465d;border-radius:16px;padding:25px;color:var(--muted);grid-column:1/-1}
 .notice{border:1px solid #5a4a12;background:rgba(255,230,0,.05);border-radius:14px;padding:15px;margin:0 0 30px;color:#c9c4a0;font-size:.82rem}
+.detail-overlay{position:fixed;inset:0;z-index:1000;background:rgba(2,6,13,.82);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}
+.detail-overlay.open{display:flex}.detail-panel{width:min(900px,100%);max-height:min(88vh,900px);overflow:auto;background:#0b1422;border:1px solid var(--line);border-top:3px solid var(--theme-primary);border-radius:20px;padding:22px;box-shadow:0 25px 80px #0009}
+.detail-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.detail-kicker{color:var(--theme-primary);font-size:.72rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase}.detail-title{font-size:clamp(1.35rem,3vw,2rem);line-height:1.2;margin:7px 0 4px}.detail-close{border:1px solid var(--line);background:#111e30;color:var(--text);border-radius:10px;padding:8px 12px;cursor:pointer}
+.detail-summary{color:var(--muted);font-size:.88rem;margin:8px 0 18px}.detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.detail-section{background:#101a2a;border:1px solid var(--line);border-radius:14px;padding:15px;min-width:0}.detail-section h3{margin:0 0 10px;font-size:.95rem;color:var(--theme-primary)}.detail-section p{margin:6px 0;color:#c5d2e2;font-size:.83rem}.detail-muted{color:var(--muted)!important}.detail-team{padding:10px 0;border-top:1px solid var(--line)}.detail-team:first-of-type{border-top:0}.detail-team-name{font-weight:850;margin-bottom:6px}.player-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.player{display:flex;align-items:center;gap:8px;min-width:0;color:#c5d2e2;font-size:.77rem}.player img{width:28px;height:28px;object-fit:cover;border-radius:50%;background:#1c2c43}.player span{overflow-wrap:anywhere}.detail-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.detail-links a{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:9px 12px;color:var(--theme-primary);font-size:.8rem;font-weight:800}.detail-footnote{border-left:3px solid var(--theme-secondary);padding:10px 12px;margin-top:14px;color:var(--muted);font-size:.77rem;background:#0e1928}
+@media(max-width:650px){.detail-panel{padding:16px}.detail-grid{grid-template-columns:1fr}.player-list{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:20px 0;color:#71839b;font-size:.75rem}
 @media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:32px}.team{font-size:.88rem}}
 
@@ -72,6 +77,12 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 <section class="grid" id="matches"><div class="empty">Consultando partidas em andamento…</div></section>
 <div class="notice" id="coverage">A cobertura depende dos dados disponibilizados pela PandaScore. Esta primeira versão exibe partidas e placares, não eventos internos do jogo em tempo real.</div>
 </main>
+<div class="detail-overlay" id="matchDetail" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+ <div class="detail-panel">
+  <div class="detail-head"><div><div class="detail-kicker" id="detailGame">Detalhes da partida</div><h2 class="detail-title" id="detailTitle">Partida</h2><div class="detail-summary" id="detailSummary"></div></div><button class="detail-close" id="closeDetail" type="button" aria-label="Fechar detalhes">✕ Fechar</button></div>
+  <div id="detailBody"></div>
+ </div>
+</div>
 <footer><div class="wrap">Dados de partidas: PandaScore. Atualização automática aproximada a cada 5 minutos.</div></footer>
 
 <script>
@@ -104,7 +115,7 @@ function render(){
   const image=o=>o.image_url&&/^https:\/\//i.test(o.image_url)?'<img src="'+esc(o.image_url)+'" alt="" loading="lazy" onerror="this.remove()">':'';
   const competition=[m.league,m.serie,m.tournament].filter(Boolean).join(' · ');
   const date=m.begin_at?new Date(m.begin_at).toLocaleString('pt-BR'):'';
-  return '<article class="card" data-game="'+esc(m.game)+'"><div class="card-top"><span class="game">'+esc(m.game)+'</span><span class="live">● EM ANDAMENTO</span></div><div class="teams"><div class="team">'+image(a)+'<span>'+esc(a.name)+'</span></div><span class="versus">VS</span><div class="team">'+image(b)+'<span>'+esc(b.name)+'</span></div></div><div class="scoreline"><span class="score">'+(m.results||[]).map(r=>esc(r.score)).join(' : ')+'</span><span>'+esc(m.match_type||'Partida')+'</span><span>'+(m.number_of_games?'MD'+esc(m.number_of_games):'')+'</span></div><div class="competition">'+esc(competition||m.name||'Competição não informada')+(date?' · Início: '+esc(date):'')+'</div></article>';
+  return '<button type="button" class="card" data-game="'+esc(m.game)+'" data-match-id="'+esc(m.id)+'" aria-label="Ver detalhes da partida '+esc(a.name)+' contra '+esc(b.name)+'"><div class="card-top"><span class="game">'+esc(m.game)+'</span><span class="live">● EM ANDAMENTO</span></div><div class="teams"><div class="team">'+image(a)+'<span>'+esc(a.name)+'</span></div><span class="versus">VS</span><div class="team">'+image(b)+'<span>'+esc(b.name)+'</span></div></div><div class="scoreline"><span class="score">'+(m.results||[]).map(r=>esc(r.score)).join(' : ')+'</span><span>'+esc(m.match_type||'Partida')+'</span><span>'+(m.number_of_games?'MD'+esc(m.number_of_games):'')+'</span></div><div class="competition">'+esc(competition||m.name||'Competição não informada')+(date?' · Início: '+esc(date):'')+'</div><span class="card-cta">VER DETALHES DA PARTIDA ↗</span></button>';
  }).join('');
 }
 async function load(){
@@ -117,8 +128,43 @@ async function load(){
   const unavailable=(data.coverage?.unavailable_games||[]).map(x=>x.game);
   if(unavailable.length)coverage.textContent='Observação: a PandaScore não documenta cobertura de partidas para '+unavailable.join(', ')+' no catálogo público consultado. Estamos exibindo os jogos disponíveis. A versão gratuita mostra partidas e placares, não eventos internos em tempo real.';
   render();
+  const requested=new URLSearchParams(window.location.search).get('match');
+  if(requested){const selected=allMatches.find(m=>String(m.id)===String(requested));if(selected)openMatchDetails(selected);}
  }catch(e){statusEl.textContent='Não foi possível carregar o feed de partidas.';target.innerHTML='<div class="empty">A integração está sendo configurada. Tente novamente em alguns minutos.</div>';}
 }
+
+function openMatchDetails(match){
+ const modal=document.getElementById('matchDetail'),body=document.getElementById('detailBody');
+ const opponents=Array.isArray(match.opponents)?match.opponents:[];
+ const safeLink=(url,label)=>url&&/^https?:\\/\\//i.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':'';
+ const playersFor=team=>{
+  const players=Array.isArray(team.players)?team.players:[];
+  if(!players.length)return '<p class="detail-muted">Elenco de jogadores não fornecido pela fonte para esta equipe.</p>';
+  return '<div class="player-list">'+players.map(p=>'<div class="player">'+(p.image_url&&/^https?:\\/\\//i.test(p.image_url)?'<img src="'+esc(p.image_url)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<span>'+esc(p.name)+(p.role?' · '+esc(p.role):'')+(p.nationality?' · '+esc(p.nationality):'')+'</span></div>').join('')+'</div>';
+ };
+ const teams=opponents.map(team=>'<div class="detail-team"><div class="detail-team-name">'+esc(team.name)+'</div>'+playersFor(team)+'</div>').join('');
+ const score=(match.results||[]).map(r=>r.score).join(' : ')||'Ainda sem placar';
+ const streams=(match.streams||[]).map((stream,i)=>safeLink(stream.url,'Assistir transmissão '+(stream.language?'('+stream.language+')':(i+1)))).filter(Boolean).join('');
+ const when=match.begin_at?new Date(match.begin_at).toLocaleString('pt-BR'):'Horário não informado';
+ const format=match.number_of_games?'MD'+match.number_of_games:'Formato não informado';
+ const game=match.game||'E-sports';
+ document.getElementById('detailGame').textContent=game+' · PARTIDA AO VIVO';
+ document.getElementById('detailTitle').textContent=match.name||opponents.map(t=>t.name).join(' vs ')||'Detalhes da partida';
+ document.getElementById('detailSummary').textContent=[match.league,match.serie,match.tournament].filter(Boolean).join(' · ')||'Competição não informada';
+ body.innerHTML='<div class="detail-grid">'+
+  '<section class="detail-section"><h3>Placar da série</h3><p><strong style="font-size:1.55rem;color:var(--text)">'+esc(score)+'</strong></p><p>'+esc(format)+' · '+esc(match.status||'Status indisponível')+'</p><p class="detail-muted">Início: '+esc(when)+'</p></section>'+
+  '<section class="detail-section"><h3>Mapa e andamento</h3><p class="detail-muted">Mapa atual: não disponibilizado pelo feed Fixtures gratuito.</p><p class="detail-muted">Round atual: requer dados Live Basic da PandaScore para CS2.</p><p class="detail-muted">Veto e ordem de picks/bans: não constam nos dados recebidos desta partida.</p></section>'+
+  '<section class="detail-section"><h3>Equipes e jogadores</h3>'+(teams||'<p class="detail-muted">Equipes ainda não identificadas.</p>')+'</section>'+
+  '<section class="detail-section"><h3>Estatísticas individuais</h3><p class="detail-muted">K/D/A, dano, economia, vida e desempenho por round não são fornecidos pelo plano Fixtures. Quando houver cobertura Live compatível, estes dados poderão ser adicionados.</p></section>'+
+  '</div><div class="detail-links">'+streams+'</div><div class="detail-footnote">Os nomes exibidos em “Equipes e jogadores” representam o elenco cadastrado da equipe na fonte, não uma confirmação de escalação titular para esta partida. O NEXO TECH não estima rounds, vetos ou estatísticas ausentes.</div>';
+ modal.classList.add('open');document.body.style.overflow='hidden';document.getElementById('closeDetail').focus();
+}
+function closeMatchDetails(){document.getElementById('matchDetail').classList.remove('open');document.body.style.overflow='';}
+document.getElementById('matches').addEventListener('click',event=>{const card=event.target.closest('[data-match-id]');if(!card)return;const match=allMatches.find(m=>String(m.id)===card.dataset.matchId);if(match)openMatchDetails(match);});
+document.getElementById('closeDetail').addEventListener('click',closeMatchDetails);
+document.getElementById('matchDetail').addEventListener('click',event=>{if(event.target.id==='matchDetail')closeMatchDetails();});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMatchDetails();});
+
 load();setInterval(load,60000);
 </script>
 </body>
