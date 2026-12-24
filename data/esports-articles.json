@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T20:35:33.492581+00:00",
+  "updated_at": "2026-12-24T21:24:09.738894+00:00",
   "count": 8,
   "articles": [
     {
@@ -55,7 +55,13 @@
       "published_at": "2026-12-22T01:54:53+00:00",
       "generated_at": "2026-12-24T16:50:15.429413+00:00",
       "publisher_url": "https://www.sheepesports.com/pt/articles/sushee-joins-maryville-university-s-league-of-legends-program/en",
-      "image_fallback_checked_at": "2026-12-24T20:24:24.984939+00:00"
+      "image_fallback_checked_at": "2026-12-24T21:24:09.738781+00:00",
+      "image_fallback_version": 2,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/League_championship_series_logo_2021.svg/1280px-League_championship_series_logo_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Riot Games — Public domain",
+      "image_origin": "Wikimedia Commons",
+      "image_license": "Public domain",
+      "image_page": "https://commons.wikimedia.org/wiki/File:League_championship_series_logo_2021.svg"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR2cDh4bm9DVTZmQlBOUnhGWlp0a1MzVG9pRDhUa3dwWTNQWDRUbnA4RWpqOGhlTWdlSnl3eFJrbFE2a0FxTy14blU1UHlaZTdIbHBoUW1raS1ZQ0VsaHpuSUlDakRGU0NXLUZPMVVuU1plbjB3WWVDZlg2WF9yY2NlUW1VVi1XWE1QTFhVZzhOdTVPaEY2ZA?oc=5",
