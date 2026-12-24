@@ -103,6 +103,15 @@
     .live-home-link{display:inline-flex;margin-top:15px;color:var(--blue);font-size:.84rem;font-weight:800}
     @media(max-width:850px){.live-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:560px){.live-home-grid{grid-template-columns:1fr}}
+
+    .tournament-home-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .tournament-home-card{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:15px;min-width:0}
+    .tournament-home-card h3{font-size:.96rem;line-height:1.3;margin:9px 0}
+    .tournament-home-meta{font-size:.74rem;color:var(--muted);margin-top:8px}
+    .tournament-home-state{font-size:.65rem;font-weight:900;letter-spacing:.08em;color:#63e6be}
+    .tournament-home-state.live{color:#ff647c}
+    @media(max-width:850px){.tournament-home-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.tournament-home-grid{grid-template-columns:1fr}}
     .ad-slot{margin:28px 0;border:1px dashed #34465d;border-radius:14px;min-height:105px;display:grid;place-items:center;text-align:center;color:#657a94;background:rgba(12,20,33,.55);font-size:.75rem;letter-spacing:.08em}
     .two-col{display:grid;grid-template-columns:1.5fr .75fr;gap:22px}
     .list{display:grid;gap:12px}
@@ -135,7 +144,7 @@
         <span class="brandmark">N</span><span>NEXO TECH<small>TECNOLOGIA • GAMES • IA</small></span>
       </a>
       <nav aria-label="Navegação principal">
-        <a class="active" href="#">Início</a><a href="./games.html">Games</a><a href="./esports.html">E-sports</a><a href="./ao-vivo.html">Ao vivo</a>
+        <a class="active" href="#">Início</a><a href="./games.html">Games</a><a href="./esports.html">E-sports</a><a href="./ao-vivo.html">Ao vivo</a><a href="./campeonatos.html">Campeonatos</a>
       </nav>
       <div class="head-actions">
         <input class="search" id="search" type="search" placeholder="Buscar notícias..." aria-label="Buscar notícias">
@@ -164,6 +173,14 @@
       <div class="esports-status" id="liveHomeStatus">Carregando partidas…</div>
       <div class="live-home-grid" id="liveHomeMatches"><div class="live-home-empty">Consultando partidas em andamento…</div></div>
       <a class="live-home-link" href="./ao-vivo.html">Ver todos os jogos e filtros →</a>
+    </section>
+
+
+    <section class="section" id="tournaments-home">
+      <div class="section-head"><div><span class="eyebrow">Calendário competitivo</span><h2>Campeonatos em andamento e próximos</h2><p>Veja os torneios do cenário competitivo e acompanhe as datas.</p></div><a class="see-all" href="./campeonatos.html">Ver calendário completo →</a></div>
+      <div class="esports-status" id="tournamentsHomeStatus">Carregando campeonatos…</div>
+      <div class="tournament-home-grid" id="tournamentsHomeGrid"><div class="live-home-empty">Consultando calendário…</div></div>
+      <a class="live-home-link" href="./campeonatos.html">Explorar todos os campeonatos →</a>
     </section>
 
     <section class="section" id="games-home">
@@ -197,7 +214,7 @@
   <footer>
     <div class="wrap footer-grid">
       <div><a class="brand" href="#"><span class="brandmark">N</span><span>NEXO TECH<small>TECNOLOGIA • GAMES • IA</small></span></a><p>Informação, inovação e entretenimento em um só lugar. O futuro acontece agora.</p></div>
-      <div><h4>Explore</h4><div class="footer-links"><a href="./games.html">Games</a><a href="./esports.html">E-sports</a><a href="./ao-vivo.html">Partidas ao vivo</a></div></div>
+      <div><h4>Explore</h4><div class="footer-links"><a href="./games.html">Games</a><a href="./esports.html">E-sports</a><a href="./ao-vivo.html">Partidas ao vivo</a><a href="./campeonatos.html">Campeonatos</a></div></div>
       <div><h4>Institucional</h4><div class="footer-links"><a href="#sobre">Sobre o NEXO TECH</a><a href="#contato">Contato</a><a href="#privacidade">Política de Privacidade</a><a href="#termos">Termos de Uso</a></div></div>
     </div>
     <div class="wrap copyright">© <span id="year"></span> NEXO TECH. Todos os direitos reservados. <span style="float:right">Protótipo inicial</span></div>
@@ -265,6 +282,31 @@
     }
     loadHomeLiveMatches();
     setInterval(loadHomeLiveMatches,60*1000);
+
+
+    async function loadHomeTournaments(){
+      const target=document.getElementById('tournamentsHomeGrid'),status=document.getElementById('tournamentsHomeStatus');
+      const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+      try{
+        const response=await fetch('./data/tournaments.json?t='+Date.now(),{cache:'no-store'});
+        if(!response.ok)throw new Error('Feed indisponível');
+        const data=await response.json();
+        const tournaments=Array.isArray(data.tournaments)?data.tournaments:[];
+        tournaments.sort((a,b)=>(a.status==='running'?-1:1)-(b.status==='running'?-1:1)||String(a.begin_at||'9999').localeCompare(String(b.begin_at||'9999')));
+        const featured=tournaments.slice(0,6);
+        if(!featured.length)throw new Error('Calendário vazio');
+        target.innerHTML=featured.map(t=>{
+          const begin=t.begin_at?new Date(t.begin_at).toLocaleDateString('pt-BR'):'Data a confirmar';
+          const end=t.end_at?new Date(t.end_at).toLocaleDateString('pt-BR'):'';
+          const state=t.status==='running';
+          const meta=[begin+(end?' — '+end:''),t.prizepool,t.location].filter(Boolean).map(esc).join(' · ');
+          return '<article class="tournament-home-card"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div></article>';
+        }).join('');
+        status.textContent=featured.length+' campeonato(s) em destaque · Atualização automática.';
+      }catch(e){status.textContent='O calendário aparecerá aqui assim que a primeira coleta for concluída.';target.innerHTML='<div class="live-home-empty">Acesse a página completa para consultar o calendário.</div>';}
+    }
+    loadHomeTournaments();
+    setInterval(loadHomeTournaments,5*60*1000);
 
     async function loadHomeGames(){
       const target=document.getElementById('gamesCards'), status=document.getElementById('gamesStatus');
