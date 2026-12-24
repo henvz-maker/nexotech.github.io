@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'scripts/collect_esports_news.py'
+      - 'scripts/generate_esports_articles.py'
       - '.github/workflows/esports-news.yml'
   schedule:
     - cron: "*/30 * * * *"
