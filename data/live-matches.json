@@ -1,8 +1,56 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-24T22:29:06.877100+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1882383,
+      "game": "CS2",
+      "name": "Lower Bracket Semifinal: CHO vs OverDrive",
+      "status": "running",
+      "begin_at": "2026-12-24T19:41:04Z",
+      "scheduled_at": "2026-12-24T19:40:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "name": "Team chopper",
+          "image_url": null
+        },
+        {
+          "name": "Team OverDrive",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139800,
+          "score": 1
+        },
+        {
+          "team_id": 137745,
+          "score": 1
+        }
+      ],
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.youtube.com/@betboomesports/live"
+        },
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/betboom_sb_cs"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
@@ -13,7 +61,7 @@
     "unavailable_games": [
       {
         "game": "Rainbow Six Siege",
-        "reason": "Cobertura não documentada no catálogo público da PandaScore."
+        "reason": "O catálogo público e a referência de planos consultados da PandaScore não documentam endpoint de partidas para Rainbow Six Siege."
       }
     ]
   },
