@@ -370,7 +370,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
           const end=t.end_at?new Date(t.end_at).toLocaleDateString('pt-BR'):'';
           const state=t.status==='running';
           const meta=[begin+(end?' — '+end:''),t.prizepool,t.location].filter(Boolean).map(esc).join(' · ');
-          return '<article class="tournament-home-card" data-game="'+esc(t.game||'')+'"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div></article>';
+          return '<a class="tournament-home-card" data-game="'+esc(t.game||'')+'" href="./campeonatos.html?id='+encodeURIComponent(t.id||'')+'"><span class="esports-label">'+esc(t.game||'E-sports')+'</span><div class="tournament-home-state '+(state?'live':'')+'">● '+(state?'EM ANDAMENTO':'PRÓXIMO EVENTO')+'</div><h3>'+esc(t.name)+'</h3><div class="tournament-home-meta">'+meta+'</div><div class="tournament-home-meta">Ver detalhes e equipes →</div></a>';
         }).join('');
         status.textContent=featured.length+' campeonato(s) em destaque · Atualização automática.';
       }catch(e){status.textContent='O calendário aparecerá aqui assim que a primeira coleta for concluída.';target.innerHTML='<div class="live-home-empty">Acesse a página completa para consultar o calendário.</div>';}
