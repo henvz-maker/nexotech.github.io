@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Notícias internacionais de E-sports: CS2, League of Legends, Valorant, Dota 2 e Rainbow Six Siege.">
+<meta name="theme-color" content="#080d18"><title>NEXO E-SPORTS — NEXO TECH</title>
+<style>
+:root{color-scheme:dark;--bg:#070b13;--panel:#101a2a;--line:#1c2c43;--text:#edf5ff;--muted:#91a3bb;--blue:#20c8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,rgba(0,145,255,.15),transparent 36%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#080e19}.head{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-weight:900;letter-spacing:.08em}.brand b{color:var(--blue)}.back{color:var(--blue);font-size:.9rem}
+.hero{padding:48px 0 26px}.eyebrow{color:var(--blue);font-weight:800;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;margin:10px 0}.intro{max-width:680px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.filter{border:1px solid var(--line);background:#0c1421;color:#b8c9dc;border-radius:999px;padding:8px 14px;cursor:pointer}.filter.active,.filter:hover{border-color:var(--blue);color:var(--blue)}
+.status{color:var(--muted);font-size:.8rem;margin:12px 0 18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:50px}
+.card{border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:18px;min-height:210px;display:flex;flex-direction:column}
+.tag{color:var(--blue);font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.card h2{font-size:1.08rem;line-height:1.35;margin:10px 0}.card p{font-size:.86rem;color:var(--muted);margin:0 0 15px}.meta{margin-top:auto;color:#7f93ac;font-size:.72rem;display:flex;justify-content:space-between;gap:10px}.read{color:var(--blue);font-weight:700}
+.empty{border:1px dashed #34465d;border-radius:16px;padding:30px;color:var(--muted);grid-column:1/-1}
+footer{border-top:1px solid var(--line);padding:20px 0;color:#71839b;font-size:.75rem}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.grid{grid-template-columns:1fr}.hero{padding-top:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="./">NEXO <b>TECH</b> / E-SPORTS</a><a class="back" href="./">← Voltar ao portal</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Notícias competitivas • Mundo</div><h1>NEXO <span style="color:var(--blue)">E-SPORTS</span></h1><p class="intro">Acompanhe manchetes e atualizações do cenário competitivo internacional de CS2, League of Legends, Valorant, Dota 2 e Rainbow Six Siege. As matérias abrem na fonte original.</p></section>
+<div class="tools" id="filters" aria-label="Filtrar por jogo"></div>
+<div class="status" id="status">Carregando atualizações…</div>
+<section class="grid" id="news" aria-live="polite"><div class="empty">Buscando manchetes…</div></section>
+</main>
+<footer><div class="wrap">© NEXO TECH • Manchetes agregadas para descoberta. Leia a reportagem completa na publicação original.</div></footer>
+<script>
+const FEED_URL='./data/esports-news.json';
+const games=['Todos','CS2','League of Legends','Valorant','Dota 2','Rainbow Six Siege'];
+let allItems=[],active='Todos';
+const filters=document.getElementById('filters'),news=document.getElementById('news'),status=document.getElementById('status');
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function render(){
+ filters.innerHTML=games.map(g=>'<button class="filter '+(g===active?'active':'')+'" data-game="'+esc(g)+'">'+esc(g)+'</button>').join('');
+ filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;render();}));
+ const list=allItems.filter(x=>active==='Todos'||x.game===active);
+ news.innerHTML=list.length?list.map(x=>'<article class="card"><span class="tag">'+esc(x.game)+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.summary||'Leia os detalhes na publicação original.')+'</p><div class="meta"><span>'+esc(x.source||'Fonte original')+' · '+new Date(x.published_at).toLocaleString('pt-BR')+'</span><a class="read" href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">Ler na fonte ↗</a></div></article>').join(''):'<div class="empty">Nenhuma notícia recente nesta categoria. Tente novamente mais tarde.</div>';
+}
+async function load(){
+ try{
+  const response=await fetch(FEED_URL+'?t='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Feed ainda não publicado');
+  const data=await response.json();allItems=Array.isArray(data.items)?data.items:[];
+  status.textContent='Atualizado em '+(data.updated_at?new Date(data.updated_at).toLocaleString('pt-BR'):'aguardando primeira coleta')+' · '+allItems.length+' manchetes encontradas. As matérias são publicadas pelos veículos originais.';
+  render();
+ }catch(e){status.textContent='O feed ainda está aguardando a primeira execução da coleta automática.';news.innerHTML='<div class="empty">A estrutura está pronta. Assim que o GitHub Actions executar o coletor, as manchetes aparecerão aqui.</div>';render();}
+}
+load();setInterval(load,5*60*1000);
+</script>
+</body></html>
