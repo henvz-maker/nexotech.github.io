@@ -71,20 +71,22 @@
     .card p{font-size:.85rem;color:var(--muted);margin:0 0 15px}
     .card .meta{font-size:.72rem}
 
-    #esports-home{padding-top:30px;padding-bottom:34px}\n    #esports-home .section-head h2{font-size:1.8rem}\n    .esports-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .esports-card-link{display:block;color:inherit;text-decoration:none;border-radius:18px;outline-offset:4px}
+    #esports-home{padding-top:26px;padding-bottom:30px}
+    #esports-home .section-head h2{font-size:1.8rem}
+    .esports-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+    .esports-card-link{display:block;color:inherit;text-decoration:none;border-radius:16px;outline-offset:4px}
     .esports-card-link:focus-visible{outline:2px solid var(--blue)}
-    .esports-card{height:100%;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#101a2a,#0b111c);overflow:hidden;display:flex;flex-direction:column;min-height:220px;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .esports-card{height:100%;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#101a2a,#0b111c);overflow:hidden;display:flex;flex-direction:column;min-height:0;transition:transform .2s,border-color .2s,box-shadow .2s}
     .esports-card-link:hover .esports-card{transform:translateY(-3px);border-color:#8a741d;box-shadow:0 12px 35px rgba(0,0,0,.2)}
-    .esports-thumb{width:100%;height:165px;object-fit:cover;display:block;background:#101a2a}
-    .esports-card-content{padding:18px;display:flex;flex-direction:column;flex:1}
-    .esports-card h3{font-size:1.05rem;line-height:1.32;margin:10px 0}
-    .esports-card p{font-size:.84rem;color:var(--muted);margin:0 0 15px}
-    .esports-card .meta{margin-top:auto;flex-wrap:wrap;font-size:.72rem}
-    .esports-label{color:var(--blue);font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    .esports-thumb{width:100%;height:112px;object-fit:cover;display:block;background:#101a2a}
+    .esports-card-content{padding:13px 14px;display:flex;flex-direction:column;flex:1}
+    .esports-card h3{font-size:.96rem;line-height:1.28;margin:7px 0}
+    .esports-card p{font-size:.78rem;line-height:1.4;color:var(--muted);margin:0 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .esports-card .meta{margin-top:auto;flex-wrap:wrap;font-size:.68rem}
+    .esports-label{color:var(--blue);font-size:.66rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
     .esports-status{color:var(--muted);font-size:.8rem;margin:0 0 14px}
-    @media(max-width:850px){.esports-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:560px){.esports-grid{grid-template-columns:1fr}}
+    @media(max-width:850px){.esports-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:560px){.esports-grid{grid-template-columns:1fr}.esports-thumb{height:150px}}
     .ad-slot{margin:28px 0;border:1px dashed #34465d;border-radius:14px;min-height:105px;display:grid;place-items:center;text-align:center;color:#657a94;background:rgba(12,20,33,.55);font-size:.75rem;letter-spacing:.08em}
     .two-col{display:grid;grid-template-columns:1.5fr .75fr;gap:22px}
     .list{display:grid;gap:12px}
