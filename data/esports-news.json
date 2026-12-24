@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:40:56.088713+00:00",
+  "updated_at": "2026-12-24T20:18:55.284954+00:00",
   "count": 8,
   "items": [
     {
@@ -13,13 +13,13 @@
       "image_url": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHNaaW8xMFQyZkNRV0VXWFZqbG1YS0hWeXlBYVZvTWx2R0UtVmg4LUdpcG1KZTVXNnJwazYzSWgwOUhabnFvQldtWGt0MTBSc0c0TERDaFVrNUt4RHIxNkozbDFveE1nampzakFrV3N6LXdPRlNxejFjTUtvdTFHNXdyQnVsd9IBiwFBVV95cUxQTTFXQ2hwNXU3R0F2T1ZaZ2RoUHVYUERKeEV3ZF9rOVF0VElzVHdEdUh3SnFFbXVYc0VoV3NUS29lTUhOY1FEdEJ5RC1KVU1TdjloN2FUajI3Y3BLVDlVckR3enlXY2EyRUdSd3VKZnAwYVRIOTRNazhTbnJjbUk1bkY4eHA4eTRiamRF?oc=5",
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZksydjZjUUNwRENqYXRJVHBtV1ZBdDR3UHFQWUJxR1JjRjFBYk1sWDh0NEF6LWNrc0Y2Z1lIR2RlQ1ZET0Q2WDFXOEhmTmRFU1FDLS12Wk9LOERkUTZfOGFxbnE2a0RMRG9rXzhMUzRYQ3BWSEx2Y2tJdW9COFJWQl84NFItMEVydGdBaDItVFFRYzllZERZTkJFajVMX1h4WGpFamRxU1JNMW9XNUx6T3lxQTQwOF9NMlZvVzNvczhvcGhU?oc=5",
       "game": "League of Legends",
-      "title": "Ninjas in Pyjamas e OMG deixam a LPL para 2027 - Esporte News Mundo",
-      "summary": " Ninjas in Pyjamas e OMG deixam a LPL para 2027 &nbsp;&nbsp; Esporte News Mundo ",
-      "source": "Esporte News Mundo",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHNaaW8xMFQyZkNRV0VXWFZqbG1YS0hWeXlBYVZvTWx2R0UtVmg4LUdpcG1KZTVXNnJwazYzSWgwOUhabnFvQldtWGt0MTBSc0c0TERDaFVrNUt4RHIxNkozbDFveE1nampzakFrV3N6LXdPRlNxejFjTUtvdTFHNXdyQnVsd9IBiwFBVV95cUxQTTFXQ2hwNXU3R0F2T1ZaZ2RoUHVYUERKeEV3ZF9rOVF0VElzVHdEdUh3SnFFbXVYc0VoV3NUS29lTUhOY1FEdEJ5RC1KVU1TdjloN2FUajI3Y3BLVDlVckR3enlXY2EyRUdSd3VKZnAwYVRIOTRNazhTbnJjbUk1bkY4eHA4eTRiamRF?oc=5",
-      "published_at": "2026-12-23T16:25:45+00:00",
+      "title": "Ninjas in Pyjamas e OMG deixam a LPL para 2027 - Terra",
+      "summary": " Ninjas in Pyjamas e OMG deixam a LPL para 2027 &nbsp;&nbsp; Terra ",
+      "source": "Terra",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZksydjZjUUNwRENqYXRJVHBtV1ZBdDR3UHFQWUJxR1JjRjFBYk1sWDh0NEF6LWNrc0Y2Z1lIR2RlQ1ZET0Q2WDFXOEhmTmRFU1FDLS12Wk9LOERkUTZfOGFxbnE2a0RMRG9rXzhMUzRYQ3BWSEx2Y2tJdW9COFJWQl84NFItMEVydGdBaDItVFFRYzllZERZTkJFajVMX1h4WGpFamRxU1JNMW9XNUx6T3lxQTQwOF9NMlZvVzNvczhvcGhU?oc=5",
+      "published_at": "2026-12-23T16:16:00+00:00",
       "image_url": null
     },
     {
@@ -83,7 +83,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Valorant: HTTPError"
-  ]
+  "collection_notes": []
 }
