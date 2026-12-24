@@ -71,7 +71,7 @@
     .card p{font-size:.85rem;color:var(--muted);margin:0 0 15px}
     .card .meta{font-size:.72rem}
 
-    .esports-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    #esports-home{padding-top:30px;padding-bottom:34px}\n    #esports-home .section-head h2{font-size:1.8rem}\n    .esports-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .esports-card-link{display:block;color:inherit;text-decoration:none;border-radius:18px;outline-offset:4px}
     .esports-card-link:focus-visible{outline:2px solid var(--blue)}
     .esports-card{height:100%;border:1px solid var(--line);border-radius:18px;background:linear-gradient(180deg,#101a2a,#0b111c);overflow:hidden;display:flex;flex-direction:column;min-height:220px;transition:transform .2s,border-color .2s,box-shadow .2s}
@@ -125,9 +125,15 @@
       </div>
     </div>
   </header>
-  <div class="ticker"><div class="wrap"><span class="live">● EM DESTAQUE</span><span>Seu ponto de conexão com o futuro da tecnologia.</span></div></div>
+  <div class="ticker"><div class="wrap"><span class="live">● E-SPORTS</span><span>Cobertura do cenário competitivo: campeonatos, equipes e jogadores.</span></div></div>
 
   <main class="wrap">
+    <section class="section" id="esports-home">
+      <div class="section-head"><div><span class="eyebrow">Cenário competitivo</span><h2>Últimas notícias de E-sports</h2><p>Atualizações de CS2, LoL, Valorant, Dota 2 e Rainbow Six Siege.</p></div><a class="see-all" href="./esports.html">Ver todas →</a></div>
+      <div class="esports-status" id="esportsStatus">Carregando notícias de E-sports…</div>
+      <div class="esports-grid" id="esportsCards"><div class="esports-status">Buscando matérias…</div></div>
+    </section>
+
     <section class="hero">
       <span class="eyebrow"><i class="dot"></i> Informação que conecta você ao futuro</span>
       <div class="hero-grid">
@@ -171,11 +177,7 @@
     </section>
 
 
-    <section class="section" id="esports-home">
-      <div class="section-head"><div><span class="eyebrow">Cenário competitivo</span><h2>Últimas notícias de E-sports</h2><p>Atualizações de CS2, LoL, Valorant, Dota 2 e Rainbow Six Siege.</p></div><a class="see-all" href="./esports.html">Ver todas →</a></div>
-      <div class="esports-status" id="esportsStatus">Carregando notícias de E-sports…</div>
-      <div class="esports-grid" id="esportsCards"><div class="esports-status">Buscando matérias…</div></div>
-    </section>
+
 
     <section class="section two-col" id="tecnologia">
       <div>
