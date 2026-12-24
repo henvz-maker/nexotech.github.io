@@ -158,19 +158,21 @@ def find_commons_image(article):
     game = str(article.get("game") or "").strip()
     title = str(article.get("title") or "").strip()
     game_terms = {
-        "Counter-Strike 2": "Counter-Strike esports",
-        "CS2": "Counter-Strike esports",
-        "League of Legends": "League of Legends esports",
-        "Valorant": "Valorant esports",
-        "Dota 2": "Dota 2 esports",
-        "Rainbow Six Siege": "Rainbow Six Siege esports",
+        "Counter-Strike 2": ["Counter-Strike 2", "Counter-Strike Global Offensive"],
+        "CS2": ["Counter-Strike 2", "Counter-Strike Global Offensive"],
+        "League of Legends": ["League of Legends", "League of Legends logo"],
+        "Valorant": ["Valorant game", "Valorant esports"],
+        "Dota 2": ["Dota 2", "Dota 2 logo"],
+        "Rainbow Six Siege": ["Tom Clancy Rainbow Six Siege", "Rainbow Six Siege logo"],
     }
-    fallback_term = next((v for k, v in game_terms.items()
-                          if k.lower() in game.lower()), "esports gaming")
+    fallback_terms = next((v for k, v in game_terms.items()
+                           if k.lower() in game.lower()), ["esports video game"])
     searches = []
     if title:
-        searches.append(f'"{title}" {fallback_term}')
-    searches.append(fallback_term)
+        # Avoid an exact full-headline query: Commons often indexes game names,
+        # teams and logos rather than current news headlines.
+        searches.append(fallback_terms[0] + " " + " ".join(title.split()[:3]))
+    searches.extend(fallback_terms)
     allowed_licenses = ("CC BY", "CC BY-SA", "CC0", "Public domain")
     user_agent = "NEXO-TECH-NewsBot/1.0 (news image attribution; GitHub Pages project)"
 
@@ -216,7 +218,8 @@ def find_commons_image(article):
                 }
         except Exception as exc:
             print(f"Busca de imagem no Wikimedia Commons falhou: {type(exc).__name__}")
-            break
+            continue
+    print(f"Nenhuma imagem Commons com licença compatível para: {game} — {title}")
     return None
 
 
