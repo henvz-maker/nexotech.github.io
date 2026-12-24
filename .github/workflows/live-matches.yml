@@ -7,6 +7,8 @@ on:
   push:
     paths:
       - "scripts/collect_live_matches.py"
+      - "ao-vivo.html"
+      - "index.html"
       - ".github/workflows/live-matches.yml"
 
 permissions:
@@ -40,7 +42,15 @@ jobs:
             echo "Feed sem alterações."
           else
             git commit -m "Atualiza partidas ao vivo"
-            git fetch origin main
-            git rebase --strategy-option=theirs origin/main
-            git push origin HEAD:main
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase --strategy-option=theirs origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push concorrente; tentando novamente ($attempt/3)..."
+              sleep 2
+            done
+            echo "Não foi possível publicar o feed após 3 tentativas."
+            exit 1
           fi
