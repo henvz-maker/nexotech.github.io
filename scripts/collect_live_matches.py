@@ -45,14 +45,54 @@ def team_names(match: dict) -> list[str]:
             names.append(str(name))
     return names
 
-def simplify(game: str, match: dict) -> dict:
+def fetch_team(team_id: int) -> dict:
+    url = f"{API}/teams/{team_id}"
+    request = urllib.request.Request(
+        url,
+        headers={
+            "Accept": "application/json",
+            "Authorization": f"Bearer {TOKEN}",
+            "User-Agent": "NEXO-TECH-Live/1.0",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=15) as response:
+        payload = json.loads(response.read().decode("utf-8"))
+    return payload if isinstance(payload, dict) else {}
+
+def simplify(game: str, match: dict, team_cache: dict[int, dict]) -> dict:
     opponents = []
     for item in match.get("opponents") or []:
         opponent = item.get("opponent") or {}
         if opponent:
+            team_id = opponent.get("id")
+            team_data = {}
+            if isinstance(team_id, int):
+                if team_id not in team_cache:
+                    try:
+                        team_cache[team_id] = fetch_team(team_id)
+                    except Exception as exc:
+                        print(f"Roster indisponível para equipe {team_id}: {type(exc).__name__}")
+                        team_cache[team_id] = {}
+                team_data = team_cache[team_id]
+            players_source = opponent.get("players") or team_data.get("players") or []
+            players = []
+            for player_item in players_source:
+                player = player_item.get("player") if isinstance(player_item, dict) and "player" in player_item else player_item
+                if not isinstance(player, dict):
+                    continue
+                players.append({
+                    "id": player.get("id"),
+                    "name": player.get("name") or player.get("slug") or "Jogador",
+                    "image_url": player.get("image_url"),
+                    "nationality": player.get("nationality"),
+                    "role": player.get("role"),
+                })
             opponents.append({
+                "id": team_id,
                 "name": opponent.get("name") or "Equipe a confirmar",
+                "acronym": opponent.get("acronym"),
                 "image_url": opponent.get("image_url"),
+                "players": players,
             })
     results = []
     for result in match.get("results") or []:
@@ -99,10 +139,11 @@ def main() -> None:
     matches: list[dict] = []
     errors: list[dict] = []
 
+    team_cache: dict[int, dict] = {}
     for game in GAMES:
         try:
             records = fetch_running(game["endpoint"])
-            matches.extend(simplify(game["name"], match) for match in records)
+            matches.extend(simplify(game["name"], match, team_cache) for match in records)
             print(f'{game["name"]}: {len(records)} partida(s) em andamento.')
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:300]
