@@ -344,9 +344,13 @@ def main():
             image_url = item.get("image_url") or find_article_image(publisher_url)
             image_fallback = None
             if not image_url:
-                image_fallback = find_commons_image({
-                    "game": item.get("game"), "title": generated.get("title") or item.get("title")
-                })
+                fallback_article = {
+                    "game": item.get("game"),
+                    "title": generated.get("title") or item.get("title")
+                }
+                image_fallback = find_commons_image(fallback_article)
+                if not image_fallback:
+                    image_fallback = find_openverse_image(fallback_article)
                 image_url = image_fallback.get("image_url") if image_fallback else None
             new_article = {
                 "id": item["url"], "game": item.get("game", "E-sports"),
