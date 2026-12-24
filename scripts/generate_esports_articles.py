@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate short, source-linked esports briefs from newly collected RSS items."""
 from __future__ import annotations
-import json, os, re, urllib.request
+import json, os, re, urllib.request, urllib.parse
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 from datetime import datetime, timezone
@@ -38,8 +38,7 @@ class ImageMetaParser(HTMLParser):
         key = (values.get("property") or values.get("name") or "").lower()
         if key in ("og:image", "og:image:url", "twitter:image", "twitter:image:src"):
             candidate = values.get("content", "").strip()
-            parsed = urlparse(candidate)
-            if parsed.scheme in ("http", "https") and parsed.netloc:
+            if candidate and not candidate.lower().startswith("data:"):
                 self.image = candidate
 
 
