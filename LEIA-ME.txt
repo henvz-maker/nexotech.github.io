@@ -1,0 +1,25 @@
+NEXO TECH — protótipo inicial do portal
+
+ARQUIVOS
+- index.html: página inicial responsiva, em HTML/CSS/JavaScript puro.
+
+COMO VISUALIZAR
+1. Extraia o ZIP.
+2. Abra index.html em um navegador atualizado.
+3. O protótipo funciona localmente, sem instalação.
+
+IMPORTANTE
+- As notícias e textos são exemplos demonstrativos, não notícias atuais.
+- A pesquisa e os filtros funcionam apenas sobre os cards de demonstração.
+- O formulário de newsletter é ilustrativo e ainda não coleta e-mails.
+- Os espaços publicitários são placeholders; não exibem anúncios reais.
+- Ainda não há painel administrativo, banco de dados, publicação automática,
+  feed de notícias, domínio ou hospedagem.
+- Antes de solicitar AdSense, será necessário publicar conteúdo original e útil,
+  adicionar páginas institucionais completas, política de privacidade e contato,
+  configurar domínio e cumprir as políticas do Google.
+
+PRÓXIMA ETAPA RECOMENDADA
+Escolher domínio e hospedagem econômica e decidir entre:
+A) WordPress para facilitar a administração e publicação de notícias; ou
+B) site estático com hospedagem gratuita, adicionando um CMS e automações depois.
