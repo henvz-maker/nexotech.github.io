@@ -41,7 +41,7 @@ function render(){
  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;render();}));
  const list=allItems.filter(x=>active==='Todos'||x.game===active);
  news.innerHTML=list.length?list.map(x=>{
-  const destination=typeof x.url==='string'&&/^https?:\\/\\//i.test(x.url)?x.url:'';
+  const destination=typeof x.url==='string'&&/^https?:\/\//i.test(x.url)?x.url:'';
   const image=x.image_url&&(x.image_url.startsWith('https://')||x.image_url.startsWith('http://'))?'<img class="news-thumb" src="'+esc(x.image_url)+'" alt="Imagem da notícia: '+esc(x.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
   const date=x.published_at&& !Number.isNaN(new Date(x.published_at).getTime())?new Date(x.published_at).toLocaleString('pt-BR'):'';
   return '<a class="card-link" href="'+esc(destination||'#news')+'" target="'+(destination?'_blank':'_self')+'" rel="noopener noreferrer" aria-label="Abrir notícia: '+esc(x.title)+'"><article class="card">'+image+'<div class="card-content"><span class="tag">'+esc(x.game)+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.summary||'Leia os detalhes na publicação original.')+'</p><div class="meta"><span>'+esc(x.source||'Fonte original')+(date?' · '+esc(date):'')+'</span><span class="read">Ler na fonte ↗</span></div></div></article></a>';
