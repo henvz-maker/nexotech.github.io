@@ -1,10 +1,12 @@
-name: Atualizar notícias de E-sports
+name: Atualizar notícias de E-sports e Games
 
 on:
   push:
     paths:
       - 'scripts/collect_esports_news.py'
+      - 'scripts/collect_games_news.py'
       - 'scripts/generate_esports_articles.py'
+      - 'scripts/generate_games_articles.py'
       - '.github/workflows/esports-news.yml'
   schedule:
     - cron: "*/30 * * * *"
@@ -14,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: esports-news-feed
+  group: nexo-news-feed
   cancel-in-progress: true
 
 jobs:
@@ -36,15 +38,23 @@ jobs:
           OPENAI_MODEL: gpt-6-luna
           MAX_ARTICLES_PER_RUN: "8"
         run: python scripts/generate_esports_articles.py
-      - name: Salvar feed atualizado
+      - name: Coletar manchetes de Games (PC e consoles)
+        run: python scripts/collect_games_news.py
+      - name: Gerar matérias de Games com IA
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: gpt-6-luna
+          MAX_GAMES_ARTICLES_PER_RUN: "8"
+        run: python scripts/generate_games_articles.py
+      - name: Salvar feeds atualizados
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/esports-news.json data/esports-articles.json
+          git add data/esports-news.json data/esports-articles.json data/games-news.json data/games-articles.json
           if git diff --cached --quiet; then
             echo "Nenhuma alteração no feed."
           else
-            git commit -m "Atualiza feed de notícias de E-sports"
+            git commit -m "Atualiza feeds de notícias de E-sports e Games"
             # Integrate commits that may have landed while this workflow was running.
             git fetch origin main
             git rebase origin/main
