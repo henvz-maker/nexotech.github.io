@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T17:51:17.173040+00:00",
+  "updated_at": "2026-12-25T18:30:34.859102+00:00",
   "provider": "PandaScore",
-  "count": 4,
+  "count": 3,
   "matches": [
     {
       "id": 1872360,
@@ -50,7 +50,7 @@
         },
         {
           "team_id": 135855,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CIS Battle",
@@ -62,119 +62,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1876608,
-      "game": "Dota 2",
-      "name": "Upper Bracket Semifinals 2: KALMY vs Na`Vi",
-      "status": "running",
-      "begin_at": "2026-12-25T16:03:22Z",
-      "scheduled_at": "2026-12-25T16:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 134208,
-          "name": "Kalmychata",
-          "acronym": "KALMY",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
-          "players": [
-            {
-              "id": 33454,
-              "name": "xn丶e",
-              "image_url": null,
-              "nationality": "EE",
-              "role": "2"
-            },
-            {
-              "id": 42204,
-              "name": "Ankou",
-              "image_url": null,
-              "nationality": "EE",
-              "role": "3"
-            },
-            {
-              "id": 46358,
-              "name": "ani-san",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": "4"
-            },
-            {
-              "id": 46579,
-              "name": "JANTER",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            }
-          ]
-        },
-        {
-          "id": 1699,
-          "name": "Natus Vincere",
-          "acronym": "Na`Vi",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
-          "players": [
-            {
-              "id": 42025,
-              "name": "gotthejuice",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/42025/ezgif_7e84c05d328097e6.png",
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 46471,
-              "name": "Riddys",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/46471/600px_riddys_2023_navi_junior.png",
-              "nationality": "UA",
-              "role": "5"
-            },
-            {
-              "id": 46472,
-              "name": "pma",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/46472/ezgif_70615b6373341fc1.png",
-              "nationality": "UA",
-              "role": "3"
-            },
-            {
-              "id": 46473,
-              "name": "daze",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/46473/600px_daze_2023_navi_junior.png",
-              "nationality": "KZ",
-              "role": "4"
-            },
-            {
-              "id": 50548,
-              "name": "Niku",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/50548/ezgif_73b18a57c943794e.png",
-              "nationality": "UA",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 134208,
-          "score": 0
-        },
-        {
-          "team_id": 1699,
-          "score": 1
-        }
-      ],
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epldota_en2"
         }
       ],
       "url": null
