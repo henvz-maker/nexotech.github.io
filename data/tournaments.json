@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:28:14.890223+00:00",
+  "updated_at": "2026-12-25T12:03:14.631822+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -1049,7 +1049,7 @@
       "name": "Playoffs",
       "slug": "cs-go-cis-esports-cyberclash-3-2026-playoffs",
       "game": "CS2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2026-12-25T12:00:00Z",
       "end_at": "2026-12-27T18:00:00Z",
       "prizepool": "2000000 Russian Ruble",
