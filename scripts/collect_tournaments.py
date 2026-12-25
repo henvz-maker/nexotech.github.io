@@ -102,7 +102,7 @@ def main():
             results=[{"team_id":item.get("team_id"),"score":item.get("score")} for item in (match.get("results") or [])]
             past_matches.append({
                 "id":match.get("id"),"name":match.get("name") or "Partida encerrada","game":game,
-                "status":"finished","begin_at":match.get("begin_at"),"end_at":match.get("end_at"),
+                "status":"finished","begin_at":match.get("begin_at") or match.get("scheduled_at"),"end_at":match.get("end_at"),
                 "league":league.get("name"),"serie":serie.get("full_name") or serie.get("name"),
                 "tournament":tournament.get("name"),"tournament_id":tournament.get("id"),
                 "opponents":opponents,"results":results,"winner_id":match.get("winner_id"),
