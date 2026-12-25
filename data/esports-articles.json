@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-25T13:27:12.991715+00:00",
-  "count": 9,
+  "updated_at": "2026-12-25T14:18:47.292492+00:00",
+  "count": 10,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSng1b0gyQkJEN0FZZE93MVRpU3N5bkszWTRKUnVWRzB3enlWNzNiU0ExR1FzdlgxejFOVGRfbzRJSEFpLXNUQnB4UWxOM0NRZTRxdEJ0VXp4TzJRS2dkTmtLc18zcEQyZUtWektiSGFDbDJ3VE5QMXhvWlYzZnN4NlFSNW5tMVl1UGxlaVlzclJiUnRJT0Y1ZFkzTXROaVlud1p6b0V5R2F4bU9Bd0ZKbXZYTTRYcE9walRkTHVLMnhfam8xc3dMSXd4YUtka3hZVkM4c1VR?oc=5",
+      "game": "Rainbow Six Siege",
+      "title": "Rainbow Six Siege: título aponta mudanças nos Majors de 2027",
+      "excerpt": "Games.gg menciona alterações de formato e premiação, sem detalhar quais serão.",
+      "body": "Um título publicado pelo games.gg sobre Rainbow Six Siege menciona mudanças no formato e na premiação dos Majors em 2027. O trecho disponível não informa quais serão as alterações nem apresenta valores.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSng1b0gyQkJEN0FZZE93MVRpU3N5bkszWTRKUnVWRzB3enlWNzNiU0ExR1FzdlgxejFOVGRfbzRJSEFpLXNUQnB4UWxOM0NRZTRxdEJ0VXp4TzJRS2dkTmtLc18zcEQyZUtWektiSGFDbDJ3VE5QMXhvWlYzZnN4NlFSNW5tMVl1UGxlaVlzclJiUnRJT0Y1ZFkzTXROaVlud1p6b0V5R2F4bU9Bd0ZKbXZYTTRYcE9walRkTHVLMnhfam8xc3dMSXd4YUtka3hZVkM4c1VR?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/tom-clancys-rainbow-six-siege-x/guides/r6-esports-2027-mudan%C3%A7as-no-formato-e-na-premia%C3%A7%C3%A3o-dos-majors/",
+      "published_at": "2026-12-25T10:57:04+00:00",
+      "generated_at": "2026-12-25T14:18:47.292347+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=r6-esports-2027-mudan%C3%A7as-no-formato-e-na-premia%C3%A7%C3%A3o-dos-majors&lang=pt-BR&u=tqll87&v=3",
+      "image_credit": "games.gg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
       "game": "PUBG: Battlegrounds",
