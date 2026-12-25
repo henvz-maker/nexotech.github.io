@@ -2,6 +2,8 @@ name: Atualizar notícias de E-sports e Games
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'scripts/collect_esports_news.py'
       - 'scripts/collect_games_news.py'
