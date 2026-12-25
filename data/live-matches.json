@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T16:27:07.534183+00:00",
+  "updated_at": "2026-12-25T17:12:56.602701+00:00",
   "provider": "PandaScore",
-  "count": 3,
+  "count": 4,
   "matches": [
     {
       "id": 1872360,
@@ -46,7 +46,7 @@
       "results": [
         {
           "team_id": 1931,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 135855,
@@ -163,7 +163,7 @@
         },
         {
           "team_id": 1699,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "EPL Masters",
@@ -233,7 +233,7 @@
         },
         {
           "team_id": 138725,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Winline Star Series",
@@ -245,6 +245,126 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1884276,
+      "game": "CS2",
+      "name": "Upper bracket semifinal 2: NEM vs Y27",
+      "status": "running",
+      "begin_at": "2026-12-25T17:04:00Z",
+      "scheduled_at": "2026-12-25T17:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 137289,
+          "name": "Team Nemesis",
+          "acronym": "NEM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "players": [
+            {
+              "id": 25467,
+              "name": "SELLTER",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 34992,
+              "name": "r3salt",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 37697,
+              "name": "Sdaim",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 46687,
+              "name": "tex1y",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 53409,
+              "name": "mag1k3Y",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "players": [
+            {
+              "id": 51153,
+              "name": "Aliot",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 61760,
+              "name": "seberya",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67883,
+              "name": "desway",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67884,
+              "name": "Larlo",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67885,
+              "name": "mero",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137289,
+          "score": 0
+        },
+        {
+          "team_id": 139245,
+          "score": 0
+        }
+      ],
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/epl_pro"
         }
       ],
       "url": null
