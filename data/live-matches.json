@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T08:34:47.018949+00:00",
+  "updated_at": "2026-12-25T09:25:25.729980+00:00",
   "provider": "PandaScore",
-  "count": 2,
+  "count": 3,
   "matches": [
     {
       "id": 1865906,
@@ -230,7 +230,7 @@
       "results": [
         {
           "team_id": 137540,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139808,
@@ -246,6 +246,119 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1885238,
+      "game": "CS2",
+      "name": "Lower Bracket Quarterfinal 1: PSN.A vs FOR",
+      "status": "running",
+      "begin_at": "2026-12-25T09:12:56Z",
+      "scheduled_at": "2026-12-25T09:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "acronym": "PSN.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "players": [
+            {
+              "id": 56075,
+              "name": "AJ",
+              "image_url": null,
+              "nationality": "DE",
+              "role": null
+            },
+            {
+              "id": 65742,
+              "name": "Spolo777",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 67790,
+              "name": "Fintik",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 67791,
+              "name": "Hammer",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "players": [
+            {
+              "id": 63667,
+              "name": "BqreBedre",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 63697,
+              "name": "GrEnNiE",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 63698,
+              "name": "K1ngShield",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 63699,
+              "name": "Brand",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 63700,
+              "name": "As_K",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138281,
+          "score": 0
+        },
+        {
+          "team_id": 137953,
+          "score": 0
+        }
+      ],
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/united21_en"
         }
       ],
       "url": null
