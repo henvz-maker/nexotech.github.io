@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T21:54:42.860764+00:00",
+  "updated_at": "2026-12-25T22:34:17.668062+00:00",
   "provider": "PandaScore",
-  "count": 2,
+  "count": 1,
   "matches": [
     {
       "id": 1876610,
@@ -119,62 +119,6 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1894328,
-      "game": "Dota 2",
-      "name": "Lower Bracket Quarterfinals 1: Rostikfacekid Club vs Stariy Bog Club",
-      "status": "running",
-      "begin_at": "2026-12-25T19:12:21Z",
-      "scheduled_at": "2026-12-25T19:10:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 138721,
-          "name": "Rostikfacekid Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
-          "players": []
-        },
-        {
-          "id": 138727,
-          "name": "Stariy Bog Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
-          "players": [
-            {
-              "id": 67857,
-              "name": "Davay_Po_novoY",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138721,
-          "score": 1
-        },
-        {
-          "team_id": 138727,
-          "score": 1
-        }
-      ],
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/winlinestarseries"
         }
       ],
       "url": null
