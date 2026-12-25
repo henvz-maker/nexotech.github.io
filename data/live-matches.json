@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:59:18.834536+00:00",
+  "updated_at": "2026-12-25T20:39:02.514720+00:00",
   "provider": "PandaScore",
   "count": 3,
   "matches": [
@@ -163,7 +163,7 @@
         },
         {
           "team_id": 138727,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Winline Star Series",
@@ -243,7 +243,7 @@
       "results": [
         {
           "team_id": 135854,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 129880,
