@@ -63,15 +63,14 @@ def main():
             print(f"Falha ao gerar '{item.get('title','')}': {type(exc).__name__}: {exc}")
     # Repair legacy records so public pages can use publisher URLs.
     for article in articles:
-        if not article.get("publisher_url"):
-            direct=resolve_publisher_url(article.get("source_url"))
+        direct=article.get("publisher_url") or resolve_publisher_url(article.get("source_url"))
+        if direct and not article.get("link_status"):
+            direct=validate_publisher_url(direct)
             if direct:
-                direct=validate_publisher_url(direct)
-                if direct:
-                    article["publisher_url"]=direct
-                    article["link_status"]="resolved"
-                else:
-                    article["link_status"]="unavailable"
+                article["publisher_url"]=direct
+                article["link_status"]="resolved"
+            else:
+                article["link_status"]="unavailable"
     articles=articles[:300]
     OUTPUT.parent.mkdir(parents=True,exist_ok=True)
     OUTPUT.write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),
