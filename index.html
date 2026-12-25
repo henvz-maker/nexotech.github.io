@@ -217,6 +217,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
     .live-home-card{transition:transform .18s,border-color .18s,box-shadow .18s}
     .live-home-cta{margin-top:12px;color:var(--game-primary,var(--theme-primary));font-size:.7rem;font-weight:900;letter-spacing:.06em}
 
+.news-placeholder{display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#24334b,#0b111c 70%);color:#ffe600;font-weight:900;letter-spacing:.28em;font-size:1.15rem}
 </style>
 </head>
 <body>
@@ -443,7 +444,8 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
           const date=d&&!Number.isNaN(new Date(d).getTime())?new Date(d).toLocaleDateString('pt-BR'):'';
           const url=a.link_status!=='unavailable'&&typeof a.publisher_url==='string'&&/^https?:\/\//i.test(a.publisher_url)?a.publisher_url:'';
           const img=a.image_url&&/^https?:\/\//i.test(a.image_url)?'<img class="esports-thumb" src="'+esc(a.image_url)+'" alt="Imagem da notícia: '+esc(a.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=\'<div class=&quot;esports-thumb news-placeholder&quot;>NINE</div>\'">':'<div class="esports-thumb news-placeholder" aria-label="Imagem indisponível">NINE</div>';
-          return '<a class="esports-card-link" href="'+esc(url)+'" target="'+(url==='#games-home'?'_self':'_blank')+'" rel="noopener noreferrer"><article class="esports-card">'+img+'<div class="esports-card-content"><span class="esports-label">'+esc(a.platform||'Games')+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.excerpt||a.body||'Confira os detalhes na fonte original.')+'</p><div class="meta"><span>'+esc(a.source||'Fonte original')+(date?' · '+date:'')+'</span></div></div></article></a>';
+          const card='<article class="esports-card">'+img+'<div class="esports-card-content"><span class="esports-label">'+esc(a.platform||'Games')+'</span><h3>'+esc(a.title)+'</h3><p>'+esc(a.excerpt||a.body||'Confira os detalhes na fonte original.')+'</p><div class="meta"><span>'+esc(a.source||'Fonte original')+(date?' · '+date:'')+' · '+(url?'LER NA FONTE':'LINK EM VERIFICAÇÃO')+'</span></div></div></article>';
+          return url?'<a class="esports-card-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+card+'</a>':card;
         }).join('');
         status.textContent='As '+latest.length+' matérias mais recentes, atualizadas automaticamente.';
       }catch(e){status.textContent='As notícias de Games aparecerão aqui assim que a coleta automática publicar as primeiras matérias.';target.innerHTML='<div class="esports-status">Acesse a página de Games para acompanhar o feed.</div>';}
