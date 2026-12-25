@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:12:27.018150+00:00",
+  "updated_at": "2026-12-25T15:42:36.173080+00:00",
   "count": 5,
   "articles": [
     {
@@ -16,7 +16,8 @@
       "generated_at": "2026-12-25T02:29:32.972950+00:00",
       "image_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/conscript-ganha-atualizacao-directors-cut-gratuita-para-assinantes-do-ps-plus-featured.jpg",
       "image_credit": "Critical Hits",
-      "image_origin": "Publisher"
+      "image_origin": "Publisher",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmpjWkY0V1JvRzlyR1RaMFB6a3owRlk3ZFZGRkVnQ2FmQmJveWFueDJ6THIzQ3dKWFpXV2tWTzhqWHN1OHhzMXoyREtoa3FWRWlrMllBcTlOcHJpYVA1QTFSNDQzc211RFltcXpySmx6QlE3NDIwSG1kSlJZeXU0UTlZYkVHVWFpVGFYby1QZGJ1Mlp3Uk54VFpQc0gzVklpeGFkMFU2RlY2eTVzUjZRd29HUDBNMVE?oc=5",
@@ -32,7 +33,8 @@
       "generated_at": "2026-12-25T00:50:12.099480+00:00",
       "image_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/divinity-original-sin-2-libera-multiplayer-entre-geracoes-no-playstation-e-featured.jpg",
       "image_credit": "Critical Hits",
-      "image_origin": "Publisher"
+      "image_origin": "Publisher",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUV2YTloRFdoVzUxdDRjT1ZFOFNyNEJaX0s2VFk5NW53M3JmbXNxTmtoY2FtaVVQaU9jOFEyamhNQlpGU1BqemN1RmNNQ0pXQmQwS25LTlZUZmZpMndOckZnRkQxbkJmQzZMeF9HUGpnLXA0VWpsekMzQm9OVzBPMF95b0FVZ1RkdGpyUUMzX1VZdUl2LWF4bG9HNjBUQmt4a1RjOVNtLXAxLTQ4UmlFbGJIT2FhbjRFeUVzNw?oc=5",
@@ -48,7 +50,8 @@
       "generated_at": "2026-12-24T22:05:21.534242+00:00",
       "image_url": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/Star-Wars-Knights-of-the-Old-Republic-Remake.jpg",
       "image_credit": "Notebookcheck.info",
-      "image_origin": "Publisher"
+      "image_origin": "Publisher",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVZMENMTERGX2I4THdMRlBXbG9vdTFkU2E1UGlUTm1KdTdXZVNTangycWlIcHBraTZwTG44WG5aeERJNkExemliWnhjd2U3WjFlaHF6ZFBCeTNsdkFHeWJ5SkNfQW9fbms0VlZnSWFHdEx0aVVCOGtVVDJvVDROVVBISFhqTGx1Z1VN?oc=5",
@@ -64,7 +67,8 @@
       "generated_at": "2026-12-24T22:05:18.468618+00:00",
       "image_url": "https://www.spike-chunsoft.com/wp-content/uploads/RGB_dan22_KV_B2yoko_ENG_600x424.png",
       "image_credit": "Spike Chunsoft",
-      "image_origin": "Publisher"
+      "image_origin": "Publisher",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZlZ5X0tnM0QzazlOVmFvcFROQlcxbGlYa2QweENqV2VqUlU5cVhIR2pvWnR0TUNVdC1UT0JSN3hBbFMwM1lQa2l5VUY3QlRNeW0yZUFrbFRYeFFQM283WnBockoyQkxiR1BXTFJpdjdnTlhMak83OXFCR0FiNFREc2FvZU5UNkdXcEJvY2habHFjbm11RFZYeXdCdWdXa0RIdFBrRkZrVW5iZG0tTkNNS0t6WVV5UThkLURhVm4yblZicHJxQlNUS2FLNDBZMDJTaHFnSG5kTWo4M2FhUHM0cXRicEtoZjhYTmZ0NE1QRE9mWnVRUlpfWg?oc=5",
@@ -80,7 +84,8 @@
       "generated_at": "2026-12-24T22:05:15.780392+00:00",
       "image_url": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/Closeup-shot-of-Nintendo-PlayStation-prototype-Image-Source-Wikimedia-Mats-Lindh.jpg.jpeg",
       "image_credit": "Notebookcheck.info",
-      "image_origin": "Publisher"
+      "image_origin": "Publisher",
+      "link_status": "resolved"
     }
   ]
 }

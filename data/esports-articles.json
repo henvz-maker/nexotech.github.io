@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-25T15:12:20.111803+00:00",
-  "count": 10,
+  "updated_at": "2026-12-25T15:42:27.833629+00:00",
+  "count": 12,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR0VaMVdORWJUcVluUGRWSDgwTzdncmxuZGVzbnRVOUkzdGpFSVptRTZQdXA1XzF4ZzlnSUhEcG5QLVBEUy1nOUVhSUlsa0tYSXZJS3hkYmlsTDNwRVhTUlQ3YzBvNXo0Umk0R09qRlRYWVhJanFZbkJfcW1NUzcxUjc2Tm00MjJ2dDFLQi1RZHQwRnFNTm8ya0tmR3RFNzI5ZzJtQ1RFNzAzbXJ2emc2Sk5sTXdGLW1hSEU4a293dUpJQ1JNVURwdnlPcDRJZTA1dXQxMXAyQmpfaHRic090a0NjRHhtZw?oc=5",
+      "game": "CS2",
+      "title": "Brasil conquista título mundial feminino de CS2",
+      "excerpt": "O Brasil foi campeão mundial de CS2 feminino, segundo o título publicado pela Catraca Livre.",
+      "body": "O Brasil foi campeão mundial de CS2 feminino, de acordo com o título publicado pela Catraca Livre. O trecho disponível não informa detalhes sobre a competição.",
+      "source": "Catraca Livre",
+      "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR0VaMVdORWJUcVluUGRWSDgwTzdncmxuZGVzbnRVOUkzdGpFSVptRTZQdXA1XzF4ZzlnSUhEcG5QLVBEUy1nOUVhSUlsa0tYSXZJS3hkYmlsTDNwRVhTUlQ3YzBvNXo0Umk0R09qRlRYWVhJanFZbkJfcW1NUzcxUjc2Tm00MjJ2dDFLQi1RZHQwRnFNTm8ya0tmR3RFNzI5ZzJtQ1RFNzAzbXJ2emc2Sk5sTXdGLW1hSEU4a293dUpJQ1JNVURwdnlPcDRJZTA1dXQxMXAyQmpfaHRic090a0NjRHhtZw?oc=5",
+      "publisher_url": "https://catracalivre.com.br/colunistas/tabata-diniz/brasil-e-campeao-mundial-de-cs2-feminino-uma-conquista-que-fortalece-o-esporte-eletronico-nacional/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-22T20:56:47+00:00",
+      "generated_at": "2026-12-25T15:42:22.846544+00:00",
+      "image_url": "https://catracalivre.com.br/i/0ub7k89P7EjKkeqPR4aYMSI4L1n1c-vY43RvDbJhm5M/rs:fill:1200:630:1/g:sm/q:80/bG9jYWw6Ly8vMjAyNi8xMi90ZWFtLWJyYXppbC1mZS5wbmc",
+      "image_credit": "Catraca Livre"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3ZTRlZydFRDUnFHcm9YRHI1a2lnaldhSF9YNXh0S19UQ1M2aV9GdmlmNVg1MTFyLThzM3pBY25ObHN4Vlctb3hDYTZhM0NSMFg4T1ZWX1YtZTN1a0E4c05JNDZmRFlhd3RMUGxSbnFtUDh2VzMxMjlHc1gyMF8ybE1yNkpVRUQ4a3hXRw?oc=5",
+      "game": "League of Legends",
+      "title": "VCS 2027 e o ambicioso renascimento de um ícone. - Vietnam.vn",
+      "excerpt": "VCS 2027 e o ambicioso renascimento de um ícone. Vietnam.vn",
+      "body": "VCS 2027 e o ambicioso renascimento de um ícone. Vietnam.vn\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3ZTRlZydFRDUnFHcm9YRHI1a2lnaldhSF9YNXh0S19UQ1M2aV9GdmlmNVg1MTFyLThzM3pBY25ObHN4Vlctb3hDYTZhM0NSMFg4T1ZWX1YtZTN1a0E4c05JNDZmRFlhd3RMUGxSbnFtUDh2VzMxMjlHc1gyMF8ybE1yNkpVRUQ4a3hXRw?oc=5",
+      "publisher_url": "https://www.vietnam.vn/pt/vcs-2027-va-cuoc-tai-sinh-day-tham-vong-cua-mot-bieu-tuong",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-25T12:56:10+00:00",
+      "generated_at": "2026-12-25T15:42:20.189005+00:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/25/1798199649453_gam-min-jpg.webp",
+      "image_credit": "Vietnam.vn"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSng1b0gyQkJEN0FZZE93MVRpU3N5bkszWTRKUnVWRzB3enlWNzNiU0ExR1FzdlgxejFOVGRfbzRJSEFpLXNUQnB4UWxOM0NRZTRxdEJ0VXp4TzJRS2dkTmtLc18zcEQyZUtWektiSGFDbDJ3VE5QMXhvWlYzZnN4NlFSNW5tMVl1UGxlaVlzclJiUnRJT0Y1ZFkzTXROaVlud1p6b0V5R2F4bU9Bd0ZKbXZYTTRYcE9walRkTHVLMnhfam8xc3dMSXd4YUtka3hZVkM4c1VR?oc=5",
       "game": "Rainbow Six Siege",
@@ -14,7 +46,8 @@
       "published_at": "2026-12-25T10:57:04+00:00",
       "generated_at": "2026-12-25T14:18:47.292347+00:00",
       "image_url": "https://games.gg/api/og/content/?kind=guide&key=r6-esports-2027-mudan%C3%A7as-no-formato-e-na-premia%C3%A7%C3%A3o-dos-majors&lang=pt-BR&u=tqll87&v=3",
-      "image_credit": "games.gg"
+      "image_credit": "games.gg",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
@@ -28,7 +61,8 @@
       "published_at": "2026-12-22T16:13:53+00:00",
       "generated_at": "2026-12-25T02:29:23.110532+00:00",
       "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/22/1797942705853_thumb-geng-vp-pubg-1209x756-17979415919531798486603-92-0-725-1209-crop-1797941602430820324351.jpeg",
-      "image_credit": "Vietnam.vn"
+      "image_credit": "Vietnam.vn",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
@@ -42,7 +76,8 @@
       "generated_at": "2026-12-24T19:41:08.657567+00:00",
       "publisher_url": "https://www.itatiaia.com.br/esportes/esports/counter-strike-2-jogador-da-furia-e-eleito-o-19-melhor-do-mundo-em-2026/",
       "image_url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/FotoJet-59-1.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-      "image_credit": "Rádio Itatiaia"
+      "image_credit": "Rádio Itatiaia",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONlk4elNBRW16OVA4YzlTUmxpRG9HMnRVMTN6MEZ4ajExVnpHdnFELUh5RXlFRWlKMm9vYUFWVUtSVEIxX1pBXzFhSXlrNTBQa2w1NS1FNkc1SlRYckFfRGgyaFN4SEs1NGRPVUlKVHNkZDZKTTFxSHR1aXdPbExXblZrX0dkWllvSWs3NjlITXYyY3dKd0dBRXFCRDQzUG1Q?oc=5",
@@ -56,7 +91,8 @@
       "generated_at": "2026-12-24T16:51:03.606571+00:00",
       "publisher_url": "https://arenaesports.com.br/counter-strike/g3x-esta-de-volta-gaules-anuncia-projeto-academy-no-cs2/",
       "image_url": "https://arenaesports.com.br/wp-content/uploads/2026/12/g3x-cs2.jpg",
-      "image_credit": "arenaesports.com.br"
+      "image_credit": "arenaesports.com.br",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZksydjZjUUNwRENqYXRJVHBtV1ZBdDR3UHFQWUJxR1JjRjFBYk1sWDh0NEF6LWNrc0Y2Z1lIR2RlQ1ZET0Q2WDFXOEhmTmRFU1FDLS12Wk9LOERkUTZfOGFxbnE2a0RMRG9rXzhMUzRYQ3BWSEx2Y2tJdW9COFJWQl84NFItMEVydGdBaDItVFFRYzllZERZTkJFajVMX1h4WGpFamRxU1JNMW9XNUx6T3lxQTQwOF9NMlZvVzNvczhvcGhU?oc=5",
@@ -70,7 +106,8 @@
       "generated_at": "2026-12-24T16:51:02.336144+00:00",
       "publisher_url": "https://www.terra.com.br/esportes/ninjas-in-pyjamas-e-omg-deixam-a-lpl-para-2027,3fc90779e573262a5789447fa1310f40r0ti3ki7.html",
       "image_url": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/1304193026-whatsapp-image-2026-12-23-at-125313.jpeg",
-      "image_credit": "Terra"
+      "image_credit": "Terra",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTmREMk1RYmI4S25fWUlsOWxEdVp4T3czUldLRGdvLUdzQ1JZTFpDaUlUMEd1QW5LRExKd0tEQm5hQWM0MjFsaVI4RGRSSG9IdFo3X19Ta25SZ2tkaHB1RVJpX3RaZ1MydjBSb19lYTFFbzNQMzV0VjBhT3lLSXJmSVFfaVpzU2xlYlJWdlNKMGZ4RGhaS21BRHo3S05uUXloRkFwQzRRb0U?oc=5",
@@ -89,7 +126,8 @@
       "image_credit": "Riot Games — Public domain",
       "image_origin": "Wikimedia Commons",
       "image_license": "Public domain",
-      "image_page": "https://commons.wikimedia.org/wiki/File:League_championship_series_logo_2021.svg"
+      "image_page": "https://commons.wikimedia.org/wiki/File:League_championship_series_logo_2021.svg",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR2cDh4bm9DVTZmQlBOUnhGWlp0a1MzVG9pRDhUa3dwWTNQWDRUbnA4RWpqOGhlTWdlSnl3eFJrbFE2a0FxTy14blU1UHlaZTdIbHBoUW1raS1ZQ0VsaHpuSUlDakRGU0NXLUZPMVVuU1plbjB3WWVDZlg2WF9yY2NlUW1VVi1XWE1QTFhVZzhOdTVPaEY2ZA?oc=5",
@@ -103,7 +141,8 @@
       "generated_at": "2026-12-24T16:50:12.918675+00:00",
       "publisher_url": "https://criticalhits.com.br/games/league-of-legends-esports-manager-fecha-em-janeiro-de-2027/",
       "image_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/league-of-legends-esports-manager-fecha-em-janeiro-de-2027-featured.jpg",
-      "image_credit": "Critical Hits"
+      "image_credit": "Critical Hits",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWZNejctbW1BeGpzMkxQR3hCYTlmaHZGTThMUTVkSkVEX3NKTVlUX0R2Wmp1Z3d1S0E2QzZPTjhrWXFUNmw0U0hCcU8tbDQ4OGFfOTU2U1pYb2doM25rakJYQjkxN2xMVmpYV01BTEViZnRiT0RWX0VPdm9pRm5STTVNaHllNDlvX1RMT0RUeXA?oc=5",
@@ -117,7 +156,8 @@
       "generated_at": "2026-12-24T16:50:10.521829+00:00",
       "publisher_url": "https://www.dust2.com.br/noticias/81286/furia-foi-o-segundo-time-mais-assistido-de-2026",
       "image_url": "https://img-cdn.hltv.org/gallerypicture/rnb22yK-xCN04jt7_udJ_N.jpg?ixlib=java-2.1.0&w=1200&s=6566ae753c6aec01940a20f2aca26a1e",
-      "image_credit": "Dust2"
+      "image_credit": "Dust2",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wQ2JocUhVdGJrUVJTelc4bE5Dbzk4T2twSkg3NUFzTFlUdHhzZDJrWEtxNzkxZ3JpS0VJ?oc=5",
@@ -129,9 +169,10 @@
       "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wQ2JocUhVdGJrUVJTelc4bE5Dbzk4T2twSkg3NUFzTFlUdHhzZDJrWEtxNzkxZ3JpS0VJ?oc=5",
       "published_at": "2026-12-23T12:05:38+00:00",
       "generated_at": "2026-12-24T16:50:08.836728+00:00",
-      "publisher_url": "https://t.co/Fsf7tosEnm",
+      "publisher_url": "https://www.thespike.gg/br/valorant/news/valorant-intz-pxs-core-valorant/7921",
       "image_url": "https://cdn.thespike.gg/.Bruno%2520Povoleri%2Fvalorant-intz-pxs-core-valorant_1775834345745.jpg",
-      "image_credit": "Howl.link"
+      "image_credit": "Howl.link",
+      "link_status": "resolved"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHNaaW8xMFQyZkNRV0VXWFZqbG1YS0hWeXlBYVZvTWx2R0UtVmg4LUdpcG1KZTVXNnJwazYzSWgwOUhabnFvQldtWGt0MTBSc0c0TERDaFVrNUt4RHIxNkozbDFveE1nampzakFrV3N6LXdPRlNxejFjTUtvdTFHNXdyQnVsd9IBiwFBVV95cUxQTTFXQ2hwNXU3R0F2T1ZaZ2RoUHVYUERKeEV3ZF9rOVF0VElzVHdEdUh3SnFFbXVYc0VoV3NUS29lTUhOY1FEdEJ5RC1KVU1TdjloN2FUajI3Y3BLVDlVckR3enlXY2EyRUdSd3VKZnAwYVRIOTRNazhTbnJjbUk1bkY4eHA4eTRiamRF?oc=5",
@@ -145,7 +186,8 @@
       "generated_at": "2026-12-24T16:50:06.957726+00:00",
       "publisher_url": "https://esportenewsmundo.com.br/ninjas-in-pyjamas-e-omg-deixam-a-lpl-para-2027/",
       "image_url": "https://esportenewsmundo.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-12.53.13.jpeg",
-      "image_credit": "Esporte News Mundo"
+      "image_credit": "Esporte News Mundo",
+      "link_status": "resolved"
     }
   ]
 }
