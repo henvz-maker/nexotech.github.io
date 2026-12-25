@@ -1,0 +1,38 @@
+name: "Teste Cito API — CS2 (manual)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      target_team:
+        description: "Equipe para localizar na lista de partidas ao vivo"
+        required: false
+        default: "Lynn Vision"
+      match_id:
+        description: "Opcional: ID Cito da partida (se já souber)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nine-cito-cs2-test
+  cancel-in-progress: false
+
+jobs:
+  test-cito:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Consultar partida e scoreboard
+        env:
+          CITO_API_KEY: ${{ secrets.CITO_API_KEY }}
+          CITO_TARGET_TEAM: ${{ inputs.target_team }}
+          CITO_MATCH_ID: ${{ inputs.match_id }}
+        run: node scripts/test_cito_cs2.mjs
