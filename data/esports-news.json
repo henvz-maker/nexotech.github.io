@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-25T12:06:40.242813+00:00",
-  "count": 4,
+  "updated_at": "2026-12-25T13:27:00.153774+00:00",
+  "count": 5,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3ZTRlZydFRDUnFHcm9YRHI1a2lnaldhSF9YNXh0S19UQ1M2aV9GdmlmNVg1MTFyLThzM3pBY25ObHN4Vlctb3hDYTZhM0NSMFg4T1ZWX1YtZTN1a0E4c05JNDZmRFlhd3RMUGxSbnFtUDh2VzMxMjlHc1gyMF8ybE1yNkpVRUQ4a3hXRw?oc=5",
+      "game": "League of Legends",
+      "title": "VCS 2027 e o ambicioso renascimento de um ícone. - Vietnam.vn",
+      "summary": " VCS 2027 e o ambicioso renascimento de um ícone. &nbsp;&nbsp; Vietnam.vn ",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOd3ZTRlZydFRDUnFHcm9YRHI1a2lnaldhSF9YNXh0S19UQ1M2aV9GdmlmNVg1MTFyLThzM3pBY25ObHN4Vlctb3hDYTZhM0NSMFg4T1ZWX1YtZTN1a0E4c05JNDZmRFlhd3RMUGxSbnFtUDh2VzMxMjlHc1gyMF8ybE1yNkpVRUQ4a3hXRw?oc=5",
+      "published_at": "2026-12-25T12:56:10+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
       "game": "CS2",
