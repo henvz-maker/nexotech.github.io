@@ -451,16 +451,10 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
     loadHomeGames();
     setInterval(loadHomeGames,5*60*1000);
 
-    const filters = document.querySelectorAll('.filter');
-    const cards = document.querySelectorAll('#newsCards .card');
-    filters.forEach(btn => btn.addEventListener('click', () => {
-      filters.forEach(b => b.classList.remove('active')); btn.classList.add('active');
-      cards.forEach(card => card.hidden = !(btn.dataset.filter === 'Todas' || card.dataset.category === btn.dataset.filter));
-    }));
+    const searchableCards = document.querySelectorAll('.esports-card-link, .live-home-card, .tournament-home-card, .games-card-link');
     document.getElementById('search').addEventListener('input', e => {
-      const q = e.target.value.toLocaleLowerCase('pt-BR');
-      cards.forEach(card => card.hidden = !((card.dataset.title + ' ' + card.dataset.category).toLocaleLowerCase('pt-BR').includes(q)));
-      filters.forEach(b => b.classList.remove('active'));
+      const q = e.target.value.toLocaleLowerCase('pt-BR').trim();
+      searchableCards.forEach(card => card.hidden = q && !card.textContent.toLocaleLowerCase('pt-BR').includes(q));
     });
     const newsletterForm = document.getElementById('newsletterForm');
     if (newsletterForm) newsletterForm.addEventListener('submit', e => {
