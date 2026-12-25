@@ -1,8 +1,256 @@
 {
-  "updated_at": "2026-12-25T07:39:57.785411+00:00",
+  "updated_at": "2026-12-25T08:34:47.018949+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 2,
+  "matches": [
+    {
+      "id": 1865906,
+      "game": "CS2",
+      "name": "KG vs MSTAR",
+      "status": "running",
+      "begin_at": "2026-12-25T07:49:12Z",
+      "scheduled_at": "2026-12-25T08:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 137155,
+          "name": "Kaleido Gaming",
+          "acronym": "KG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png",
+          "players": [
+            {
+              "id": 33208,
+              "name": "rage",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 41932,
+              "name": "chuzhongT",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 44235,
+              "name": "SPine",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 50006,
+              "name": "expSasiKi",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 58140,
+              "name": "suki",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "players": [
+            {
+              "id": 17795,
+              "name": "buster",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17795/600px_buster___iem_cologne_2021.png",
+              "nationality": "KZ",
+              "role": null
+            },
+            {
+              "id": 17812,
+              "name": "Freeman",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17812/freeman_epl_s10.png",
+              "nationality": "HK",
+              "role": null
+            },
+            {
+              "id": 55740,
+              "name": "kenz1",
+              "image_url": null,
+              "nationality": "KG",
+              "role": null
+            },
+            {
+              "id": 67143,
+              "name": "Apraki",
+              "image_url": null,
+              "nationality": "HK",
+              "role": null
+            },
+            {
+              "id": 67145,
+              "name": "RyverS",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137155,
+          "score": 1
+        },
+        {
+          "team_id": 137763,
+          "score": 0
+        }
+      ],
+      "league": "VOID Masters",
+      "serie": "2026",
+      "tournament": "Group A",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://www.twitch.tv/vanfantv"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1872362,
+      "game": "Dota 2",
+      "name": "TS.A vs GGS",
+      "status": "running",
+      "begin_at": "2026-12-25T08:21:46Z",
+      "scheduled_at": "2026-12-25T08:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "acronym": "TS.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+          "players": [
+            {
+              "id": 9724,
+              "name": "Illidan",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9724/800px_illidan_star_ladder_minor.png",
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 53672,
+              "name": "Kiseki",
+              "image_url": null,
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 55018,
+              "name": "aidar",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "4"
+            },
+            {
+              "id": 61912,
+              "name": "KAE",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 62277,
+              "name": "kyford",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            },
+            {
+              "id": 62278,
+              "name": "86",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 62279,
+              "name": "SunshineRR",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 69605,
+              "name": "(savior) МОГНУЛ ВСЕХ",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139808,
+          "name": "ggsel",
+          "acronym": "GGS",
+          "image_url": null,
+          "players": [
+            {
+              "id": 69563,
+              "name": "shprot",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 69564,
+              "name": "aguwa",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 69572,
+              "name": "papa Fezor~",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 0
+        },
+        {
+          "team_id": 139808,
+          "score": 0
+        }
+      ],
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Group Stage",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
