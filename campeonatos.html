@@ -101,6 +101,15 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .team-item img{width:42px;height:42px;object-fit:contain;flex:none}.team-item strong{font-size:.82rem;line-height:1.25;display:block}.team-item small{font-size:.68rem;color:var(--muted)}
 .player-list{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}.player-chip{font-size:.67rem;color:#b8c9dc;border:1px solid #26384f;border-radius:999px;padding:3px 7px}
 .detail-note{font-size:.78rem;color:var(--muted);line-height:1.5}
+.result-highlight{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.result-person{display:flex;align-items:center;gap:9px;border:1px solid var(--line);background:#101b2b;border-radius:12px;padding:10px 13px;min-width:190px}
+.result-person img{width:34px;height:34px;object-fit:contain;border-radius:50%}
+.result-person small{display:block;color:var(--muted);font-size:.65rem;text-transform:uppercase;letter-spacing:.08em}
+.result-person strong{font-size:.83rem}
+.match-history{display:grid;gap:8px}
+.history-row{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);background:#101b2b;border-radius:10px;padding:10px 12px}
+.history-row strong{font-size:.82rem}
+.history-row .history-score{font-weight:900;color:var(--theme-primary);white-space:nowrap}
 @media(max-width:600px){.detail-backdrop{padding:8px}.detail-panel{margin:1vh auto}.detail-banner{min-height:165px;padding:18px}.detail-body{padding:16px}.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card-banner{height:110px}}
 </style>
 </head>
@@ -169,9 +178,23 @@ function tournamentDetails(t){
   const logo=safeImage(team.image_url);const players=Array.isArray(team.players)?team.players:[];
   return '<div class="team-item">'+(logo?'<img src="'+esc(logo)+'" alt="Escudo '+esc(team.name)+'" loading="lazy">':'<div class="list-icon" style="width:42px;height:42px;font-size:1rem">🏆</div>')+'<div style="min-width:0"><strong>'+esc(team.name)+'</strong><small>'+esc(team.location||team.acronym||'Equipe participante')+'</small>'+(players.length?'<div class="player-list">'+players.slice(0,6).map(p=>'<span class="player-chip">'+esc(p.nickname||p.name)+'</span>').join('')+'</div>':'')+'</div></div>';
  }).join('')+'</div>':'<p class="detail-note">A lista de participantes ainda não foi disponibilizada pela fonte para este campeonato.</p>';
+ const tournamentMatches=(Array.isArray(pastMatchesAll)?pastMatchesAll:[]).filter(m=>String(m.tournament_id)===String(t.id)).sort((a,b)=>String(a.begin_at||"").localeCompare(String(b.begin_at||"")));
+ const finalMatches=tournamentMatches.filter(m=>/final/i.test(m.name||"")&&!/semi|upper|lower/i.test(m.name||"")).sort((a,b)=>String(b.begin_at||"").localeCompare(String(a.begin_at||"")));
+ const finalMatch=finalMatches[0];
+ const winnerId=t.winner_id??(finalMatch?finalMatch.winner_id:null);
+ const champion=t.champion||(winnerId!==null&&finalMatch?(finalMatch.opponents||[]).find(x=>String(x.id)===String(winnerId)):null);
+ const runnerUp=t.runner_up||(winnerId!==null&&finalMatch?(finalMatch.opponents||[]).find(x=>String(x.id)!==String(winnerId)):null);
+ const awardHtml=(champion||runnerUp)?'<div class="result-highlight">'+(champion?'<div class="result-person">'+(safeImage(champion.image_url)?'<img src="'+esc(champion.image_url)+'" alt="" loading="lazy">':'')+'<div><small>Campeão</small><strong>'+esc(champion.name)+'</strong></div></div>':'')+(runnerUp?'<div class="result-person">'+(safeImage(runnerUp.image_url)?'<img src="'+esc(runnerUp.image_url)+'" alt="" loading="lazy">':'')+'<div><small>Vice-campeão</small><strong>'+esc(runnerUp.name)+'</strong></div></div>':'')+'</div>':'';
+ const historyHtml=tournamentMatches.length?'<section class="detail-section"><h3>Resultados do campeonato ('+tournamentMatches.length+')</h3><div class="match-history">'+tournamentMatches.map(m=>{
+  const teams=Array.isArray(m.opponents)?m.opponents:[];
+  const names=teams.map(x=>x.name).filter(Boolean).join(' × ')||m.name||'Partida';
+  const scores=Array.isArray(m.results)?m.results.map(x=>x.score??'—').join(' : '):'';
+  const date=m.begin_at&&!Number.isNaN(new Date(m.begin_at).getTime())?new Date(m.begin_at).toLocaleDateString('pt-BR'):'';
+  return '<div class="history-row"><div><strong>'+esc(names)+'</strong><small>'+esc(m.name||'Partida')+(date?' · '+date:'')+'</small></div><span class="history-score">'+esc(scores||'Placar indisponível')+'</span></div>';
+ }).join('')+'</div></section>':'';
  const meta=[dateRange(t),t.prizepool?'Premiação: '+t.prizepool:'',t.location,t.venue,t.tier?'Nível '+t.tier:'',t.format].filter(Boolean);
  const link=typeof t.url==='string'&&/^https?:\/\//i.test(t.url)?'<p><a class="back" href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer">Site oficial do campeonato ↗</a></p>':'';
- return '<div class="detail-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.92),rgba(5,9,16,.12)),url(\''+esc(banner)+'\')"':'')+'><button class="detail-close" id="detailClose" aria-label="Fechar">×</button><div class="detail-banner-inner"><div class="eyebrow">'+esc(t.game)+' · '+(t.status==='running'?'EM ANDAMENTO':t.status==='finished'?'CAMPEONATO FINALIZADO':'PRÓXIMO CAMPEONATO')+'</div><h2 id="detailTitle">'+esc(t.name)+'</h2><div class="detail-note">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div></div></div><div class="detail-body"><div class="detail-meta">'+meta.map(x=>'<span class="pill">'+esc(x)+'</span>').join('')+'</div><section class="detail-section"><h3>Equipes participantes ('+(t.team_count??teams.length)+')</h3>'+teamHtml+'</section><section class="detail-section"><h3>Sobre o campeonato</h3><p class="detail-note">'+(t.has_bracket?'A competição possui chaveamento cadastrado na fonte.':'Informações de chaveamento não disponíveis para este evento.')+' A programação e os participantes podem ser atualizados pela organização.</p><p class="detail-note">Os jogadores exibidos, quando disponíveis, pertencem ao cadastro da equipe e não representam confirmação de escalação titular para cada partida.</p>'+link+'</section></div>';
+ return '<div class="detail-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.92),rgba(5,9,16,.12)),url(\''+esc(banner)+'\')"':'')+'><button class="detail-close" id="detailClose" aria-label="Fechar">×</button><div class="detail-banner-inner"><div class="eyebrow">'+esc(t.game)+' · '+(t.status==='running'?'EM ANDAMENTO':t.status==='finished'?'CAMPEONATO FINALIZADO':'PRÓXIMO CAMPEONATO')+'</div><h2 id="detailTitle">'+esc(t.name)+'</h2><div class="detail-note">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div></div></div><div class="detail-body"><div class="detail-meta">'+meta.map(x=>'<span class="pill">'+esc(x)+'</span>').join('')+'</div>'+awardHtml+historyHtml+'<section class="detail-section"><h3>Equipes participantes ('+(t.team_count??teams.length)+')</h3>'+teamHtml+'</section><section class="detail-section"><h3>Sobre o campeonato</h3><p class="detail-note">'+(t.has_bracket?'A competição possui chaveamento cadastrado na fonte.':'Informações de chaveamento não disponíveis para este evento.')+' A programação e os participantes podem ser atualizados pela organização.</p><p class="detail-note">Os jogadores exibidos, quando disponíveis, pertencem ao cadastro da equipe e não representam confirmação de escalação titular para cada partida.</p>'+link+'</section></div>';
 }
 function openTournament(id){
  const t=all.concat(finishedAll).find(x=>String(x.id)===String(id));if(!t)return;
