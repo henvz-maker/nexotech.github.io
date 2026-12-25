@@ -59,7 +59,7 @@ const feeds=[
  {name:"Partidas finalizadas",file:"past-matches.json",key:"matches",max:240,nonempty:false},
  {name:"Notícias de e-sports",file:"esports-news.json",key:"items",max:240,nonempty:false},
  {name:"Notícias de games",file:"games-news.json",key:"items",max:240,nonempty:false},
- {name:"Matérias publicadas",file:"esports-articles.json",key:"articles",max:360,nonempty:false}
+ {name:"Matérias de e-sports",file:"esports-articles.json",key:"articles",max:360,nonempty:false},\n {name:"Matérias de games",file:"games-articles.json",key:"articles",max:360,nonempty:false}
 ];
 async function checkFeed(f){
  const r=await fetch("data/"+f.file+"?t="+Date.now(),{cache:"no-store"});
@@ -93,6 +93,6 @@ async function history(){
  }catch(e){box.innerHTML='<div class="run"><div class="run-info"><strong>Histórico indisponível no momento</strong><small>'+e.message+'</small></div></div>'}
 }
 async function refresh(){ $("#refresh").disabled=true;await Promise.all([render(),history()]);$("#refresh").disabled=false}
-$("#refresh").addEventListener("click",refresh);refresh();setInterval(refresh,60000);
+$("#refresh").addEventListener("click",refresh);refresh();setInterval(refresh,300000);
 </script>
 </body></html>
