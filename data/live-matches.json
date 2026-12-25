@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T11:42:20.145962+00:00",
+  "updated_at": "2026-12-25T12:22:33.354465+00:00",
   "provider": "PandaScore",
-  "count": 1,
+  "count": 4,
   "matches": [
     {
       "id": 1876607,
@@ -119,6 +119,349 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epldota_en2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1885239,
+      "game": "CS2",
+      "name": "Lower Bracket Quarterfinal 2: BBV vs Invicta",
+      "status": "running",
+      "begin_at": "2026-12-25T11:43:10Z",
+      "scheduled_at": "2026-12-25T11:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "acronym": "BBV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
+          "players": [
+            {
+              "id": 62211,
+              "name": "Y4G1Z",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 62371,
+              "name": "s0nglex",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 62374,
+              "name": "GAYEW",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 137951,
+          "name": "Invicta",
+          "acronym": "Invicta",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
+          "players": [
+            {
+              "id": 31702,
+              "name": "vigg0",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 32378,
+              "name": "Griller",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 60460,
+              "name": "SinK",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 63690,
+              "name": "artie",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 63692,
+              "name": "Meldola",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139500,
+          "score": 0
+        },
+        {
+          "team_id": 137951,
+          "score": 1
+        }
+      ],
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/united21_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1884275,
+      "game": "CS2",
+      "name": "Upper bracket semifinal 1: WW vs LUN",
+      "status": "running",
+      "begin_at": "2026-12-25T12:10:38Z",
+      "scheduled_at": "2026-12-25T12:10:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "acronym": "WW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png",
+          "players": [
+            {
+              "id": 29712,
+              "name": "deko",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 39790,
+              "name": "Ryujin",
+              "image_url": null,
+              "nationality": "UZ",
+              "role": null
+            },
+            {
+              "id": 44661,
+              "name": "kelieN",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 46774,
+              "name": "tried",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 50011,
+              "name": "m3wsu",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 55701,
+              "name": "StRoGo",
+              "image_url": null,
+              "nationality": "TJ",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "players": [
+            {
+              "id": 28433,
+              "name": "SynyX",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 59652,
+              "name": "SquEzxc",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62185,
+              "name": "tw1sterzaza",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62187,
+              "name": "pleynnn",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64142,
+              "name": "DAN9ARMATURA",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135497,
+          "score": 0
+        },
+        {
+          "team_id": 139594,
+          "score": 0
+        }
+      ],
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/epl_pro"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1885037,
+      "game": "Dota 2",
+      "name": "TS.A vs Legends Gaming",
+      "status": "running",
+      "begin_at": "2026-12-25T12:12:49Z",
+      "scheduled_at": "2026-12-25T12:10:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "acronym": "TS.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+          "players": [
+            {
+              "id": 9724,
+              "name": "Illidan",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9724/800px_illidan_star_ladder_minor.png",
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 53672,
+              "name": "Kiseki",
+              "image_url": null,
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 55018,
+              "name": "aidar",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "4"
+            },
+            {
+              "id": 61912,
+              "name": "KAE",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 62277,
+              "name": "kyford",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            },
+            {
+              "id": 62278,
+              "name": "86",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 62279,
+              "name": "SunshineRR",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 69605,
+              "name": "(savior) МОГНУЛ ВСЕХ",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 0
+        },
+        {
+          "team_id": 139664,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Seed Stage Group A",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_en"
         }
       ],
       "url": null
