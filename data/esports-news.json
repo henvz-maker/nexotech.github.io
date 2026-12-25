@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T10:16:16.352708+00:00",
-  "count": 4,
+  "updated_at": "2026-12-25T11:12:16.411630+00:00",
+  "count": 5,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
@@ -33,6 +33,16 @@
       "image_url": null
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "Gen.G e Virtus.pro anunciam a saída de todos os seus jogadores de PUBG: Battlegrounds. - Vietnam.vn",
+      "summary": " Gen.G e Virtus.pro anunciam a saída de todos os seus jogadores de PUBG: Battlegrounds. &nbsp;&nbsp; Vietnam.vn ",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
+      "published_at": "2026-12-22T16:13:53+00:00",
+      "image_url": null
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWR2cDh4bm9DVTZmQlBOUnhGWlp0a1MzVG9pRDhUa3dwWTNQWDRUbnA4RWpqOGhlTWdlSnl3eFJrbFE2a0FxTy14blU1UHlaZTdIbHBoUW1raS1ZQ0VsaHpuSUlDakRGU0NXLUZPMVVuU1plbjB3WWVDZlg2WF9yY2NlUW1VVi1XWE1QTFhVZzhOdTVPaEY2ZA?oc=5",
       "game": "League of Legends",
       "title": "League of Legends Esports Manager fecha em janeiro de 2027 - Critical Hits",
@@ -43,9 +53,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Valorant: HTTPError",
-    "Rainbow Six Siege: HTTPError",
-    "PUBG: Battlegrounds: HTTPError"
-  ]
+  "collection_notes": []
 }
