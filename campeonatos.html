@@ -110,6 +110,9 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .history-row{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);background:#101b2b;border-radius:10px;padding:10px 12px}
 .history-row strong{font-size:.82rem}
 .history-row .history-score{font-weight:900;color:var(--theme-primary);white-space:nowrap}
+.card-result{display:flex;align-items:center;gap:7px;margin-top:11px;padding:8px 10px;border:1px solid rgba(90,190,150,.22);background:rgba(55,145,110,.08);border-radius:9px;font-size:.75rem}
+.card-result strong{color:#9ce0bd;font-weight:800}
+.card-result .count{margin-left:auto;color:var(--muted);white-space:nowrap}
 @media(max-width:600px){.detail-backdrop{padding:8px}.detail-panel{margin:1vh auto}.detail-banner{min-height:165px;padding:18px}.detail-body{padding:16px}.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card-banner{height:110px}}
 </style>
 </head>
@@ -169,7 +172,8 @@ function card(t){
  const teams=Number.isFinite(Number(t.team_count))&&t.team_count!==null?'<span class="pill">'+esc(t.team_count)+' equipes</span>':'';
  const loc=t.location?'<span class="pill">'+esc(t.location)+'</span>':'';
  const tier=t.tier?'<span class="pill">Nível '+esc(t.tier)+'</span>':'';
- return '<article class="card" role="button" tabindex="0" data-id="'+esc(t.id)+'" data-game="'+esc(t.game)+'"><div class="card-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.76),rgba(5,9,16,.1)),url(\''+esc(banner)+'\')"':'')+'><span class="card-banner-label">'+esc(t.league||t.serie||t.game)+'</span></div><div class="card-content"><div class="top"><span class="game">'+esc(t.game)+'</span><span class="state '+(t.status==='upcoming'?'upcoming':'')+'">'+(t.status==='running'?'EM ANDAMENTO':t.status==='finished'?'FINALIZADO':'EM BREVE')+'</span></div><h3>'+esc(t.name)+'</h3><div class="league">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div><div class="dates">'+esc(dateRange(t))+'</div><div class="details">'+prize+teams+loc+tier+'</div>'+teamPreview+'<div class="teams">Clique para ver equipes e detalhes →</div></div></article>';
+ const resultSummary=t.status==='finished'&&t.champion?'<div class="card-result"><span>🏆</span><span>Vencedor: <strong>'+esc(t.champion.name)+'</strong></span>'+(Number(t.match_count)>0?'<span class="count">'+esc(t.match_count)+' partidas</span>':'')+'</div>':t.status==='finished'&&Number(t.match_count)>0?'<div class="card-result"><span>📊</span><span>Histórico disponível</span><span class="count">'+esc(t.match_count)+' partidas</span></div>':'';
+ return '<article class="card" role="button" tabindex="0" data-id="'+esc(t.id)+'" data-game="'+esc(t.game)+'"><div class="card-banner" '+(banner?'style="background-image:linear-gradient(0deg,rgba(5,9,16,.76),rgba(5,9,16,.1)),url(\''+esc(banner)+'\')"':'')+'><span class="card-banner-label">'+esc(t.league||t.serie||t.game)+'</span></div><div class="card-content"><div class="top"><span class="game">'+esc(t.game)+'</span><span class="state '+(t.status==='upcoming'?'upcoming':'')+'">'+(t.status==='running'?'EM ANDAMENTO':t.status==='finished'?'FINALIZADO':'EM BREVE')+'</span></div><h3>'+esc(t.name)+'</h3><div class="league">'+esc([t.league,t.serie].filter(Boolean).join(' · '))+'</div><div class="dates">'+esc(dateRange(t))+'</div><div class="details">'+prize+teams+loc+tier+'</div>'+teamPreview+resultSummary+'<div class="teams">Clique para ver equipes e detalhes →</div></div></article>';
 }
 function tournamentDetails(t){
  const banner=safeImage(t.image_url||t.serie_image_url||t.league_image_url);
