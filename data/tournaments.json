@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T19:33:43.172728+00:00",
+  "updated_at": "2026-12-25T20:25:27.043186+00:00",
   "provider": "PandaScore",
-  "count": 20,
+  "count": 22,
   "tournaments": [
     {
       "id": 22679,
@@ -1106,6 +1106,67 @@
       "description": null
     },
     {
+      "id": 22721,
+      "name": "Decider stage A",
+      "slug": "dota-2-esports-pro-circuit-5-2026-decider-stage-a",
+      "game": "Dota 2",
+      "status": "upcoming",
+      "begin_at": "2026-12-26T07:00:00Z",
+      "end_at": "2026-12-29T17:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 129222,
+          "name": "potn9ki",
+          "acronym": "P-",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "acronym": "TS.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139814,
+          "name": "Eclipse",
+          "acronym": "ECP",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
       "id": 22651,
       "name": "Playoffs",
       "slug": "dota-2-cis-battle-5-2026-playoffs",
@@ -1119,9 +1180,135 @@
       "serie": "Season 5 2026",
       "location": null,
       "venue": null,
-      "team_count": null,
-      "teams": [],
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 129880,
+          "name": "Monaspa",
+          "acronym": "Mnsp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+          "location": "GR",
+          "players": []
+        },
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "acronym": "Z10",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+          "location": "RS",
+          "players": []
+        },
+        {
+          "id": 135855,
+          "name": "4Pirates",
+          "acronym": "4P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "acronym": "TS.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "acronym": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139808,
+          "name": "ggsel",
+          "acronym": "GGS",
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        }
+      ],
       "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22722,
+      "name": "Decider Stage B",
+      "slug": "dota-2-esports-pro-circuit-5-2026-decider-stage-b",
+      "game": "Dota 2",
+      "status": "upcoming",
+      "begin_at": "2026-12-26T12:00:00Z",
+      "end_at": "2026-12-29T17:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139663,
+          "name": "Troll Division",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139809,
+          "name": "Pandilo Brothers",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
       "live_supported": false,
       "url": null,
       "winner_id": null,
