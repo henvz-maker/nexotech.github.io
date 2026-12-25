@@ -20,6 +20,7 @@ GAMES = [
     {"name": "League of Legends", "slug": "lol", "endpoint": "lol"},
     {"name": "Valorant", "slug": "valorant", "endpoint": "valorant"},
     {"name": "Dota 2", "slug": "dota2", "endpoint": "dota2"},
+    {"name": "PUBG: Battlegrounds", "slug": "pubg", "endpoint": "pubg"},
 ]
 
 def fetch_running(endpoint: str) -> list[dict]:
@@ -160,7 +161,7 @@ def main() -> None:
         "count": len(matches),
         "matches": matches,
         "coverage": {
-            "available_games": ["CS2", "League of Legends", "Valorant", "Dota 2"],
+            "available_games": ["CS2", "League of Legends", "Valorant", "Dota 2", "PUBG: Battlegrounds"],
             "unavailable_games": [{
                 "game": "Rainbow Six Siege",
                 "reason": "O catálogo público e a referência de planos consultados da PandaScore não documentam endpoint de partidas para Rainbow Six Siege.",
