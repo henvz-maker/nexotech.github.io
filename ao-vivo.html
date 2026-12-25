@@ -139,11 +139,11 @@ async function load(){
 function openMatchDetails(match){
  const modal=document.getElementById('matchDetail'),body=document.getElementById('detailBody');
  const opponents=Array.isArray(match.opponents)?match.opponents:[];
- const safeLink=(url,label)=>url&&/^https?:\\/\\//i.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':'';
+ const safeLink=(url,label)=>url&&/^https?:\/\//i.test(url)?'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>':'';
  const playersFor=team=>{
   const players=Array.isArray(team.players)?team.players:[];
   if(!players.length)return '<p class="detail-muted">Elenco de jogadores não fornecido pela fonte para esta equipe.</p>';
-  return '<div class="player-list">'+players.map(p=>'<div class="player">'+(p.image_url&&/^https?:\\/\\//i.test(p.image_url)?'<img src="'+esc(p.image_url)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<span>'+esc(p.name)+(p.role?' · '+esc(p.role):'')+(p.nationality?' · '+esc(p.nationality):'')+'</span></div>').join('')+'</div>';
+  return '<div class="player-list">'+players.map(p=>'<div class="player">'+(p.image_url&&/^https?:\/\//i.test(p.image_url)?'<img src="'+esc(p.image_url)+'" alt="" loading="lazy" onerror="this.remove()">':'')+'<span>'+esc(p.name)+(p.role?' · '+esc(p.role):'')+(p.nationality?' · '+esc(p.nationality):'')+'</span></div>').join('')+'</div>';
  };
  const teams=opponents.map(team=>'<div class="detail-team"><div class="detail-team-name">'+esc(team.name)+'</div>'+playersFor(team)+'</div>').join('');
  const score=(match.results||[]).map(r=>r.score).join(' : ')||'Ainda sem placar';
