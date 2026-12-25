@@ -94,7 +94,11 @@ function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function render(){
  filters.innerHTML=games.map(g=>'<button class="filter '+(g===active?'active':'')+'" data-game="'+esc(g)+'">'+esc(g)+'</button>').join('');
  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;window.setNexoTheme(active);render();}));
- const list=allItems.filter(x=>active==='Todos'||x.game===active);
+ const list=allItems.filter(x=>active==='Todos'||x.game===active).sort((a,b)=>{
+  const da=Date.parse(a.published_at||a.generated_at||'')||0;
+  const db=Date.parse(b.published_at||b.generated_at||'')||0;
+  return db-da;
+ });
  news.innerHTML=list.length?list.map(x=>{
   const destination=typeof x.url==='string'&&/^https?:\/\//i.test(x.url)?x.url:'';
   const image=x.image_url&&(x.image_url.startsWith('https://')||x.image_url.startsWith('http://'))?'<img class="news-thumb" src="'+esc(x.image_url)+'" alt="Imagem da notícia: '+esc(x.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
