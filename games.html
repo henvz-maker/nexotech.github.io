@@ -93,7 +93,8 @@ function render(){
  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.platform;render();}));
  const list=all.filter(a=>active==='Todos'||a.platform===active);
  news.innerHTML=list.length?list.map(a=>{
-  const url=typeof a.publisher_url==='string'&&/^https?:\/\//i.test(a.publisher_url)?a.publisher_url:'';
+  const candidate=a.publisher_url||a.source_url||'';
+  const url=typeof candidate==='string'&&/^https?:\/\//i.test(candidate)&&!/^https?:\/\/(?:news\.google\.com|[^/]+\.google\.com)\//i.test(candidate)?candidate:'';
   const image=a.image_url&&/^https?:\/\//i.test(a.image_url)?'<img class="thumb" src="'+esc(a.image_url)+'" alt="Imagem da notícia: '+esc(a.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
   const d=a.published_at||a.generated_at;
   const date=d&&!Number.isNaN(new Date(d).getTime())?new Date(d).toLocaleString('pt-BR'):'';
