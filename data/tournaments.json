@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:42:35.400440+00:00",
+  "updated_at": "2026-12-25T04:42:54.550282+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -1600,6 +1600,5547 @@
       "url": null,
       "image_url": "https://cdn-api.pandascore.co/images/league/image/4197/lec_2023-png",
       "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4197/lec_2023-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    }
+  ],
+  "finished_count": 78,
+  "finished_tournaments": [
+    {
+      "id": 22712,
+      "name": "Playoffs",
+      "slug": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T13:00:00Z",
+      "end_at": "2026-12-24T19:00:00Z",
+      "prizepool": "4,000,000 Kazakhstani Tenge",
+      "tier": "d",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "acronym": "WW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "acronym": "ELI",
+          "image_url": null,
+          "location": "KZ",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22711,
+      "name": "Group B",
+      "slug": "cs-go-lg-ultragear-1000hz-cup-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T06:00:00Z",
+      "end_at": "2026-12-23T14:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "acronym": "WW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 135915,
+          "name": "DEPO",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png",
+          "location": "UZ",
+          "players": []
+        },
+        {
+          "id": 139119,
+          "name": "Chaos Enforcers",
+          "acronym": "CE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139119/chaos_enforcers_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22710,
+      "name": "Group A",
+      "slug": "cs-go-lg-ultragear-1000hz-cup-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T06:00:00Z",
+      "end_at": "2026-12-23T14:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "acronym": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "acronym": "ELI",
+          "image_url": null,
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 139813,
+          "name": " alienn academy",
+          "acronym": "AA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139813/alienn_academy_lightmode.png",
+          "location": "KZ",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22715,
+      "name": "Playoffs",
+      "slug": "r6-siege-six-invitational-apac-north-closed-qualifier-2027-playoffs",
+      "game": "Rainbow Six Siege",
+      "status": "finished",
+      "begin_at": "2026-12-21T11:00:00Z",
+      "end_at": "2026-12-21T13:03:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Six Invitational",
+      "serie": "APAC North Closed Qualifier 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 127218,
+          "name": "SCARZ",
+          "acronym": "SZ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127218/1125px_scarz_2022_lightmode.png",
+          "location": "JP",
+          "players": []
+        },
+        {
+          "id": 129774,
+          "name": "FearX",
+          "acronym": "FX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129774/83px_fear_x_icon_lightmode.png",
+          "location": "KR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22714,
+      "name": "Playoffs",
+      "slug": "r6-siege-six-invitational-oceania-closed-qualifier-2027-playoffs",
+      "game": "Rainbow Six Siege",
+      "status": "finished",
+      "begin_at": "2026-12-21T09:00:00Z",
+      "end_at": "2026-12-21T10:49:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Six Invitational",
+      "serie": "Oceania Closed Qualifier 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 134731,
+          "name": "Man eSports LFO",
+          "acronym": "MAN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134731/190px_man_e_sports_lfo_lightmode.png",
+          "location": "AU",
+          "players": []
+        },
+        {
+          "id": 139817,
+          "name": "Demon King Academy",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22713,
+      "name": "Playoffs",
+      "slug": "r6-siege-six-invitational-asia-closed-qualifier-2027-playoffs",
+      "game": "Rainbow Six Siege",
+      "status": "finished",
+      "begin_at": "2026-12-21T09:00:00Z",
+      "end_at": "2026-12-21T14:35:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Six Invitational",
+      "serie": "Asia Closed Qualifier 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 126988,
+          "name": "Elevate",
+          "acronym": "ELV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126988/220px_elevatelogo_square.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139816,
+          "name": "The 5 ",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22686,
+      "name": "Playoffs",
+      "slug": "valorant-sen-city-classic-2026-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-20T20:00:00Z",
+      "end_at": "2026-12-21T02:17:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "SEN City Classic",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 3,
+      "teams": [
+        {
+          "id": 128472,
+          "name": "Sentinels",
+          "acronym": "SEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128472/600px_sentinels_logo.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 128537,
+          "name": "Fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 128605,
+          "name": "100 Thieves",
+          "acronym": "100T",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128605/764px_100_thieves_lightmode.png",
+          "location": "US",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22708,
+      "name": "Group B",
+      "slug": "dota-2-winline-star-series-5-2026-group-b",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T16:00:00Z",
+      "end_at": "2026-12-24T19:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 5,
+      "teams": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138720,
+          "name": "Rostik999 Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139233,
+          "name": "Cooman Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139811,
+          "name": "Koma Club",
+          "acronym": "KC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22707,
+      "name": "Group A",
+      "slug": "dota-2-winline-star-series-5-2026-group-a",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T10:00:00Z",
+      "end_at": "2026-12-24T22:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 5,
+      "teams": [
+        {
+          "id": 138721,
+          "name": "Rostikfacekid Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138722,
+          "name": "Stray Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139232,
+          "name": "Recrent Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22689,
+      "name": "Playoffs",
+      "slug": "dota-2-1win-streamers-league-4-2026-playoffs",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T10:00:00Z",
+      "end_at": "2026-12-22T19:19:00Z",
+      "prizepool": "60,000 United States Dollar",
+      "tier": "d",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 136959,
+          "name": "Stariy bog Team",
+          "acronym": "SBT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 136962,
+          "name": "Stray Team",
+          "acronym": "Stray",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139424,
+          "name": "Gorgc Team",
+          "acronym": "Gorgc",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139794,
+          "name": "Lizok_ssk Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139796,
+          "name": "Avice Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139797,
+          "name": "gpk Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22675,
+      "name": "Playoffs",
+      "slug": "cs-go-extremesland-cs-go-asia-stage-2-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T04:00:00Z",
+      "end_at": "2026-12-20T11:30:00Z",
+      "prizepool": "150000 United States Dollar",
+      "tier": "d",
+      "league": "eXTREMESLAND",
+      "serie": "Stage 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 3248,
+          "name": "TYLOO",
+          "acronym": "TYLOO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 134746,
+          "name": "FlyQuest",
+          "acronym": "FLY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134746/fly_questlogo_square.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 135177,
+          "name": "BC.Game Esports",
+          "acronym": "BCG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135177/188px_bc.game_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 138242,
+          "name": "100RA",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138242/425px_100_ra_allmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22700,
+      "name": "Playoffs",
+      "slug": "cs-go-spanish-circuit-winter-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T18:00:00Z",
+      "end_at": "2026-12-19T20:51:00Z",
+      "prizepool": "5000 Euro",
+      "tier": "d",
+      "league": "Spanish Circuit",
+      "serie": "Winter 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 137876,
+          "name": "GRINGOS",
+          "acronym": "GRG",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139806,
+          "name": "KORVAX",
+          "acronym": "KVX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139806/korvax_allmode.png",
+          "location": "ES",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22647,
+      "name": "Playoffs",
+      "slug": "cs-go-punto-gamers-cup-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T16:00:00Z",
+      "end_at": "2026-12-21T01:45:00Z",
+      "prizepool": "5000 United States Dollar",
+      "tier": "d",
+      "league": "Punto Gamers Cup",
+      "serie": "Season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126709,
+          "name": "9z",
+          "acronym": "9z",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126709/9z_team_2024_lightmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 135468,
+          "name": "ShindeN",
+          "acronym": "SHIN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135468/241px_shinde_n_lightmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 139752,
+          "name": "PAPAGAIO",
+          "acronym": "PPG",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139754,
+          "name": "LA FALCONETA",
+          "acronym": "LFC",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22649,
+      "name": "Group Stage",
+      "slug": "valorant-gwangju-esports-series-2026-group-stage",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-19T05:00:00Z",
+      "end_at": "2026-12-20T10:25:00Z",
+      "prizepool": null,
+      "tier": "b",
+      "league": "Gwangju Esports Series",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 128473,
+          "name": "Gen.G Esports",
+          "acronym": "Gen.G",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128473/699px_gen.g_esports_2026_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 130638,
+          "name": "Rex Regum Qeon",
+          "acronym": "RRQ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130638/600px_rex_regum_qeon_allmode.png",
+          "location": "PH",
+          "players": []
+        },
+        {
+          "id": 132692,
+          "name": "Nongshim RedForce",
+          "acronym": "NS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132692/nongshim_red_forcelogo_square.png",
+          "location": "KR",
+          "players": []
+        },
+        {
+          "id": 136807,
+          "name": "QT DIG∞",
+          "acronym": "QTD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136807/520px_qt_dig_2025_allmode.png",
+          "location": "JP",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4913/600px-gwangju_esports_series_asia_allmode-jpg",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4913/600px-gwangju_esports_series_asia_allmode-jpg",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22673,
+      "name": "Group B",
+      "slug": "cs-go-extremesland-cs-go-asia-stage-2-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T04:00:00Z",
+      "end_at": "2026-12-19T14:12:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "eXTREMESLAND",
+      "serie": "Stage 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 135177,
+          "name": "BC.Game Esports",
+          "acronym": "BCG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135177/188px_bc.game_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 138242,
+          "name": "100RA",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138242/425px_100_ra_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139422,
+          "name": "6yuBoJlbl",
+          "acronym": null,
+          "image_url": null,
+          "location": "KZ",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22685,
+      "name": "Group  Stage",
+      "slug": "valorant-sen-city-classic-2026-group-stage",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-19T01:00:00Z",
+      "end_at": "2026-12-20T07:24:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "SEN City Classic",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 128472,
+          "name": "Sentinels",
+          "acronym": "SEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128472/600px_sentinels_logo.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 128537,
+          "name": "Fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 128605,
+          "name": "100 Thieves",
+          "acronym": "100T",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128605/764px_100_thieves_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 130338,
+          "name": "LOUD",
+          "acronym": "LOUD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130338/900px_loud_allmode.png",
+          "location": "BR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22604,
+      "name": "Playoffs",
+      "slug": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-last-chance-qualifier-2027-playop",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-18T18:00:00Z",
+      "end_at": "2026-12-18T23:33:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "VCT",
+      "serie": "Americas Kickoff: Last Chance Qualifier 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 129204,
+          "name": "YFP Gaming",
+          "acronym": "YFP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129204/600px_yfp_2025_blue_allmode.png",
+          "location": "CA",
+          "players": []
+        },
+        {
+          "id": 139641,
+          "name": "Leones",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22616,
+      "name": "Playoffs",
+      "slug": "cs-go-svenska-cupen-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T16:30:00Z",
+      "end_at": "2026-12-19T21:15:00Z",
+      "prizepool": "290,000 Swedish Krona",
+      "tier": "d",
+      "league": "Svenska Cupen",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 129494,
+          "name": "Kappa Bar",
+          "acronym": "KAPPA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129494/800px_kappa_bar_2024_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 131189,
+          "name": "EYEBALLERS",
+          "acronym": "EYE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131189/105px_eyeballers_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 133725,
+          "name": "Alliance",
+          "acronym": "ALL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133725/285px_alliance_2024_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 134188,
+          "name": "Johnny Speeds",
+          "acronym": "JS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
+          "location": "SE",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4874/800px-svenska_cupen_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4874/800px-svenska_cupen_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22639,
+      "name": "Playoffs",
+      "slug": "cs-go-epicbet-open-2-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T16:00:00Z",
+      "end_at": "2026-12-19T22:10:00Z",
+      "prizepool": "10000 United States Dollar",
+      "tier": "d",
+      "league": "Epicbet Open",
+      "serie": "Season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 125774,
+          "name": "HAVU",
+          "acronym": "HAVU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/125774/606px_havu_2025_full_allmode.png",
+          "location": "FI",
+          "players": []
+        },
+        {
+          "id": 127911,
+          "name": "MASONIC",
+          "acronym": "MSC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127911/800px_masonic_2022_lightmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 132795,
+          "name": "INFURITY Gaming",
+          "acronym": "INF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132795/800px_infurity_gaming_2025_lightmode.png",
+          "location": "NO",
+          "players": []
+        },
+        {
+          "id": 138280,
+          "name": "Västerås",
+          "acronym": "vsters",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138280/vasteras_esport_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 139685,
+          "name": "Spectre Esports",
+          "acronym": "SPE",
+          "image_url": null,
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "NO",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22690,
+      "name": "Group A",
+      "slug": "cs-go-betboom-streamers-battle-7-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T13:00:00Z",
+      "end_at": "2026-12-21T17:08:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 137745,
+          "name": "Team OverDrive",
+          "acronym": "OverDrive",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137748,
+          "name": "Team StRoGo",
+          "acronym": "StRoGo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137748/533px_st_ro_go_team_bbsb5_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138880,
+          "name": "Team Aunkere",
+          "acronym": "AUNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139798,
+          "name": "Team Solo",
+          "acronym": "Solo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139798/team_solo_bbsb7_allmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22691,
+      "name": "Group B",
+      "slug": "cs-go-betboom-streamers-battle-7-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T11:00:00Z",
+      "end_at": "2026-12-21T20:52:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 137741,
+          "name": "Team buster",
+          "acronym": "buster",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137741/team_buster_bbsb7_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137747,
+          "name": "Team Shadowkek",
+          "acronym": "Shadowkek",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139799,
+          "name": "Team VladRagovsky",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139799/team_vlad_ragovsky_bsb6_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139800,
+          "name": "Team chopper",
+          "acronym": "CHO",
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22613,
+      "name": "Playoffs",
+      "slug": "valorant-project-blender-phase-3-2026-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-18T10:00:00Z",
+      "end_at": "2026-12-20T19:27:00Z",
+      "prizepool": "90000 Euro",
+      "tier": "c",
+      "league": "Project Blender",
+      "serie": "Phase 3 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 128541,
+          "name": "Team Liquid",
+          "acronym": "TL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128541/463px_team_liquid_2024_full_lightmode.png",
+          "location": "NL",
+          "players": []
+        },
+        {
+          "id": 128577,
+          "name": "BBL Esports",
+          "acronym": "BBL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 128578,
+          "name": "FUT Esports",
+          "acronym": "FUT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 130398,
+          "name": "CGN Esports",
+          "acronym": "CGN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130398/121px_cgn_esports_lightmode.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 130451,
+          "name": "Mandatory",
+          "acronym": "MDR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130451/223px_mandatory_2022_allmode.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 133115,
+          "name": "Gentle Mates",
+          "acronym": "M8",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133115/621px_gentle_mates_2024_lightmode.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 134406,
+          "name": "Eintracht Frankfurt",
+          "acronym": "SGE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134406/600px_eintracht_frankfurt_allmode.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 139566,
+          "name": "Aurora Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139566/600px_aurora_gaming_2025_allmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22684,
+      "name": "Playoffs",
+      "slug": "cs-go-iesf-world-championship-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T06:00:00Z",
+      "end_at": "2026-12-20T07:41:00Z",
+      "prizepool": "100,000 United States Dollar",
+      "tier": "d",
+      "league": "IESF World Championship",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 132207,
+          "name": "Indonesia",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132207/190px_flag_of_indonesia_4_by_3.png",
+          "location": "ID",
+          "players": []
+        },
+        {
+          "id": 132209,
+          "name": "Argentina",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132209/190px_flag_of_argentina_4_by_3.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 133524,
+          "name": "Romania",
+          "acronym": "ROU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133524/romania.png",
+          "location": "RO",
+          "players": []
+        },
+        {
+          "id": 133525,
+          "name": "Mongolia",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133525/flag_of_mongolia.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 135786,
+          "name": "Kazakhstan",
+          "acronym": "KAZ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135786/ezgif_5_7783974bda.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 137154,
+          "name": "Lithuania",
+          "acronym": "LTU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137154/2560px_flag_of_lithuania.svg.png",
+          "location": "LT",
+          "players": []
+        },
+        {
+          "id": 139770,
+          "name": "Iraq",
+          "acronym": "IQ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139770/iq.png",
+          "location": "IQ",
+          "players": []
+        },
+        {
+          "id": 139771,
+          "name": "Iran",
+          "acronym": "IRN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139771/ir.png",
+          "location": "IR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4648/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4648/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22669,
+      "name": "Playoffs",
+      "slug": "dota-2-iesf-world-championship-2026-playoffs",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-18T06:00:00Z",
+      "end_at": "2026-12-20T05:23:00Z",
+      "prizepool": "100000 United States Dollar",
+      "tier": "d",
+      "league": "IESF World Championship",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 2590,
+          "name": "Kazakhstan",
+          "acronym": "KAZ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 126564,
+          "name": "Indonesia",
+          "acronym": "INA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
+          "location": "ID",
+          "players": []
+        },
+        {
+          "id": 127582,
+          "name": "Argentina",
+          "acronym": "ARG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 133548,
+          "name": "Mongolia",
+          "acronym": "MGL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 135253,
+          "name": "Greece",
+          "acronym": "GRE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
+          "location": "GR",
+          "players": []
+        },
+        {
+          "id": 135260,
+          "name": "Belarus",
+          "acronym": "BLR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
+          "location": "BY",
+          "players": []
+        },
+        {
+          "id": 135262,
+          "name": "North Macedonia",
+          "acronym": "MKD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
+          "location": "MK",
+          "players": []
+        },
+        {
+          "id": 139776,
+          "name": "Iran",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139776/100px_flag_of_iran_4_by_3.png",
+          "location": "IR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4652/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4652/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22672,
+      "name": "Group A",
+      "slug": "cs-go-extremesland-cs-go-asia-stage-2-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T04:00:00Z",
+      "end_at": "2026-12-18T11:52:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "eXTREMESLAND",
+      "serie": "Stage 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 3248,
+          "name": "TYLOO",
+          "acronym": "TYLOO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 134264,
+          "name": "Chinggis Warriors",
+          "acronym": "CW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 134746,
+          "name": "FlyQuest",
+          "acronym": "FLY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134746/fly_questlogo_square.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139780,
+          "name": "Stallions",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139780/46px_stallions__saudi_arabian_team__allmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22603,
+      "name": "Group Stage",
+      "slug": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-last-chance-qualifier-2027-group-stage",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-17T18:00:00Z",
+      "end_at": "2026-12-18T01:58:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "VCT",
+      "serie": "Americas Kickoff: Last Chance Qualifier 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 3,
+      "teams": [
+        {
+          "id": 129204,
+          "name": "YFP Gaming",
+          "acronym": "YFP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129204/600px_yfp_2025_blue_allmode.png",
+          "location": "CA",
+          "players": []
+        },
+        {
+          "id": 134327,
+          "name": "Elevate",
+          "acronym": "ELE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134327/600px_elevate_2020_lightmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 139641,
+          "name": "Leones",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22688,
+      "name": "Group B",
+      "slug": "dota-2-1win-streamers-league-4-2026-group-b",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-17T13:00:00Z",
+      "end_at": "2026-12-19T20:46:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 136959,
+          "name": "Stariy bog Team",
+          "acronym": "SBT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139424,
+          "name": "Gorgc Team",
+          "acronym": "Gorgc",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139795,
+          "name": "TORONTOTOKYO Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139795/477px_torontotokyo_team_1w_sl4_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139797,
+          "name": "gpk Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22628,
+      "name": "Playoffs",
+      "slug": "cs-go-roman-imperium-cup-10-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T09:00:00Z",
+      "end_at": "2026-12-19T17:26:00Z",
+      "prizepool": "13,884 United States Dollar",
+      "tier": "c",
+      "league": "Roman Imperium Cup",
+      "serie": "Season 10 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 126694,
+          "name": "BIG Academy",
+          "acronym": "BIG.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 126738,
+          "name": "SAW",
+          "acronym": "SAW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126738/49.png",
+          "location": "PT",
+          "players": []
+        },
+        {
+          "id": 131984,
+          "name": "ABT Esports",
+          "acronym": "ABT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131984/222px_abt_esports_allmode.png",
+          "location": "PT",
+          "players": []
+        },
+        {
+          "id": 132426,
+          "name": "Lazer Cats",
+          "acronym": "LC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 133435,
+          "name": "M80",
+          "acronym": "M80",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133435/788px_m80_2023_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 133991,
+          "name": "ZOTIX",
+          "acronym": "ZOTIX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133991/600px_zotix_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 137271,
+          "name": "FC Famalicão Esports",
+          "acronym": "FCF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137271/fc_famalicao.png",
+          "location": "PT",
+          "players": []
+        },
+        {
+          "id": 138976,
+          "name": "WBT Academy",
+          "acronym": "WBT.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "location": "UA",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22665,
+      "name": "Playoffs",
+      "slug": "valorant-vct-2021-north-america-stage-1-challengers-1-pacific-kickoff-last-chance-qualifier-2026-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-17T08:00:00Z",
+      "end_at": "2026-12-20T10:29:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "VCT",
+      "serie": "Pacific Kickoff - Last Chance Qualifier 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 129076,
+          "name": "Sharper Esport",
+          "acronym": "SPE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png",
+          "location": "TH",
+          "players": []
+        },
+        {
+          "id": 136893,
+          "name": "Revenant XSpark",
+          "acronym": "RXS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136893/850px_revenant_x_spark_2026_allmode.png",
+          "location": "IN",
+          "players": []
+        },
+        {
+          "id": 139553,
+          "name": "MeatZn",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139553/383px_meat_zn_allmode.png",
+          "location": "AU",
+          "players": []
+        },
+        {
+          "id": 139655,
+          "name": "Kryon Esports",
+          "acronym": "KRY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139655/433px_kryon_esports_allmode.png",
+          "location": "IN",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22671,
+      "name": "Group B",
+      "slug": "cs-go-extremesland-cs-go-asia-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T04:00:00Z",
+      "end_at": "2026-12-17T13:46:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "eXTREMESLAND",
+      "serie": "Stage 1 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 139422,
+          "name": "6yuBoJlbl",
+          "acronym": null,
+          "image_url": null,
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 139779,
+          "name": "Nora Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139779/77px_nora_gaming_lightmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 139780,
+          "name": "Stallions",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139780/46px_stallions__saudi_arabian_team__allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139781,
+          "name": "Maestro",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139781/70px_maestro_kr_2026_allmode.png",
+          "location": "KR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22642,
+      "name": "Playoffs",
+      "slug": "cs-go-esl-challenger-league-north-america-finals-52-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T02:00:00Z",
+      "end_at": "2026-12-19T05:06:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "ESL Challenger League",
+      "serie": "North America Finals season 52 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 132366,
+          "name": "LAG Gaming",
+          "acronym": "LAG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132366/190px_lag_gaming_us_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 136064,
+          "name": "Chicken Coop Esports",
+          "acronym": "CCE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136064/136px_chicken_coop_esports_2024_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 136318,
+          "name": "Marsborne",
+          "acronym": "MARS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 137510,
+          "name": "Voca",
+          "acronym": "VOCA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137510/190px_team_voca_lightmode.png",
+          "location": "US",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22680,
+      "name": "Playoffs",
+      "slug": "cs-go-esea-north-american-finals-59-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T01:00:00Z",
+      "end_at": "2026-12-21T03:14:00Z",
+      "prizepool": "33500 United States Dollar",
+      "tier": "d",
+      "league": "ESEA",
+      "serie": "North American Finals season 59 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 3431,
+          "name": "Swole Patrol",
+          "acronym": "SP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3431/SWOLE_PATROL.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 132366,
+          "name": "LAG Gaming",
+          "acronym": "LAG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132366/190px_lag_gaming_us_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 136318,
+          "name": "Marsborne",
+          "acronym": "MARS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 138044,
+          "name": "FarmVille",
+          "acronym": "FV",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139280,
+          "name": "EXODIA",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139549,
+          "name": "Keep Talking",
+          "acronym": "Keep Talking",
+          "image_url": null,
+          "location": "CA",
+          "players": []
+        },
+        {
+          "id": 139550,
+          "name": "feet67",
+          "acronym": "feet67",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139618,
+          "name": "Milk",
+          "acronym": "MILK",
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139774,
+          "name": "Orbit Esports",
+          "acronym": "UE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139774/526px_orbit_esports_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139787,
+          "name": "FLOW STATE",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139788,
+          "name": "The ESEA Clout Tokens",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139789,
+          "name": "The Milkmen",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139790,
+          "name": " ex-Overtake",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139791,
+          "name": "Sedated",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139792,
+          "name": "minecraft hangover",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139793,
+          "name": "kairo",
+          "acronym": null,
+          "image_url": null,
+          "location": "US",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22641,
+      "name": "Playoffs",
+      "slug": "cs-go-esl-challenger-league-south-america-finals-52-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T22:00:00Z",
+      "end_at": "2026-12-19T02:58:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "ESL Challenger League",
+      "serie": "South America Finals season 52 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126377,
+          "name": "Imperial",
+          "acronym": "IMP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126377/711px_imperial_esports_2025_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 138620,
+          "name": "Turma do Pagode",
+          "acronym": "TdP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138620/274px_turma_do_pagode_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 138988,
+          "name": "DENDELE CS",
+          "acronym": "DEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138988/454px_dendele_cs_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 139449,
+          "name": "BARCA",
+          "acronym": "BAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139449/yu6_eji3.png",
+          "location": "BR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22625,
+      "name": "Playoffs",
+      "slug": "cs-go-draculan-8-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T19:00:00Z",
+      "end_at": "2026-12-20T19:38:00Z",
+      "prizepool": "39,000 United States Dollar",
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 3222,
+          "name": "Envy",
+          "acronym": "ENVY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 3228,
+          "name": "Luminosity",
+          "acronym": "LG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3228/LUMINOSITY.png",
+          "location": "CA",
+          "players": []
+        },
+        {
+          "id": 3246,
+          "name": "Heroic",
+          "acronym": "HERO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 126408,
+          "name": "9INE",
+          "acronym": "9INE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126408/600px_9_ine_2022_lightmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 129381,
+          "name": "B8",
+          "acronym": "B8",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 129413,
+          "name": "Eternal Fire",
+          "acronym": "EF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129413/800px_eternal_fire_2023_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 130569,
+          "name": "HOTU",
+          "acronym": "HOTU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130569/148px_hotu_2022_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 130980,
+          "name": "ILLYRIANS",
+          "acronym": "ILLYR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130980/illyrians_2023_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 131441,
+          "name": "Monte",
+          "acronym": "MNTE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 136497,
+          "name": "Inner Circle Esports",
+          "acronym": "ICE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137861,
+          "name": "STATE",
+          "acronym": "STA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137861/600px_wopa_esport_2026_lightmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138419,
+          "name": "PURE",
+          "acronym": "PURE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138419/750px_pure_allmode.png",
+          "location": "LT",
+          "players": []
+        },
+        {
+          "id": 138841,
+          "name": "WBT",
+          "acronym": "WBT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139180,
+          "name": "BBL",
+          "acronym": "BBL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139180/750px_bbl_esports_2022_lightmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139529,
+          "name": "Balkan Outlaws",
+          "acronym": "BAL",
+          "image_url": null,
+          "location": "RO",
+          "players": []
+        },
+        {
+          "id": 139603,
+          "name": "Hype Tech",
+          "acronym": "HT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139603/600px_hype_tech_lightmode.png",
+          "location": "RS",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22589,
+      "name": "Playoffs",
+      "slug": "valorant-vct-2021-north-america-stage-1-challengers-1-americas-kickoff-latam-final-2027-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-16T18:00:00Z",
+      "end_at": "2026-12-16T23:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "VCT",
+      "serie": "Americas Kickoff - LATAM Final 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 128968,
+          "name": "9z Team",
+          "acronym": "9z",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128968/9z_team_2024_lightmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 139641,
+          "name": "Leones",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4531/800px-vct_2023_logo_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22638,
+      "name": "Group B",
+      "slug": "cs-go-epicbet-open-2-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T16:00:00Z",
+      "end_at": "2026-12-17T23:56:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Epicbet Open",
+      "serie": "Season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 127911,
+          "name": "MASONIC",
+          "acronym": "MSC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127911/800px_masonic_2022_lightmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 128068,
+          "name": "DUSTY",
+          "acronym": "DUSTY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128068/t64796.png",
+          "location": "IS",
+          "players": []
+        },
+        {
+          "id": 130733,
+          "name": "KUUSAMO.gg",
+          "acronym": "KSM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130733/177px_kuusamo.gg_2023_allmode.png",
+          "location": "FI",
+          "players": []
+        },
+        {
+          "id": 138280,
+          "name": "Västerås",
+          "acronym": "vsters",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138280/vasteras_esport_allmode.png",
+          "location": "SE",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22622,
+      "name": "Group F",
+      "slug": "cs-go-draculan-8-2026-group-f",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T15:30:00Z",
+      "end_at": "2026-12-16T17:49:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 129413,
+          "name": "Eternal Fire",
+          "acronym": "EF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129413/800px_eternal_fire_2023_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 137861,
+          "name": "STATE",
+          "acronym": "STA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137861/600px_wopa_esport_2026_lightmode.png",
+          "location": "DK",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22687,
+      "name": "Group A",
+      "slug": "dota-2-1win-streamers-league-4-2026-group-a",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T13:00:00Z",
+      "end_at": "2026-12-19T18:34:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 136962,
+          "name": "Stray Team",
+          "acronym": "Stray",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139425,
+          "name": "zxcursed Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139425/796px_zxcursed_team_1w_sl2_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139794,
+          "name": "Lizok_ssk Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139796,
+          "name": "Avice Team",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22619,
+      "name": "Group C",
+      "slug": "cs-go-draculan-8-2026-group-c",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T12:00:00Z",
+      "end_at": "2026-12-16T13:42:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 126408,
+          "name": "9INE",
+          "acronym": "9INE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126408/600px_9_ine_2022_lightmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 130569,
+          "name": "HOTU",
+          "acronym": "HOTU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130569/148px_hotu_2022_lightmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22618,
+      "name": "Group B",
+      "slug": "cs-go-draculan-8-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T12:00:00Z",
+      "end_at": "2026-12-16T13:57:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 3246,
+          "name": "Heroic",
+          "acronym": "HERO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138419,
+          "name": "PURE",
+          "acronym": "PURE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138419/750px_pure_allmode.png",
+          "location": "LT",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22617,
+      "name": "Group A",
+      "slug": "cs-go-draculan-8-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T12:00:00Z",
+      "end_at": "2026-12-16T14:16:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 130980,
+          "name": "ILLYRIANS",
+          "acronym": "ILLYR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130980/illyrians_2023_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 136497,
+          "name": "Inner Circle Esports",
+          "acronym": "ICE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22615,
+      "name": "Group B",
+      "slug": "cs-go-svenska-cupen-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T12:00:00Z",
+      "end_at": "2026-12-17T20:36:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Svenska Cupen",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126417,
+          "name": "Lilmix",
+          "acronym": "LILMIX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126417/600px_lilmix_logo.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 131189,
+          "name": "EYEBALLERS",
+          "acronym": "EYE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131189/105px_eyeballers_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 134188,
+          "name": "Johnny Speeds",
+          "acronym": "JS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 139734,
+          "name": "BRB SHOOTERS",
+          "acronym": "BRBS",
+          "image_url": null,
+          "location": "SE",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4874/800px-svenska_cupen_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4874/800px-svenska_cupen_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22677,
+      "name": "Group B",
+      "slug": "dota-2-epl-masters-4-2026-group-b",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T10:00:00Z",
+      "end_at": "2026-12-23T16:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 7,
+      "teams": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 128357,
+          "name": "PuckChamp",
+          "acronym": "PckCp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 134208,
+          "name": "Kalmychata",
+          "acronym": "KALMY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137417,
+          "name": "Inner Circle x Insanity",
+          "acronym": "ICxI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "acronym": "TS.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "acronym": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139238,
+          "name": "Dawn Bulls",
+          "acronym": "DB",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22676,
+      "name": "Group A",
+      "slug": "dota-2-epl-masters-4-2026-group-a",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T10:00:00Z",
+      "end_at": "2026-12-23T16:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 7,
+      "teams": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "acronym": "Z10",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+          "location": "RS",
+          "players": []
+        },
+        {
+          "id": 136531,
+          "name": "Team Lynx",
+          "acronym": "LYNX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 138842,
+          "name": "HULIGANI",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "acronym": "CH",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139757,
+          "name": "CasinOK",
+          "acronym": "COK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139757/casin_ok_lightmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22627,
+      "name": "Group A",
+      "slug": "cs-go-roman-imperium-cup-10-2026-group-a-89ea58bf-d1d6-4ed8-a24c-af4f7e61bb7a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T09:00:00Z",
+      "end_at": "2026-12-16T17:12:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Roman Imperium Cup",
+      "serie": "Season 10 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 132426,
+          "name": "Lazer Cats",
+          "acronym": "LC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 133991,
+          "name": "ZOTIX",
+          "acronym": "ZOTIX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133991/600px_zotix_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 137440,
+          "name": "ASTRAL",
+          "acronym": "ASTR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137440/265px_astral_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 138976,
+          "name": "WBT Academy",
+          "acronym": "WBT.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139065,
+          "name": "REVENIX",
+          "acronym": "REV",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139736,
+          "name": "NEXT",
+          "acronym": "NXT",
+          "image_url": null,
+          "location": "SE",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22626,
+      "name": "Group B",
+      "slug": "cs-go-roman-imperium-cup-10-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T09:00:00Z",
+      "end_at": "2026-12-17T00:04:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Roman Imperium Cup",
+      "serie": "Season 10 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 5,
+      "teams": [
+        {
+          "id": 126694,
+          "name": "BIG Academy",
+          "acronym": "BIG.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 131984,
+          "name": "ABT Esports",
+          "acronym": "ABT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131984/222px_abt_esports_allmode.png",
+          "location": "PT",
+          "players": []
+        },
+        {
+          "id": 134251,
+          "name": "Rebels Gaming",
+          "acronym": "RBLS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134251/800px_rebels_gaming_2021_allmode.png",
+          "location": "PL",
+          "players": []
+        },
+        {
+          "id": 135428,
+          "name": "SemperFi Esports",
+          "acronym": "SFE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135428/139px_semper_fi_esports_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137271,
+          "name": "FC Famalicão Esports",
+          "acronym": "FCF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137271/fc_famalicao.png",
+          "location": "PT",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22623,
+      "name": "Group G",
+      "slug": "cs-go-draculan-8-2026-group-h",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T09:00:00Z",
+      "end_at": "2026-12-16T18:59:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 129381,
+          "name": "B8",
+          "acronym": "B8",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139603,
+          "name": "Hype Tech",
+          "acronym": "HT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139603/600px_hype_tech_lightmode.png",
+          "location": "RS",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22621,
+      "name": "Group E",
+      "slug": "cs-go-draculan-8-2026-group-e",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T09:00:00Z",
+      "end_at": "2026-12-16T17:12:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 3222,
+          "name": "Envy",
+          "acronym": "ENVY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139529,
+          "name": "Balkan Outlaws",
+          "acronym": "BAL",
+          "image_url": null,
+          "location": "RO",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22614,
+      "name": "Group A",
+      "slug": "cs-go-svenska-cupen-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T09:00:00Z",
+      "end_at": "2026-12-17T16:38:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Svenska Cupen",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 129494,
+          "name": "Kappa Bar",
+          "acronym": "KAPPA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129494/800px_kappa_bar_2024_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 133725,
+          "name": "Alliance",
+          "acronym": "ALL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133725/285px_alliance_2024_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 139293,
+          "name": "Coinstep United",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139293/coinstep_united_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139343,
+          "name": "Sökerorg",
+          "acronym": "SKR",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4874/800px-svenska_cupen_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4874/800px-svenska_cupen_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22668,
+      "name": "Group B",
+      "slug": "dota-2-iesf-world-championship-2026-group-b",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T06:00:00Z",
+      "end_at": "2026-12-19T06:45:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "IESF World Championship",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 127582,
+          "name": "Argentina",
+          "acronym": "ARG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127582/285px_flag_of_argentina_4_by_3.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 133549,
+          "name": "South Africa",
+          "acronym": "ZAF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133549/285px_flag_of_south_africa_4_by_3.png",
+          "location": "ZA",
+          "players": []
+        },
+        {
+          "id": 135253,
+          "name": "Greece",
+          "acronym": "GRE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135253/285px_flag_of_greece_4_by_3.png",
+          "location": "GR",
+          "players": []
+        },
+        {
+          "id": 135260,
+          "name": "Belarus",
+          "acronym": "BLR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135260/285px_flag_of_belarus_4_by_3.png",
+          "location": "BY",
+          "players": []
+        },
+        {
+          "id": 138865,
+          "name": "New Zealand",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138865/100px_flag_of_new_zealand_4_by_3.png",
+          "location": "NZ",
+          "players": []
+        },
+        {
+          "id": 139776,
+          "name": "Iran",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139776/100px_flag_of_iran_4_by_3.png",
+          "location": "IR",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4652/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4652/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22670,
+      "name": "Group A",
+      "slug": "cs-go-extremesland-cs-go-asia-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T04:00:00Z",
+      "end_at": "2026-12-16T13:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "eXTREMESLAND",
+      "serie": "Stage 1 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 134746,
+          "name": "FlyQuest",
+          "acronym": "FLY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134746/fly_questlogo_square.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 138242,
+          "name": "100RA",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138242/425px_100_ra_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139777,
+          "name": "Diamond Dogs",
+          "acronym": null,
+          "image_url": null,
+          "location": "IN",
+          "players": []
+        },
+        {
+          "id": 139778,
+          "name": "Oasis Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139778/42px_oasis_gaming_2021_allmode.png",
+          "location": "PH",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4253/799px-extremesland_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22667,
+      "name": "Group A",
+      "slug": "dota-2-iesf-world-championship-2026-group-a",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T03:00:00Z",
+      "end_at": "2026-12-18T04:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "IESF World Championship",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 2590,
+          "name": "Kazakhstan",
+          "acronym": "KAZ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/2590/9FA256A399B6B1E02D7C9318AC0B11F7585DD8B7.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 126564,
+          "name": "Indonesia",
+          "acronym": "INA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126564/flag_indonesia.png",
+          "location": "ID",
+          "players": []
+        },
+        {
+          "id": 133548,
+          "name": "Mongolia",
+          "acronym": "MGL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133548/285px_flag_of_mongolia_4_by_3.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 133550,
+          "name": "Egypt",
+          "acronym": "EGY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133550/285px_flag_of_egypt_4_by_3.png",
+          "location": "EG",
+          "players": []
+        },
+        {
+          "id": 135262,
+          "name": "North Macedonia",
+          "acronym": "MKD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135262/285px_flag_of_north_macedonia_4_by_3.png",
+          "location": "MK",
+          "players": []
+        },
+        {
+          "id": 135312,
+          "name": "Venezuela",
+          "acronym": "VEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135312/67px_flag_of_venezuela_4_by_3.png",
+          "location": "VE",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4652/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4652/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22657,
+      "name": "Playoffs",
+      "slug": "cs-go-esea-european-finals-59-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T18:00:00Z",
+      "end_at": "2026-12-20T21:48:00Z",
+      "prizepool": "35,100 United States Dollar",
+      "tier": "d",
+      "league": "ESEA",
+      "serie": "European Finals season 59 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 21,
+      "teams": [
+        {
+          "id": 127899,
+          "name": "VP.Prodigy",
+          "acronym": "VP.P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 134055,
+          "name": "Galaxy Gaming",
+          "acronym": "GG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134055/800px_cs_galaxy_gaming_allmode.png",
+          "location": "LT",
+          "players": []
+        },
+        {
+          "id": 137035,
+          "name": "fish123",
+          "acronym": "F123",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137035/222px_fish123_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137474,
+          "name": "OLDBOYS PL",
+          "acronym": "OLDBOYS PL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137474/600px_oldboys_lightmode.png",
+          "location": "PL",
+          "players": []
+        },
+        {
+          "id": 137508,
+          "name": "Falcons Force",
+          "acronym": "FAL.F",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137508/183px_team_falcons_2022_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137790,
+          "name": "against All authority",
+          "acronym": "aAa",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137790/600px_against_all_authority_allmode.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 138897,
+          "name": "TrafficPills Esports",
+          "acronym": "TPE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138897/712px_traffic_pills_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139102,
+          "name": "BANGARANGA",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139102/bangaranga_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139289,
+          "name": "Fever Squad",
+          "acronym": "FS",
+          "image_url": null,
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139353,
+          "name": "TTG Esports",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139353/ttg_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139451,
+          "name": "SPARX",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139451/800px_sparx_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "acronym": "BBV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139750,
+          "name": "Borealis",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139761,
+          "name": "DEFEATERS",
+          "acronym": null,
+          "image_url": null,
+          "location": "FI",
+          "players": []
+        },
+        {
+          "id": 139762,
+          "name": "ryba67",
+          "acronym": "R67",
+          "image_url": null,
+          "location": "BY",
+          "players": []
+        },
+        {
+          "id": 139763,
+          "name": "USMA Esports",
+          "acronym": "USM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139763/usm_alger_allmode.png",
+          "location": "DZ",
+          "players": []
+        },
+        {
+          "id": 139764,
+          "name": "JOBMENS",
+          "acronym": "JOB",
+          "image_url": null,
+          "location": "FI",
+          "players": []
+        },
+        {
+          "id": 139765,
+          "name": " ISTe",
+          "acronym": "IST",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139765/602px_is_tesport_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139766,
+          "name": "ex-NoScope eSports",
+          "acronym": "NS",
+          "image_url": null,
+          "location": "RO",
+          "players": []
+        },
+        {
+          "id": 139767,
+          "name": "Borealis",
+          "acronym": "BR",
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139768,
+          "name": "WHYNOT",
+          "acronym": "WN",
+          "image_url": null,
+          "location": "FR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22655,
+      "name": "Group B",
+      "slug": "valorant-tesfed-turkish-cup-2026-group-b",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-15T15:00:00Z",
+      "end_at": "2026-12-16T19:08:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "TESFED Turkish Cup",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 128577,
+          "name": "BBL Esports",
+          "acronym": "BBL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 129662,
+          "name": "Eternal Fire",
+          "acronym": "EF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139759,
+          "name": "Boston Nine",
+          "acronym": "BN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139759/boston_nine_turkish_team_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139760,
+          "name": "PEAKY",
+          "acronym": "PKY",
+          "image_url": null,
+          "location": "TR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22624,
+      "name": "Group H",
+      "slug": "cs-go-draculan-8-2026-group-h-9b5b1ede-2deb-4142-825d-a9b116f5f14c",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T11:45:00Z",
+      "end_at": "2026-12-16T18:30:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 3,
+      "teams": [
+        {
+          "id": 3228,
+          "name": "Luminosity",
+          "acronym": "LG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3228/LUMINOSITY.png",
+          "location": "CA",
+          "players": []
+        },
+        {
+          "id": 127976,
+          "name": "Infinite",
+          "acronym": "INF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127976/t70715.png",
+          "location": "RO",
+          "players": []
+        },
+        {
+          "id": 131441,
+          "name": "Monte",
+          "acronym": "MNTE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "location": "UA",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22653,
+      "name": "Playoffs",
+      "slug": "cs-go-esl-challenger-league-asia-pacific-finals-52-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T10:00:00Z",
+      "end_at": "2026-12-18T16:03:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "ESL Challenger League",
+      "serie": "Asia-Pacific Finals season 52 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 7,
+      "teams": [
+        {
+          "id": 3248,
+          "name": "TYLOO",
+          "acronym": "TYLOO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 125873,
+          "name": "Ground Zero",
+          "acronym": "GZ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/125873/600px_ground_zero_gaming_2019_allmode.png",
+          "location": "AU",
+          "players": []
+        },
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 127125,
+          "name": "MARKandLARRY",
+          "acronym": "MandL",
+          "image_url": null,
+          "location": null,
+          "players": []
+        },
+        {
+          "id": 138151,
+          "name": "NEXVOID",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 139702,
+          "name": "Avengers",
+          "acronym": "AVG",
+          "image_url": null,
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 139710,
+          "name": "ex-Alter Ego",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22620,
+      "name": "Group D",
+      "slug": "cs-go-draculan-8-2026-group-d",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T10:00:00Z",
+      "end_at": "2026-12-16T13:28:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "DraculaN",
+      "serie": "Season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 3,
+      "teams": [
+        {
+          "id": 138841,
+          "name": "WBT",
+          "acronym": "WBT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139180,
+          "name": "BBL",
+          "acronym": "BBL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139180/750px_bbl_esports_2022_lightmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139735,
+          "name": "Aimclub Academy",
+          "acronym": "AA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139735/146px_aimclub__europe__allmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5427/draculan_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22659,
+      "name": "Group B",
+      "slug": "cs-go-iesf-world-championship-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T09:00:00Z",
+      "end_at": "2026-12-18T06:46:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "IESF World Championship",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 132209,
+          "name": "Argentina",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132209/190px_flag_of_argentina_4_by_3.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 133524,
+          "name": "Romania",
+          "acronym": "ROU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133524/romania.png",
+          "location": "RO",
+          "players": []
+        },
+        {
+          "id": 133525,
+          "name": "Mongolia",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133525/flag_of_mongolia.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 133533,
+          "name": "Australia",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133533/1280px_flag_of_australia.svg.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 135787,
+          "name": "South Africa",
+          "acronym": "ZAF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135787/285px_flag_of_south_africa_4_by_3.png",
+          "location": "ZA",
+          "players": []
+        },
+        {
+          "id": 139771,
+          "name": "Iran",
+          "acronym": "IRN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139771/ir.png",
+          "location": "IR",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4648/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4648/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22658,
+      "name": "Group A",
+      "slug": "cs-go-iesf-world-championship-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T09:00:00Z",
+      "end_at": "2026-12-18T03:38:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "IESF World Championship",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 132207,
+          "name": "Indonesia",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132207/190px_flag_of_indonesia_4_by_3.png",
+          "location": "ID",
+          "players": []
+        },
+        {
+          "id": 133534,
+          "name": "United States",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133534/2560px_flag_of_the_united_states.svg.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 135786,
+          "name": "Kazakhstan",
+          "acronym": "KAZ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135786/ezgif_5_7783974bda.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 137154,
+          "name": "Lithuania",
+          "acronym": "LTU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137154/2560px_flag_of_lithuania.svg.png",
+          "location": "LT",
+          "players": []
+        },
+        {
+          "id": 139769,
+          "name": "Egypt",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139769/eg.png",
+          "location": "EG",
+          "players": []
+        },
+        {
+          "id": 139770,
+          "name": "Iraq",
+          "acronym": "IQ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139770/iq.png",
+          "location": "IQ",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4648/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4648/1200px-iesf_world_esports_championships_2024_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22581,
+      "name": "Playoffs",
+      "slug": "cs-go-european-pro-league-11-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T09:00:00Z",
+      "end_at": "2026-12-23T15:00:00Z",
+      "prizepool": "20000 United States Dollar",
+      "tier": "d",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 126491,
+          "name": "NAVI Junior",
+          "acronym": "NAVI.J",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 128519,
+          "name": "GenOne",
+          "acronym": "G1",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128519/genone_csgo.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 130570,
+          "name": "QUAZAR",
+          "acronym": "QUA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130570/222px_quazar.gg_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 135126,
+          "name": "FORZE Reload",
+          "acronym": "FORZE.R",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135126/134px_forze_reload_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 135321,
+          "name": "G2 Ares",
+          "acronym": "G2.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135321/g2_esportslogo_square.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 135474,
+          "name": "Fire Flux Esports",
+          "acronym": "FF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 135981,
+          "name": "Donstu Esports",
+          "acronym": "DNT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135981/800px_donstu_esports_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 136560,
+          "name": "Phantom",
+          "acronym": "PHA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136560/124px_phantom_esports_lightmode.png",
+          "location": "PL",
+          "players": []
+        },
+        {
+          "id": 137546,
+          "name": "Acend",
+          "acronym": "ACE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137546/800px_acend_allmode.png",
+          "location": "BG",
+          "players": []
+        },
+        {
+          "id": 138146,
+          "name": "Drama eSports",
+          "acronym": "DRAMA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138146/800px_drama_esports_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 138975,
+          "name": "Butterfly",
+          "acronym": "BTF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138975/butterfly_ru_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139200,
+          "name": "Nice Try",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139332,
+          "name": "Glitch Agency",
+          "acronym": "GLT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139332/621px_glitch_agency_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139471,
+          "name": "ex-INOX Division",
+          "acronym": "ex-INOX",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139580,
+          "name": "Tulpar",
+          "acronym": "TLPR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139580/412px_tulpa_r__kazakh_team__allmode.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 139685,
+          "name": "Spectre Esports",
+          "acronym": "SPE",
+          "image_url": null,
+          "location": "DK",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22633,
+      "name": "Group A",
+      "slug": "cs-go-epicbet-open-2-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-14T16:00:00Z",
+      "end_at": "2026-12-15T23:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Epicbet Open",
+      "serie": "Season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 130152,
+          "name": "Þór",
+          "acronym": "Þór",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130152/197px_thor_logo.png",
+          "location": "IS",
+          "players": []
+        },
+        {
+          "id": 132795,
+          "name": "INFURITY Gaming",
+          "acronym": "INF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132795/800px_infurity_gaming_2025_lightmode.png",
+          "location": "NO",
+          "players": []
+        },
+        {
+          "id": 138835,
+          "name": "LEO",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138835/509px_leo_lightmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "NO",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22654,
+      "name": "Group A",
+      "slug": "valorant-tesfed-turkish-cup-2026-group-a",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-14T15:00:00Z",
+      "end_at": "2026-12-16T19:16:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "TESFED Turkish Cup",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 128578,
+          "name": "FUT Esports",
+          "acronym": "FUT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 129194,
+          "name": "Fire Flux Esports",
+          "acronym": "FF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129194/60b41997755c0.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 134104,
+          "name": "Pcific Esports",
+          "acronym": "PCFIC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139758,
+          "name": "VESSENK",
+          "acronym": "VK",
+          "image_url": null,
+          "location": "TR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22643,
+      "name": "Playoffs",
+      "slug": "cs-go-esl-challenger-league-europe-finals-52-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-14T14:00:00Z",
+      "end_at": "2026-12-18T22:34:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "ESL Challenger League",
+      "serie": "Europe Finals season 52 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 3217,
+          "name": "fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 129160,
+          "name": "MOUZ NXT",
+          "acronym": "MOUZ.N",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129160/mou_zlogo_square.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 129440,
+          "name": "Metizport",
+          "acronym": "MZP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png",
+          "location": "NO",
+          "players": []
+        },
+        {
+          "id": 135474,
+          "name": "Fire Flux Esports",
+          "acronym": "FF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 136516,
+          "name": "BASEMENT BOYS",
+          "acronym": "BMB",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136516/285px_basement_boys_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137289,
+          "name": "Team Nemesis",
+          "acronym": "NEM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137581,
+          "name": "Young TigeRES",
+          "acronym": "Y.TigeRES",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137581/734px_young_tige_res_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137739,
+          "name": "magic",
+          "acronym": "MGC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138101,
+          "name": "Inner Circle Academy",
+          "acronym": "IC.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138101/192px_inner_circle_esports_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 138660,
+          "name": "WRAITH PCIFIC",
+          "acronym": "PCIFIC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 138812,
+          "name": "Noir Verse",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138812/658px_noir_verse_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 138976,
+          "name": "WBT Academy",
+          "acronym": "WBT.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139343,
+          "name": "Sökerorg",
+          "acronym": "SKR",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139443,
+          "name": "XMETA",
+          "acronym": "XMETA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139443/600px_xmeta_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139685,
+          "name": "Spectre Esports",
+          "acronym": "SPE",
+          "image_url": null,
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139703,
+          "name": "VELQOR",
+          "acronym": "VLQ",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22637,
+      "name": "Group D",
+      "slug": "cs-go-united21-60-2026-group-d",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-14T09:00:00Z",
+      "end_at": "2026-12-20T15:05:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 131552,
+          "name": "The Chosen Few",
+          "acronym": "TCF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131552/571px_the_chosen_few_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 137951,
+          "name": "Invicta",
+          "acronym": "Invicta",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138678,
+          "name": "Prestige Academy",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138678/get_team_logos.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139699,
+          "name": "THE GRIT",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22646,
+      "name": "Group B",
+      "slug": "cs-go-punto-gamers-cup-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T19:00:00Z",
+      "end_at": "2026-12-13T20:17:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Punto Gamers Cup",
+      "serie": "Closed Qualifier season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 2,
+      "teams": [
+        {
+          "id": 135468,
+          "name": "ShindeN",
+          "acronym": "SHIN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135468/241px_shinde_n_lightmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 139754,
+          "name": "LA FALCONETA",
+          "acronym": "LFC",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22645,
+      "name": "Group A",
+      "slug": "cs-go-punto-gamers-cup-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T19:00:00Z",
+      "end_at": "2026-12-14T00:15:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Punto Gamers Cup",
+      "serie": "Closed Qualifier season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 3,
+      "teams": [
+        {
+          "id": 126709,
+          "name": "9z",
+          "acronym": "9z",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126709/9z_team_2024_lightmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 139752,
+          "name": "PAPAGAIO",
+          "acronym": "PPG",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139753,
+          "name": " Villa San Carlos Team",
+          "acronym": "VSC",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22644,
+      "name": "Playoffs",
+      "slug": "cs-go-cct-europe-contenders-12-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T19:00:00Z",
+      "end_at": "2026-12-22T01:51:00Z",
+      "prizepool": "2500 United States Dollar",
+      "tier": "d",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 136059,
+          "name": "POOHANK",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136059/530px_poohank_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 137360,
+          "name": "yngods",
+          "acronym": "YNG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137360/yngods_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138578,
+          "name": "MASQ",
+          "acronym": "MASQ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138578/449px_masq_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138729,
+          "name": "DNK",
+          "acronym": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png",
+          "location": "KZ",
+          "players": []
+        },
+        {
+          "id": 138897,
+          "name": "TrafficPills Esports",
+          "acronym": "TPE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138897/712px_traffic_pills_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139501,
+          "name": "Y23",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139621,
+          "name": "Haze",
+          "acronym": null,
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139625,
+          "name": "ENCELADE",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139746,
+          "name": "TravaMonaco",
+          "acronym": null,
+          "image_url": null,
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139747,
+          "name": "1wing Lab",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139748,
+          "name": "jouluposti2005",
+          "acronym": null,
+          "image_url": null,
+          "location": "FI",
+          "players": []
+        },
+        {
+          "id": 139749,
+          "name": "Rise Esports",
+          "acronym": null,
+          "image_url": null,
+          "location": "AL",
+          "players": []
+        },
+        {
+          "id": 139750,
+          "name": "Borealis",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139751,
+          "name": "BoysBand",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22636,
+      "name": "Group C",
+      "slug": "cs-go-united21-60-2026-group-c",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T09:00:00Z",
+      "end_at": "2026-12-20T10:56:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 139249,
+          "name": "WIMOK",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139738,
+          "name": "BALU TEAM",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139739,
+          "name": "VOIT",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "NO",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22632,
+      "name": "Playoffs",
+      "slug": "dota-2-esports-pro-circuit-4-2026-playoffs",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-13T09:00:00Z",
+      "end_at": "2026-12-16T21:11:00Z",
+      "prizepool": "20000 United States Dollar",
+      "tier": "d",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 9,
+      "teams": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "acronym": "Z10",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+          "location": "RS",
+          "players": []
+        },
+        {
+          "id": 137685,
+          "name": "Amaru Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137685/181px_amaru_gaming_allmode.png",
+          "location": "PE",
+          "players": []
+        },
+        {
+          "id": 138761,
+          "name": "4ikibamboni",
+          "acronym": "4iki",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139389,
+          "name": "old blood",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139600,
+          "name": "Red John",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139757,
+          "name": "CasinOK",
+          "acronym": "COK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139757/casin_ok_lightmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22635,
+      "name": "Group B",
+      "slug": "cs-go-united21-60-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-12T09:00:00Z",
+      "end_at": "2026-12-19T14:20:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "acronym": "PSN.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139218,
+          "name": "OldMix",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139740,
+          "name": "XPANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22634,
+      "name": "Group A",
+      "slug": "cs-go-united21-60-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-11T14:00:00Z",
+      "end_at": "2026-12-19T12:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 138685,
+          "name": "Esport Academy Copenhagen",
+          "acronym": "EAC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139314,
+          "name": "TheChampionGG",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "acronym": "BBV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139736,
+          "name": "NEXT",
+          "acronym": "NXT",
+          "image_url": null,
+          "location": "SE",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22612,
+      "name": "Playoffs",
+      "slug": "valorant-red-bull-home-ground-2026-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-10T18:00:00Z",
+      "end_at": "2026-12-14T03:59:00Z",
+      "prizepool": "100000 United States Dollar",
+      "tier": "b",
+      "league": "Red Bull Home Ground",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 6,
+      "teams": [
+        {
+          "id": 128470,
+          "name": "Team Envy",
+          "acronym": "NV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128470/600px_team_en_vy_us_lo_l_logo.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 128472,
+          "name": "Sentinels",
+          "acronym": "SEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128472/600px_sentinels_logo.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 128537,
+          "name": "Fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 128538,
+          "name": "G2 Esports",
+          "acronym": "G2",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128538/900px_g2_esports_2019.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 129326,
+          "name": "ZETA DIVISION",
+          "acronym": "ZETA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129326/600px_zeta_division_lightmode.png",
+          "location": "JP",
+          "players": []
+        },
+        {
+          "id": 130338,
+          "name": "LOUD",
+          "acronym": "LOUD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130338/900px_loud_allmode.png",
+          "location": "BR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22611,
+      "name": "Group Sage",
+      "slug": "valorant-red-bull-home-ground-2026-group-sage",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-10T18:00:00Z",
+      "end_at": "2026-12-12T03:56:00Z",
+      "prizepool": null,
+      "tier": "b",
+      "league": "Red Bull Home Ground",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 5,
+      "teams": [
+        {
+          "id": 128472,
+          "name": "Sentinels",
+          "acronym": "SEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128472/600px_sentinels_logo.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 128605,
+          "name": "100 Thieves",
+          "acronym": "100T",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128605/764px_100_thieves_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 129326,
+          "name": "ZETA DIVISION",
+          "acronym": "ZETA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129326/600px_zeta_division_lightmode.png",
+          "location": "JP",
+          "players": []
+        },
+        {
+          "id": 130338,
+          "name": "LOUD",
+          "acronym": "LOUD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130338/900px_loud_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 131255,
+          "name": "Shopify Rebellion Black",
+          "acronym": "SRB",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131255/405px_shopify_rebellion_black_lightmode.png",
+          "location": "US",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22610,
+      "name": "Group Brimstone",
+      "slug": "valorant-red-bull-home-ground-2026-group-brimstone",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-10T18:00:00Z",
+      "end_at": "2026-12-12T03:35:00Z",
+      "prizepool": null,
+      "tier": "b",
+      "league": "Red Bull Home Ground",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 5,
+      "teams": [
+        {
+          "id": 128470,
+          "name": "Team Envy",
+          "acronym": "NV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128470/600px_team_en_vy_us_lo_l_logo.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 128537,
+          "name": "Fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 128538,
+          "name": "G2 Esports",
+          "acronym": "G2",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128538/900px_g2_esports_2019.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 128647,
+          "name": "T1",
+          "acronym": "T1",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128647/600px_t1_infoboximage.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 129204,
+          "name": "YFP Gaming",
+          "acronym": "YFP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129204/600px_yfp_2025_blue_allmode.png",
+          "location": "CA",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22582,
+      "name": "Playoffs",
+      "slug": "valorant-valorant-radiant-international-invitational-2026-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-10T09:00:00Z",
+      "end_at": "2026-12-12T13:38:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "VALORANT Radiant International Invitational",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 128796,
+          "name": "Team Vitality",
+          "acronym": "VIT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128796/600px_team_vitality_2023_darkmode.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 128974,
+          "name": "All Gamers",
+          "acronym": "AG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128974/all_gamers_full_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 128990,
+          "name": "Leviatán Esports",
+          "acronym": "LEV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128990/600px_leviatan_full_allmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 133380,
+          "name": "Trace Esports",
+          "acronym": "TE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133380/trace_esports_2023_allmode.png",
+          "location": "CN",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5465/900px-valorant_radiant_international_invitational_2025_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5465/900px-valorant_radiant_international_invitational_2025_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22531,
+      "name": "Playoffs",
+      "slug": "cs-go-cct-europe-series-16-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-10T09:00:00Z",
+      "end_at": "2026-12-13T21:14:00Z",
+      "prizepool": "25000 United States Dollar",
+      "tier": "c",
+      "league": "CCT Europe",
+      "serie": "Series #16 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 3222,
+          "name": "Envy",
+          "acronym": "ENVY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 127976,
+          "name": "Infinite",
+          "acronym": "INF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127976/t70715.png",
+          "location": "RO",
+          "players": []
+        },
+        {
+          "id": 128519,
+          "name": "GenOne",
+          "acronym": "G1",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128519/genone_csgo.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 129440,
+          "name": "Metizport",
+          "acronym": "MZP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png",
+          "location": "NO",
+          "players": []
+        },
+        {
+          "id": 133063,
+          "name": "UNiTY esports",
+          "acronym": "UNiTY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133063/190px_u_ni_ty_esports_allmode.png",
+          "location": "SK",
+          "players": []
+        },
+        {
+          "id": 134188,
+          "name": "Johnny Speeds",
+          "acronym": "JS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 135381,
+          "name": "Apogee Esports",
+          "acronym": "APG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135381/635px_betclic_apogee_esports_lightmode.png",
+          "location": "PL",
+          "players": []
+        },
+        {
+          "id": 135673,
+          "name": "Nuclear TigeRES",
+          "acronym": "NTR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135673/285px_nuclear_tige_res_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 135981,
+          "name": "Donstu Esports",
+          "acronym": "DNT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135981/800px_donstu_esports_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 136560,
+          "name": "Phantom",
+          "acronym": "PHA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136560/124px_phantom_esports_lightmode.png",
+          "location": "PL",
+          "players": []
+        },
+        {
+          "id": 137546,
+          "name": "Acend",
+          "acronym": "ACE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137546/800px_acend_allmode.png",
+          "location": "BG",
+          "players": []
+        },
+        {
+          "id": 138974,
+          "name": "ex-RUSTEC",
+          "acronym": null,
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 138975,
+          "name": "Butterfly",
+          "acronym": "BTF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138975/butterfly_ru_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139200,
+          "name": "Nice Try",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139603,
+          "name": "Hype Tech",
+          "acronym": "HT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139603/600px_hype_tech_lightmode.png",
+          "location": "RS",
+          "players": []
+        },
+        {
+          "id": 139692,
+          "name": "ex-ASTRAL",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22476,
+      "name": "Playoffs",
+      "slug": "cs-go-pgl-major-singapore-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-10T09:00:00Z",
+      "end_at": "2026-12-13T14:48:00Z",
+      "prizepool": "1250000 United States Dollar",
+      "tier": "s",
+      "league": "PGL Major",
+      "serie": "Singapore 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 3210,
+          "name": "G2",
+          "acronym": "G2",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 3216,
+          "name": "Natus Vincere",
+          "acronym": "NAVI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 3218,
+          "name": "NIP",
+          "acronym": "NIP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3218/600px_ninjas_in_pyjamas_2021_lightmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 3455,
+          "name": "Vitality",
+          "acronym": "VIT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3455/team_vitalitylogo_square.png",
+          "location": "FR",
+          "players": []
+        },
+        {
+          "id": 124523,
+          "name": "Spirit",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/124523/153px_team_spirit_2022_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 124530,
+          "name": "FURIA",
+          "acronym": "FURIA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/124530/8297.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 136955,
+          "name": "FUT Esports",
+          "acronym": "FUT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136955/fut_esportslogo_square.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139563,
+          "name": "THE ONE",
+          "acronym": "ONE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139563/456px_the_one_lightmode.png",
+          "location": "RU",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": true,
+      "url": null,
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4163/800px-pgl_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4163/800px-pgl_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22557,
+      "name": "Playoffs",
+      "slug": "dreamleague-30-2026-playoffs",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-09T11:00:00Z",
+      "end_at": "2026-12-13T22:18:00Z",
+      "prizepool": "750000 United States Dollar",
+      "tier": "s",
+      "league": "DreamLeague",
+      "serie": "Season 30 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 1647,
+          "name": "Team Liquid",
+          "acronym": "Liquid",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1647/527px_team_liquid_2023_lightmode.png",
+          "location": "NL",
+          "players": []
+        },
+        {
+          "id": 1657,
+          "name": "LGD Gaming",
+          "acronym": "LGD",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1657/600px_lgd_gaming_dec_2019_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 1669,
+          "name": "Team Spirit",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1669/153px_team_spirit_2022_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 1699,
+          "name": "Natus Vincere",
+          "acronym": "Na`Vi",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 128329,
+          "name": "Xtreme Gaming",
+          "acronym": "Xtreme",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 134536,
+          "name": "1w Team",
+          "acronym": "1W",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134536/800px_1win_team_2024_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137073,
+          "name": "Team Yandex",
+          "acronym": "TY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137073/249px_team_yandex_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139547,
+          "name": "DO KONCA",
+          "acronym": "KONCA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139547/800px_do_konca_allmode.png",
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": true,
+      "url": null,
+      "image_url": null,
+      "league_image_url": null,
       "serie_image_url": null,
       "game_image_url": null,
       "format": null,

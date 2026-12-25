@@ -1,8 +1,119 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-25T04:42:54.550282+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
-  "errors": [],
-  "note": "O histórico será preenchido pela próxima execução do coletor."
+  "count": 3,
+  "matches": [
+    {
+      "id": 1868368,
+      "name": "TheChampionGG vs BBV",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": null,
+      "end_at": null,
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "tournament": "Group A",
+      "tournament_id": 22634,
+      "opponents": [
+        {
+          "id": 139314,
+          "name": "TheChampionGG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png"
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139314,
+          "score": 0
+        },
+        {
+          "team_id": 139500,
+          "score": 2
+        }
+      ],
+      "winner_id": 139500,
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1841667,
+      "name": "Upper Bracket Semifinal 2: XE vs MFT",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": null,
+      "end_at": null,
+      "league": "VCT",
+      "serie": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
+      "tournament": "Playoffs",
+      "tournament_id": 22546,
+      "opponents": [
+        {
+          "id": 135281,
+          "name": "Xipto Esports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135281/1029px_xipto_esports_2025_allmode.png"
+        },
+        {
+          "id": 139674,
+          "name": " MF TEAM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139674/150px_mf_team_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135281,
+          "score": 2
+        },
+        {
+          "team_id": 139674,
+          "score": 0
+        }
+      ],
+      "winner_id": 135281,
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1841666,
+      "name": "Upper Bracket Semifinal 1: Fourdaboy vs GODX",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": null,
+      "end_at": null,
+      "league": "VCT",
+      "serie": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
+      "tournament": "Playoffs",
+      "tournament_id": 22546,
+      "opponents": [
+        {
+          "id": 139569,
+          "name": "Fourdaboy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139569/66px_fourdaboy.png"
+        },
+        {
+          "id": 139571,
+          "name": "GODX",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139569,
+          "score": 0
+        },
+        {
+          "team_id": 139571,
+          "score": 2
+        }
+      ],
+      "winner_id": 139571,
+      "winner_type": "Team",
+      "forfeit": false
+    }
+  ],
+  "errors": []
 }
