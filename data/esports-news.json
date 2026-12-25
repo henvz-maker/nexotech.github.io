@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-25T04:51:06.104332+00:00",
-  "count": 3,
+  "updated_at": "2026-12-25T05:48:43.436044+00:00",
+  "count": 4,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
+      "game": "CS2",
+      "title": "Counter Strike 2: jogador da FURIA é eleito o 19° melhor do mundo em 2026 - Rádio Itatiaia",
+      "summary": " Counter Strike 2: jogador da FURIA é eleito o 19° melhor do mundo em 2026 &nbsp;&nbsp; Rádio Itatiaia ",
+      "source": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
+      "published_at": "2026-12-24T19:15:17+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wQ2JocUhVdGJrUVJTelc4bE5Dbzk4T2twSkg3NUFzTFlUdHhzZDJrWEtxNzkxZ3JpS0VJ?oc=5",
+      "game": "Valorant",
+      "title": "INTZ encaminha chegada de PxS e mantém core no VALORANT - Howl.link",
+      "summary": " INTZ encaminha chegada de PxS e mantém core no VALORANT &nbsp;&nbsp; Howl.link ",
+      "source": "Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wQ2JocUhVdGJrUVJTelc4bE5Dbzk4T2twSkg3NUFzTFlUdHhzZDJrWEtxNzkxZ3JpS0VJ?oc=5",
+      "published_at": "2026-12-23T12:05:38+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWZNejctbW1BeGpzMkxQR3hCYTlmaHZGTThMUTVkSkVEX3NKTVlUX0R2Wmp1Z3d1S0E2QzZPTjhrWXFUNmw0U0hCcU8tbDQ4OGFfOTU2U1pYb2doM25rakJYQjkxN2xMVmpYV01BTEViZnRiT0RWX0VPdm9pRm5STTVNaHllNDlvX1RMT0RUeXA?oc=5",
       "game": "League of Legends",
@@ -10,16 +30,6 @@
       "source": "Dust2",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTWZNejctbW1BeGpzMkxQR3hCYTlmaHZGTThMUTVkSkVEX3NKTVlUX0R2Wmp1Z3d1S0E2QzZPTjhrWXFUNmw0U0hCcU8tbDQ4OGFfOTU2U1pYb2doM25rakJYQjkxN2xMVmpYV01BTEViZnRiT0RWX0VPdm9pRm5STTVNaHllNDlvX1RMT0RUeXA?oc=5",
       "published_at": "2026-12-22T18:59:00+00:00",
-      "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
-      "game": "PUBG: Battlegrounds",
-      "title": "Gen.G e Virtus.pro anunciam a saída de todos os seus jogadores de PUBG: Battlegrounds. - Vietnam.vn",
-      "summary": " Gen.G e Virtus.pro anunciam a saída de todos os seus jogadores de PUBG: Battlegrounds. &nbsp;&nbsp; Vietnam.vn ",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
-      "published_at": "2026-12-22T16:13:53+00:00",
       "image_url": null
     },
     {
@@ -33,8 +43,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "CS2: HTTPError",
-    "Valorant: HTTPError"
-  ]
+  "collection_notes": []
 }
