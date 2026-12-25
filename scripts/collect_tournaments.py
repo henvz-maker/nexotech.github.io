@@ -75,7 +75,8 @@ def simplify(t,state):
       "prizepool":t.get("prizepool"),"tier":t.get("tier"),"league":league.get("name"),"serie":serie.get("full_name") or serie.get("name"),
       "location":loc.get("country") or loc.get("name") or loc.get("city"),"venue":loc.get("venue"),
       "team_count":len(teams) if teams else t.get("teams_count"),"teams":teams[:32],
-      "has_bracket":t.get("has_bracket"),"live_supported":t.get("live_supported"),"url":t.get("official_url"),\n      "winner_id":t.get("winner_id"),"winner_type":t.get("winner_type"),
+      "has_bracket":t.get("has_bracket"),"live_supported":t.get("live_supported"),"url":t.get("official_url"),
+      "winner_id":t.get("winner_id"),"winner_type":t.get("winner_type"),
       "image_url":t.get("image_url") or serie.get("image_url") or league.get("image_url"),
       "league_image_url":league.get("image_url"),"serie_image_url":serie.get("image_url"),"game_image_url":video.get("image_url"),
       "format":t.get("match_type") or t.get("format"),"description":t.get("description")
