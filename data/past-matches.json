@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T04:43:26.922436+00:00",
+  "updated_at": "2026-12-25T04:49:52.970506+00:00",
   "provider": "PandaScore",
-  "count": 3,
+  "count": 121,
   "matches": [
     {
       "id": 1868368,
@@ -37,6 +37,7 @@
         }
       ],
       "winner_id": 139500,
+      "winner_name": "Bad Beavers",
       "winner_type": "Team",
       "forfeit": false
     },
@@ -74,6 +75,7 @@
         }
       ],
       "winner_id": 135281,
+      "winner_name": "Xipto Esports",
       "winner_type": "Team",
       "forfeit": false
     },
@@ -111,6 +113,4491 @@
         }
       ],
       "winner_id": 139571,
+      "winner_name": "GODX",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885160,
+      "name": "Rostikfacekid Club vs Stariy Bog Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T10:17:40Z",
+      "end_at": "2026-12-20T13:42:30Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 138721,
+          "name": "Rostikfacekid Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
+        },
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138721,
+          "score": 2
+        },
+        {
+          "team_id": 138727,
+          "score": 1
+        }
+      ],
+      "winner_id": 138721,
+      "winner_name": "Rostikfacekid Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885161,
+      "name": "Stariy Bog Club vs Recrent Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T13:12:20Z",
+      "end_at": "2026-12-21T17:04:08Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        },
+        {
+          "id": 139232,
+          "name": "Recrent Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138727,
+          "score": 2
+        },
+        {
+          "team_id": 139232,
+          "score": 1
+        }
+      ],
+      "winner_id": 138727,
+      "winner_name": "Stariy Bog Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885163,
+      "name": "Stariy Bog Club vs Stray Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T20:14:34Z",
+      "end_at": "2026-12-22T22:20:38Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        },
+        {
+          "id": 138722,
+          "name": "Stray Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138727,
+          "score": 2
+        },
+        {
+          "team_id": 138722,
+          "score": 0
+        }
+      ],
+      "winner_id": 138727,
+      "winner_name": "Stariy Bog Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885164,
+      "name": "GPK Club vs Recrent Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T13:09:01Z",
+      "end_at": "2026-12-23T14:53:23Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        },
+        {
+          "id": 139232,
+          "name": "Recrent Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139810,
+          "score": 2
+        },
+        {
+          "team_id": 139232,
+          "score": 0
+        }
+      ],
+      "winner_id": 139810,
+      "winner_name": "GPK Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885162,
+      "name": "GPK Club vs Stariy Bog Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T15:59:57Z",
+      "end_at": "2026-12-23T19:06:10Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        },
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139810,
+          "score": 1
+        },
+        {
+          "team_id": 138727,
+          "score": 2
+        }
+      ],
+      "winner_id": 138727,
+      "winner_name": "Stariy Bog Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885165,
+      "name": "Recrent Club vs Rostikfacekid Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T16:08:33Z",
+      "end_at": "2026-12-23T19:28:43Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 139232,
+          "name": "Recrent Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
+        },
+        {
+          "id": 138721,
+          "name": "Rostikfacekid Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139232,
+          "score": 2
+        },
+        {
+          "team_id": 138721,
+          "score": 1
+        }
+      ],
+      "winner_id": 139232,
+      "winner_name": "Recrent Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885166,
+      "name": "Rostikfacekid Club vs Stray Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T19:54:14Z",
+      "end_at": "2026-12-23T23:30:27Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 138721,
+          "name": "Rostikfacekid Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
+        },
+        {
+          "id": 138722,
+          "name": "Stray Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138721,
+          "score": 2
+        },
+        {
+          "team_id": 138722,
+          "score": 1
+        }
+      ],
+      "winner_id": 138721,
+      "winner_name": "Rostikfacekid Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885167,
+      "name": "GPK Club vs Rostikfacekid Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-24T13:00:00Z",
+      "end_at": "2026-12-24T15:18:01Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        },
+        {
+          "id": 138721,
+          "name": "Rostikfacekid Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139810,
+          "score": 2
+        },
+        {
+          "team_id": 138721,
+          "score": 0
+        }
+      ],
+      "winner_id": 139810,
+      "winner_name": "GPK Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885168,
+      "name": "GPK Club vs Stray Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-24T16:04:11Z",
+      "end_at": "2026-12-24T18:04:37Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        },
+        {
+          "id": 138722,
+          "name": "Stray Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139810,
+          "score": 2
+        },
+        {
+          "team_id": 138722,
+          "score": 0
+        }
+      ],
+      "winner_id": 139810,
+      "winner_name": "GPK Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885169,
+      "name": "Recrent Club vs Stray Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-24T19:06:16Z",
+      "end_at": "2026-12-24T20:58:00Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group A",
+      "tournament_id": 22707,
+      "opponents": [
+        {
+          "id": 139232,
+          "name": "Recrent Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
+        },
+        {
+          "id": 138722,
+          "name": "Stray Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139232,
+          "score": 0
+        },
+        {
+          "team_id": 138722,
+          "score": 2
+        }
+      ],
+      "winner_id": 138722,
+      "winner_name": "Stray Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885403,
+      "name": "Semifinal 2: Y27 vs ELI",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T14:18:18Z",
+      "end_at": "2026-12-23T16:29:10Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22712,
+      "opponents": [
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        },
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139245,
+          "score": 2
+        },
+        {
+          "team_id": 139812,
+          "score": 1
+        }
+      ],
+      "winner_id": 139245,
+      "winner_name": "Young27",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885404,
+      "name": "Semifinal 1: LUN vs WW",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T14:56:49Z",
+      "end_at": "2026-12-23T17:06:15Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22712,
+      "opponents": [
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "image_url": null
+        },
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139594,
+          "score": 2
+        },
+        {
+          "team_id": 135497,
+          "score": 0
+        }
+      ],
+      "winner_id": 139594,
+      "winner_name": "LUNTIKI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885406,
+      "name": "3rd Place Decider: ELI vs WW",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-24T10:31:57Z",
+      "end_at": "2026-12-24T12:09:18Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22712,
+      "opponents": [
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "image_url": null
+        },
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139812,
+          "score": 0
+        },
+        {
+          "team_id": 135497,
+          "score": 2
+        }
+      ],
+      "winner_id": 135497,
+      "winner_name": "WW Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885405,
+      "name": "Grand Final: LUN vs Y27",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-24T13:46:13Z",
+      "end_at": "2026-12-24T15:32:59Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22712,
+      "opponents": [
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "image_url": null
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139594,
+          "score": 2
+        },
+        {
+          "team_id": 139245,
+          "score": 0
+        }
+      ],
+      "winner_id": 139594,
+      "winner_name": "LUNTIKI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885170,
+      "name": "Daxak Club vs KC",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T16:00:12Z",
+      "end_at": "2026-12-20T19:45:17Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        },
+        {
+          "id": 139811,
+          "name": "Koma Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138719,
+          "score": 2
+        },
+        {
+          "team_id": 139811,
+          "score": 1
+        }
+      ],
+      "winner_id": 138719,
+      "winner_name": "Daxak Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885171,
+      "name": "KC vs Rostik999 Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T20:05:30Z",
+      "end_at": "2026-12-20T22:22:41Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 139811,
+          "name": "Koma Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
+        },
+        {
+          "id": 138720,
+          "name": "Rostik999 Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139811,
+          "score": 0
+        },
+        {
+          "team_id": 138720,
+          "score": 2
+        }
+      ],
+      "winner_id": 138720,
+      "winner_name": "Rostik999 Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885173,
+      "name": "Cooman Club vs Daxak Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T13:12:21Z",
+      "end_at": "2026-12-21T16:06:34Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 139233,
+          "name": "Cooman Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
+        },
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139233,
+          "score": 2
+        },
+        {
+          "team_id": 138719,
+          "score": 0
+        }
+      ],
+      "winner_id": 139233,
+      "winner_name": "Cooman Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885172,
+      "name": "Daxak Club vs Rostik999 Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T16:25:14Z",
+      "end_at": "2026-12-21T19:57:14Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        },
+        {
+          "id": 138720,
+          "name": "Rostik999 Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138719,
+          "score": 2
+        },
+        {
+          "team_id": 138720,
+          "score": 1
+        }
+      ],
+      "winner_id": 138719,
+      "winner_name": "Daxak Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885174,
+      "name": "NS Club vs KC",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T13:05:03Z",
+      "end_at": "2026-12-22T15:07:32Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        },
+        {
+          "id": 139811,
+          "name": "Koma Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 2
+        },
+        {
+          "team_id": 139811,
+          "score": 0
+        }
+      ],
+      "winner_id": 138725,
+      "winner_name": "NS Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885175,
+      "name": "NS Club vs Rostik999 Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T16:06:39Z",
+      "end_at": "2026-12-22T19:33:13Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        },
+        {
+          "id": 138720,
+          "name": "Rostik999 Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 2
+        },
+        {
+          "team_id": 138720,
+          "score": 1
+        }
+      ],
+      "winner_id": 138725,
+      "winner_name": "NS Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885177,
+      "name": "NS Club vs Daxak Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T10:18:53Z",
+      "end_at": "2026-12-23T12:29:05Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        },
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 2
+        },
+        {
+          "team_id": 138719,
+          "score": 0
+        }
+      ],
+      "winner_id": 138725,
+      "winner_name": "NS Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885178,
+      "name": "Cooman Club vs Rostik999 Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T19:44:16Z",
+      "end_at": "2026-12-23T21:55:44Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 139233,
+          "name": "Cooman Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
+        },
+        {
+          "id": 138720,
+          "name": "Rostik999 Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139233,
+          "score": 0
+        },
+        {
+          "team_id": 138720,
+          "score": 2
+        }
+      ],
+      "winner_id": 138720,
+      "winner_name": "Rostik999 Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885176,
+      "name": "KC vs Cooman Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-24T13:04:28Z",
+      "end_at": "2026-12-24T15:43:16Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 139811,
+          "name": "Koma Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
+        },
+        {
+          "id": 139233,
+          "name": "Cooman Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139811,
+          "score": 0
+        },
+        {
+          "team_id": 139233,
+          "score": 2
+        }
+      ],
+      "winner_id": 139233,
+      "winner_name": "Cooman Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1888397,
+      "name": "Cooman Club vs NS Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-24T16:11:16Z",
+      "end_at": "2026-12-24T20:13:57Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Group B",
+      "tournament_id": 22708,
+      "opponents": [
+        {
+          "id": 139233,
+          "name": "Cooman Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
+        },
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139233,
+          "score": 1
+        },
+        {
+          "team_id": 138725,
+          "score": 2
+        }
+      ],
+      "winner_id": 138725,
+      "winner_name": "NS Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876589,
+      "name": "KALMY vs ICxI",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-17T10:07:30Z",
+      "end_at": "2026-12-17T11:51:03Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 134208,
+          "name": "Kalmychata",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+        },
+        {
+          "id": 137417,
+          "name": "Inner Circle x Insanity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 134208,
+          "score": 2
+        },
+        {
+          "team_id": 137417,
+          "score": 0
+        }
+      ],
+      "winner_id": 134208,
+      "winner_name": "Kalmychata",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1879510,
+      "name": "PckCp vs YeS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-17T19:41:06Z",
+      "end_at": "2026-12-17T21:39:38Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 128357,
+          "name": "PuckChamp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
+        },
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 128357,
+          "score": 0
+        },
+        {
+          "team_id": 1931,
+          "score": 2
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876591,
+      "name": "ICxI vs PckCp",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-18T13:07:41Z",
+      "end_at": "2026-12-18T16:50:30Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 137417,
+          "name": "Inner Circle x Insanity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
+        },
+        {
+          "id": 128357,
+          "name": "PuckChamp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137417,
+          "score": 2
+        },
+        {
+          "team_id": 128357,
+          "score": 1
+        }
+      ],
+      "winner_id": 137417,
+      "winner_name": "Inner Circle x Insanity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876592,
+      "name": "YeS vs KALMY",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-19T10:04:40Z",
+      "end_at": "2026-12-19T11:56:01Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "id": 134208,
+          "name": "Kalmychata",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 2
+        },
+        {
+          "team_id": 134208,
+          "score": 0
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876600,
+      "name": "PckCp vs KALMY",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-19T13:07:28Z",
+      "end_at": "2026-12-19T14:58:25Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 128357,
+          "name": "PuckChamp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
+        },
+        {
+          "id": 134208,
+          "name": "Kalmychata",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 128357,
+          "score": 0
+        },
+        {
+          "team_id": 134208,
+          "score": 2
+        }
+      ],
+      "winner_id": 134208,
+      "winner_name": "Kalmychata",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876593,
+      "name": "TS.A vs PckCp",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-19T16:06:38Z",
+      "end_at": "2026-12-19T18:42:28Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "id": 128357,
+          "name": "PuckChamp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 2
+        },
+        {
+          "team_id": 128357,
+          "score": 0
+        }
+      ],
+      "winner_id": 137540,
+      "winner_name": "Spirit Academy",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876594,
+      "name": "ICxI vs YeS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T10:04:23Z",
+      "end_at": "2026-12-20T12:22:35Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 137417,
+          "name": "Inner Circle x Insanity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
+        },
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137417,
+          "score": 2
+        },
+        {
+          "team_id": 1931,
+          "score": 0
+        }
+      ],
+      "winner_id": 137417,
+      "winner_name": "Inner Circle x Insanity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876595,
+      "name": "TS.A vs MODUS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T21:28:43Z",
+      "end_at": "2026-12-20T23:56:54Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 0
+        },
+        {
+          "team_id": 138442,
+          "score": 2
+        }
+      ],
+      "winner_id": 138442,
+      "winner_name": "MODUS",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876596,
+      "name": "YeS vs MODUS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T16:05:33Z",
+      "end_at": "2026-12-21T19:06:23Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 2
+        },
+        {
+          "team_id": 138442,
+          "score": 1
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876597,
+      "name": "TS.A vs ICxI",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T19:25:14Z",
+      "end_at": "2026-12-21T22:46:45Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "id": 137417,
+          "name": "Inner Circle x Insanity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 1
+        },
+        {
+          "team_id": 137417,
+          "score": 2
+        }
+      ],
+      "winner_id": 137417,
+      "winner_name": "Inner Circle x Insanity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876598,
+      "name": "YeS vs TS.A",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T10:16:05Z",
+      "end_at": "2026-12-22T12:15:30Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 2
+        },
+        {
+          "team_id": 137540,
+          "score": 0
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876599,
+      "name": "MODUS vs KALMY",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T13:11:31Z",
+      "end_at": "2026-12-22T15:45:01Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        },
+        {
+          "id": 134208,
+          "name": "Kalmychata",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138442,
+          "score": 1
+        },
+        {
+          "team_id": 134208,
+          "score": 2
+        }
+      ],
+      "winner_id": 134208,
+      "winner_name": "Kalmychata",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876602,
+      "name": "ICxI vs MODUS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-23T13:05:24Z",
+      "end_at": "2026-12-23T16:12:48Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group B",
+      "tournament_id": 22677,
+      "opponents": [
+        {
+          "id": 137417,
+          "name": "Inner Circle x Insanity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
+        },
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137417,
+          "score": 2
+        },
+        {
+          "team_id": 138442,
+          "score": 1
+        }
+      ],
+      "winner_id": 137417,
+      "winner_name": "Inner Circle x Insanity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876572,
+      "name": "TS vs CH",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T16:12:41Z",
+      "end_at": "2026-12-16T17:12:47Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
+        },
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139124,
+          "score": 0
+        },
+        {
+          "team_id": 139339,
+          "score": 2
+        }
+      ],
+      "winner_id": 139339,
+      "winner_name": "CyberHero",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876581,
+      "name": "TS vs LYNX",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-16T17:46:33Z",
+      "end_at": "2026-12-16T21:53:39Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
+        },
+        {
+          "id": 136531,
+          "name": "Team Lynx",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139124,
+          "score": 1
+        },
+        {
+          "team_id": 136531,
+          "score": 2
+        }
+      ],
+      "winner_id": 136531,
+      "winner_name": "Team Lynx",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876574,
+      "name": "Z10 vs CH",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-17T13:06:18Z",
+      "end_at": "2026-12-17T16:31:28Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135854,
+          "score": 1
+        },
+        {
+          "team_id": 139339,
+          "score": 2
+        }
+      ],
+      "winner_id": 139339,
+      "winner_name": "CyberHero",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876575,
+      "name": "HULIGANI vs Z10",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-17T17:03:28Z",
+      "end_at": "2026-12-17T19:19:44Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 138842,
+          "name": "HULIGANI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
+        },
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138842,
+          "score": 0
+        },
+        {
+          "team_id": 135854,
+          "score": 2
+        }
+      ],
+      "winner_id": 135854,
+      "winner_name": "Zero Tenacity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876577,
+      "name": "CH vs HULIGANI",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-18T17:13:16Z",
+      "end_at": "2026-12-18T20:40:29Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+        },
+        {
+          "id": 138842,
+          "name": "HULIGANI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139339,
+          "score": 1
+        },
+        {
+          "team_id": 138842,
+          "score": 2
+        }
+      ],
+      "winner_id": 138842,
+      "winner_name": "HULIGANI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876578,
+      "name": "LYNX vs Z10",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-18T21:02:32Z",
+      "end_at": "2026-12-19T00:15:27Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 136531,
+          "name": "Team Lynx",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+        },
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136531,
+          "score": 1
+        },
+        {
+          "team_id": 135854,
+          "score": 2
+        }
+      ],
+      "winner_id": 135854,
+      "winner_name": "Zero Tenacity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876580,
+      "name": "LYNX vs CH",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-19T19:04:50Z",
+      "end_at": "2026-12-19T21:27:22Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 136531,
+          "name": "Team Lynx",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+        },
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136531,
+          "score": 2
+        },
+        {
+          "team_id": 139339,
+          "score": 0
+        }
+      ],
+      "winner_id": 136531,
+      "winner_name": "Team Lynx",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876573,
+      "name": "V vs LYNX",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T13:07:57Z",
+      "end_at": "2026-12-20T17:08:19Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 139662,
+          "name": "V",
+          "image_url": null
+        },
+        {
+          "id": 136531,
+          "name": "Team Lynx",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139662,
+          "score": 1
+        },
+        {
+          "team_id": 136531,
+          "score": 2
+        }
+      ],
+      "winner_id": 136531,
+      "winner_name": "Team Lynx",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876582,
+      "name": "HULIGANI vs V",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T17:35:26Z",
+      "end_at": "2026-12-20T21:09:34Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 138842,
+          "name": "HULIGANI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
+        },
+        {
+          "id": 139662,
+          "name": "V",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138842,
+          "score": 1
+        },
+        {
+          "team_id": 139662,
+          "score": 2
+        }
+      ],
+      "winner_id": 139662,
+      "winner_name": "V",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876583,
+      "name": "CH vs V",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T10:07:24Z",
+      "end_at": "2026-12-21T12:06:49Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+        },
+        {
+          "id": 139662,
+          "name": "V",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139339,
+          "score": 2
+        },
+        {
+          "team_id": 139662,
+          "score": 0
+        }
+      ],
+      "winner_id": 139339,
+      "winner_name": "CyberHero",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876584,
+      "name": "LYNX vs HULIGANI",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T13:15:41Z",
+      "end_at": "2026-12-21T15:27:55Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 136531,
+          "name": "Team Lynx",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+        },
+        {
+          "id": 138842,
+          "name": "HULIGANI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136531,
+          "score": 0
+        },
+        {
+          "team_id": 138842,
+          "score": 2
+        }
+      ],
+      "winner_id": 138842,
+      "winner_name": "HULIGANI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1876585,
+      "name": "V vs Z10",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T19:11:04Z",
+      "end_at": "2026-12-22T21:16:12Z",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Group A",
+      "tournament_id": 22676,
+      "opponents": [
+        {
+          "id": 139662,
+          "name": "V",
+          "image_url": null
+        },
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139662,
+          "score": 2
+        },
+        {
+          "team_id": 135854,
+          "score": 0
+        }
+      ],
+      "winner_id": 139662,
+      "winner_name": "V",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856455,
+      "name": "Round of 16 Match 1: G1 vs G2.A",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T09:11:21Z",
+      "end_at": "2026-12-15T10:43:29Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 128519,
+          "name": "GenOne",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128519/genone_csgo.png"
+        },
+        {
+          "id": 135321,
+          "name": "G2 Ares",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135321/g2_esportslogo_square.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 128519,
+          "score": 2
+        },
+        {
+          "team_id": 135321,
+          "score": 0
+        }
+      ],
+      "winner_id": 128519,
+      "winner_name": "GenOne",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856456,
+      "name": "Round of 16 Match 2: Nice Try vs DRAMA",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T11:38:56Z",
+      "end_at": "2026-12-15T13:08:09Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 139200,
+          "name": "Nice Try",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png"
+        },
+        {
+          "id": 138146,
+          "name": "Drama eSports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138146/800px_drama_esports_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139200,
+          "score": 2
+        },
+        {
+          "team_id": 138146,
+          "score": 0
+        }
+      ],
+      "winner_id": 139200,
+      "winner_name": "Nice Try",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856457,
+      "name": "Round of 16 Match 3: FORZE.R vs TLPR",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T09:25:20Z",
+      "end_at": "2026-12-16T11:51:46Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 135126,
+          "name": "FORZE Reload",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135126/134px_forze_reload_allmode.png"
+        },
+        {
+          "id": 139580,
+          "name": "Tulpar",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139580/412px_tulpa_r__kazakh_team__allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135126,
+          "score": 2
+        },
+        {
+          "team_id": 139580,
+          "score": 0
+        }
+      ],
+      "winner_id": 135126,
+      "winner_name": "FORZE Reload",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856459,
+      "name": "Round of 16 Match 5: PHA vs DNT",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T09:25:44Z",
+      "end_at": "2026-12-17T12:13:08Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 136560,
+          "name": "Phantom",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136560/124px_phantom_esports_lightmode.png"
+        },
+        {
+          "id": 135981,
+          "name": "Donstu Esports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135981/800px_donstu_esports_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136560,
+          "score": 2
+        },
+        {
+          "team_id": 135981,
+          "score": 1
+        }
+      ],
+      "winner_id": 136560,
+      "winner_name": "Phantom",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856460,
+      "name": "Round of 16 Match 6: BTF vs GLT",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T12:36:16Z",
+      "end_at": "2026-12-17T15:08:25Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 138975,
+          "name": "Butterfly",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138975/butterfly_ru_allmode.png"
+        },
+        {
+          "id": 139332,
+          "name": "Glitch Agency",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139332/621px_glitch_agency_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138975,
+          "score": 1
+        },
+        {
+          "team_id": 139332,
+          "score": 2
+        }
+      ],
+      "winner_id": 139332,
+      "winner_name": "Glitch Agency",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856461,
+      "name": "Round of 16 Match 7: ACE vs NAVI.J",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T09:10:55Z",
+      "end_at": "2026-12-18T10:59:48Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 137546,
+          "name": "Acend",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137546/800px_acend_allmode.png"
+        },
+        {
+          "id": 126491,
+          "name": "NAVI Junior",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137546,
+          "score": 0
+        },
+        {
+          "team_id": 126491,
+          "score": 2
+        }
+      ],
+      "winner_id": 126491,
+      "winner_name": "NAVI Junior",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856462,
+      "name": "Round of 16 Match 8: QUA vs SPE",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T11:52:09Z",
+      "end_at": "2026-12-18T13:58:18Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 130570,
+          "name": "QUAZAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130570/222px_quazar.gg_allmode.png"
+        },
+        {
+          "id": 139685,
+          "name": "Spectre Esports",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 130570,
+          "score": 2
+        },
+        {
+          "team_id": 139685,
+          "score": 0
+        }
+      ],
+      "winner_id": 130570,
+      "winner_name": "QUAZAR",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856463,
+      "name": "Quarterfinal 1: G1 vs Nice Try",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T09:11:23Z",
+      "end_at": "2026-12-19T11:33:33Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 128519,
+          "name": "GenOne",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128519/genone_csgo.png"
+        },
+        {
+          "id": 139200,
+          "name": "Nice Try",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 128519,
+          "score": 0
+        },
+        {
+          "team_id": 139200,
+          "score": 2
+        }
+      ],
+      "winner_id": 139200,
+      "winner_name": "Nice Try",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856465,
+      "name": "Quarterfinal 2: FORZE.R vs FF",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T11:55:35Z",
+      "end_at": "2026-12-19T13:51:01Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 135126,
+          "name": "FORZE Reload",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135126/134px_forze_reload_allmode.png"
+        },
+        {
+          "id": 135474,
+          "name": "Fire Flux Esports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135126,
+          "score": 0
+        },
+        {
+          "team_id": 135474,
+          "score": 2
+        }
+      ],
+      "winner_id": 135474,
+      "winner_name": "Fire Flux Esports",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856464,
+      "name": "Quarterfinal 3: PHA vs GLT",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T09:28:03Z",
+      "end_at": "2026-12-20T10:57:42Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 136560,
+          "name": "Phantom",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136560/124px_phantom_esports_lightmode.png"
+        },
+        {
+          "id": 139332,
+          "name": "Glitch Agency",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139332/621px_glitch_agency_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136560,
+          "score": 0
+        },
+        {
+          "team_id": 139332,
+          "score": 2
+        }
+      ],
+      "winner_id": 139332,
+      "winner_name": "Glitch Agency",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856466,
+      "name": "Quarterfinal 4: NAVI.J vs QUA",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T11:36:00Z",
+      "end_at": "2026-12-20T14:47:20Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 126491,
+          "name": "NAVI Junior",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png"
+        },
+        {
+          "id": 130570,
+          "name": "QUAZAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/130570/222px_quazar.gg_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 126491,
+          "score": 2
+        },
+        {
+          "team_id": 130570,
+          "score": 1
+        }
+      ],
+      "winner_id": 126491,
+      "winner_name": "NAVI Junior",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856467,
+      "name": "Semifinal 1: Nice Try vs FF",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T09:12:52Z",
+      "end_at": "2026-12-21T11:13:10Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 139200,
+          "name": "Nice Try",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png"
+        },
+        {
+          "id": 135474,
+          "name": "Fire Flux Esports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139200,
+          "score": 1
+        },
+        {
+          "team_id": 135474,
+          "score": 2
+        }
+      ],
+      "winner_id": 135474,
+      "winner_name": "Fire Flux Esports",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856468,
+      "name": "Semifinal 2: GLT vs NAVI.J",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T11:49:36Z",
+      "end_at": "2026-12-21T15:21:41Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 139332,
+          "name": "Glitch Agency",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139332/621px_glitch_agency_lightmode.png"
+        },
+        {
+          "id": 126491,
+          "name": "NAVI Junior",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139332,
+          "score": 1
+        },
+        {
+          "team_id": 126491,
+          "score": 2
+        }
+      ],
+      "winner_id": 126491,
+      "winner_name": "NAVI Junior",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856469,
+      "name": "3rd Place Match: Nice Try vs GLT",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-22T09:05:36Z",
+      "end_at": "2026-12-22T11:24:49Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 139200,
+          "name": "Nice Try",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png"
+        },
+        {
+          "id": 139332,
+          "name": "Glitch Agency",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139332/621px_glitch_agency_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139200,
+          "score": 0
+        },
+        {
+          "team_id": 139332,
+          "score": 2
+        }
+      ],
+      "winner_id": 139332,
+      "winner_name": "Glitch Agency",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1856471,
+      "name": "Grand Final: FF vs NAVI.J",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T09:07:45Z",
+      "end_at": "2026-12-23T12:34:05Z",
+      "league": "European Pro League",
+      "serie": "Season 11 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22581,
+      "opponents": [
+        {
+          "id": 135474,
+          "name": "Fire Flux Esports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png"
+        },
+        {
+          "id": 126491,
+          "name": "NAVI Junior",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135474,
+          "score": 3
+        },
+        {
+          "team_id": 126491,
+          "score": 0
+        }
+      ],
+      "winner_id": 135474,
+      "winner_name": "Fire Flux Esports",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885398,
+      "name": "DEPO vs CE",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T06:30:45Z",
+      "end_at": "2026-12-23T07:01:55Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group B",
+      "tournament_id": 22711,
+      "opponents": [
+        {
+          "id": 135915,
+          "name": "DEPO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png"
+        },
+        {
+          "id": 139119,
+          "name": "Chaos Enforcers",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139119/chaos_enforcers_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135915,
+          "score": 1
+        },
+        {
+          "team_id": 139119,
+          "score": 0
+        }
+      ],
+      "winner_id": 135915,
+      "winner_name": "DEPO",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885399,
+      "name": "WW vs Y27",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T06:50:46Z",
+      "end_at": "2026-12-23T08:00:23Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group B",
+      "tournament_id": 22711,
+      "opponents": [
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135497,
+          "score": 0
+        },
+        {
+          "team_id": 139245,
+          "score": 1
+        }
+      ],
+      "winner_id": 139245,
+      "winner_name": "Young27",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885400,
+      "name": "Winners' Match: DEPO vs Y27",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T08:49:03Z",
+      "end_at": "2026-12-23T11:01:03Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group B",
+      "tournament_id": 22711,
+      "opponents": [
+        {
+          "id": 135915,
+          "name": "DEPO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png"
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135915,
+          "score": 0
+        },
+        {
+          "team_id": 139245,
+          "score": 2
+        }
+      ],
+      "winner_id": 139245,
+      "winner_name": "Young27",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885401,
+      "name": "Elimination Match: CE vs WW",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T08:52:17Z",
+      "end_at": "2026-12-23T11:50:29Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group B",
+      "tournament_id": 22711,
+      "opponents": [
+        {
+          "id": 139119,
+          "name": "Chaos Enforcers",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139119/chaos_enforcers_lightmode.png"
+        },
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139119,
+          "score": 1
+        },
+        {
+          "team_id": 135497,
+          "score": 2
+        }
+      ],
+      "winner_id": 135497,
+      "winner_name": "WW Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885402,
+      "name": "Decider Match: DEPO vs WW",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T12:21:22Z",
+      "end_at": "2026-12-23T14:22:21Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group B",
+      "tournament_id": 22711,
+      "opponents": [
+        {
+          "id": 135915,
+          "name": "DEPO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png"
+        },
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135915,
+          "score": 0
+        },
+        {
+          "team_id": 135497,
+          "score": 2
+        }
+      ],
+      "winner_id": 135497,
+      "winner_name": "WW Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885393,
+      "name": "LUN vs ELI",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T06:30:02Z",
+      "end_at": "2026-12-23T07:10:16Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group A",
+      "tournament_id": 22710,
+      "opponents": [
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "image_url": null
+        },
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139594,
+          "score": 1
+        },
+        {
+          "team_id": 139812,
+          "score": 0
+        }
+      ],
+      "winner_id": 139594,
+      "winner_name": "LUNTIKI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885394,
+      "name": "AA vs DNK",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T06:34:10Z",
+      "end_at": "2026-12-23T07:07:53Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group A",
+      "tournament_id": 22710,
+      "opponents": [
+        {
+          "id": 139813,
+          "name": " alienn academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139813/alienn_academy_lightmode.png"
+        },
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139813,
+          "score": 0
+        },
+        {
+          "team_id": 138729,
+          "score": 1
+        }
+      ],
+      "winner_id": 138729,
+      "winner_name": "DNK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885396,
+      "name": "Elimination Match: ELI vs AA",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T08:20:17Z",
+      "end_at": "2026-12-23T09:44:02Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group A",
+      "tournament_id": 22710,
+      "opponents": [
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "image_url": null
+        },
+        {
+          "id": 139813,
+          "name": " alienn academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139813/alienn_academy_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139812,
+          "score": 2
+        },
+        {
+          "team_id": 139813,
+          "score": 0
+        }
+      ],
+      "winner_id": 139812,
+      "winner_name": "Elimai Esports",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885395,
+      "name": "Winners' Match: DNK vs LUN",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T08:31:19Z",
+      "end_at": "2026-12-23T10:12:24Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group A",
+      "tournament_id": 22710,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 0
+        },
+        {
+          "team_id": 139594,
+          "score": 2
+        }
+      ],
+      "winner_id": 139594,
+      "winner_name": "LUNTIKI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1885397,
+      "name": "Decider Match: DNK vs ELI",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-23T10:46:22Z",
+      "end_at": "2026-12-23T13:22:25Z",
+      "league": "LG UltraGear Cup",
+      "serie": "2026",
+      "tournament": "Group A",
+      "tournament_id": 22710,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 139812,
+          "name": "Elimai Esports",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 1
+        },
+        {
+          "team_id": 139812,
+          "score": 2
+        }
+      ],
+      "winner_id": 139812,
+      "winner_name": "Elimai Esports",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882304,
+      "name": "Upper Bracket Semifinal 1: Stray vs SBT",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T13:54:50Z",
+      "end_at": "2026-12-20T16:54:58Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 136962,
+          "name": "Stray Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
+        },
+        {
+          "id": 136959,
+          "name": "Stariy bog Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136962,
+          "score": 2
+        },
+        {
+          "team_id": 136959,
+          "score": 1
+        }
+      ],
+      "winner_id": 136962,
+      "winner_name": "Stray Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882305,
+      "name": "Upper Bracket Semifinal 2: gpk Team vs Avice Team",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T17:05:19Z",
+      "end_at": "2026-12-20T19:17:21Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 139797,
+          "name": "gpk Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
+        },
+        {
+          "id": 139796,
+          "name": "Avice Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139797,
+          "score": 2
+        },
+        {
+          "team_id": 139796,
+          "score": 0
+        }
+      ],
+      "winner_id": 139797,
+      "winner_name": "gpk Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882308,
+      "name": "Lower Bracket Quarterfinal 2: Avice Team vs Gorgc",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-20T19:47:45Z",
+      "end_at": "2026-12-20T23:21:30Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 139796,
+          "name": "Avice Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
+        },
+        {
+          "id": 139424,
+          "name": "Gorgc Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139796,
+          "score": 2
+        },
+        {
+          "team_id": 139424,
+          "score": 1
+        }
+      ],
+      "winner_id": 139796,
+      "winner_name": "Avice Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882307,
+      "name": "Lower Bracket Quarterfinal 1: SBT vs Lizok_ssk Team",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T17:34:03Z",
+      "end_at": "2026-12-21T19:33:34Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 136959,
+          "name": "Stariy bog Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png"
+        },
+        {
+          "id": 139794,
+          "name": "Lizok_ssk Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136959,
+          "score": 0
+        },
+        {
+          "team_id": 139794,
+          "score": 2
+        }
+      ],
+      "winner_id": 139794,
+      "winner_name": "Lizok_ssk Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882306,
+      "name": "Upper Bracket Final: Stray vs gpk Team",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T17:40:56Z",
+      "end_at": "2026-12-21T20:33:00Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 136962,
+          "name": "Stray Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
+        },
+        {
+          "id": 139797,
+          "name": "gpk Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136962,
+          "score": 1
+        },
+        {
+          "team_id": 139797,
+          "score": 2
+        }
+      ],
+      "winner_id": 139797,
+      "winner_name": "gpk Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882309,
+      "name": "Lower Bracket Semifinal: Lizok_ssk Team vs Avice Team",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-21T20:03:34Z",
+      "end_at": "2026-12-21T22:25:45Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 139794,
+          "name": "Lizok_ssk Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png"
+        },
+        {
+          "id": 139796,
+          "name": "Avice Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139794,
+          "score": 0
+        },
+        {
+          "team_id": 139796,
+          "score": 2
+        }
+      ],
+      "winner_id": 139796,
+      "winner_name": "Avice Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882310,
+      "name": "Lower Bracket Final: Stray vs Avice Team",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T12:21:16Z",
+      "end_at": "2026-12-22T15:45:45Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 136962,
+          "name": "Stray Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
+        },
+        {
+          "id": 139796,
+          "name": "Avice Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136962,
+          "score": 2
+        },
+        {
+          "team_id": 139796,
+          "score": 1
+        }
+      ],
+      "winner_id": 136962,
+      "winner_name": "Stray Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882311,
+      "name": "Grand Final: gpk Team vs Stray",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-22T16:29:02Z",
+      "end_at": "2026-12-22T19:19:31Z",
+      "league": "1win Streamers League",
+      "serie": "#4 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22689,
+      "opponents": [
+        {
+          "id": 139797,
+          "name": "gpk Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
+        },
+        {
+          "id": 136962,
+          "name": "Stray Team",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139797,
+          "score": 0
+        },
+        {
+          "team_id": 136962,
+          "score": 3
+        }
+      ],
+      "winner_id": 136962,
+      "winner_name": "Stray Team",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1871217,
+      "name": "Upper Bracket Round 1 Match 1: DNK vs MASQ",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T19:09:39Z",
+      "end_at": "2026-12-13T21:38:54Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 138578,
+          "name": "MASQ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138578/449px_masq_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 2
+        },
+        {
+          "team_id": 138578,
+          "score": 1
+        }
+      ],
+      "winner_id": 138729,
+      "winner_name": "DNK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1871224,
+      "name": "Upper Bracket Round 1 Match 8: Haze vs Y23",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T19:09:46Z",
+      "end_at": "2026-12-13T21:54:36Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139621,
+          "name": "Haze",
+          "image_url": null
+        },
+        {
+          "id": 139501,
+          "name": "Y23",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139621,
+          "score": 2
+        },
+        {
+          "team_id": 139501,
+          "score": 1
+        }
+      ],
+      "winner_id": 139621,
+      "winner_name": "Haze",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1871220,
+      "name": "Upper Bracket Round 1 Match 4: BoysBand vs Y27",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-13T22:15:53Z",
+      "end_at": "2026-12-14T00:00:06Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139751,
+          "name": "BoysBand",
+          "image_url": null
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139751,
+          "score": 1
+        },
+        {
+          "team_id": 139245,
+          "score": 2
+        }
+      ],
+      "winner_id": 139245,
+      "winner_name": "Young27",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1871219,
+      "name": "Upper Bracket Round 1 Match 3: FOR vs Borealis",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-14T19:02:30Z",
+      "end_at": "2026-12-14T21:34:25Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+        },
+        {
+          "id": 139750,
+          "name": "Borealis",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137953,
+          "score": 2
+        },
+        {
+          "team_id": 139750,
+          "score": 1
+        }
+      ],
+      "winner_id": 137953,
+      "winner_name": "Fortress",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1871218,
+      "name": "Upper Bracket Round 1 Match 2: YNG vs 1wing Lab",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-14T22:01:25Z",
+      "end_at": "2026-12-15T00:19:37Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 137360,
+          "name": "yngods",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137360/yngods_allmode.png"
+        },
+        {
+          "id": 139747,
+          "name": "1wing Lab",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137360,
+          "score": 2
+        },
+        {
+          "team_id": 139747,
+          "score": 1
+        }
+      ],
+      "winner_id": 137360,
+      "winner_name": "yngods",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1871223,
+      "name": "Upper Bracket Round 1 Match 7: ENCELADE vs jouluposti2005",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-14T22:22:29Z",
+      "end_at": "2026-12-14T23:17:10Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139625,
+          "name": "ENCELADE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
+        },
+        {
+          "id": 139748,
+          "name": "jouluposti2005",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139625,
+          "score": 0
+        },
+        {
+          "team_id": 139748,
+          "score": 2
+        }
+      ],
+      "winner_id": 139748,
+      "winner_name": "jouluposti2005",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873579,
+      "name": "Lower Bracket Round 1 Match 3: TPE vs Rise Esports",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T19:20:31Z",
+      "end_at": "2026-12-15T20:36:17Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138897,
+          "name": "TrafficPills Esports",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138897/712px_traffic_pills_esports_lightmode.png"
+        },
+        {
+          "id": 139749,
+          "name": "Rise Esports",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138897,
+          "score": 2
+        },
+        {
+          "team_id": 139749,
+          "score": 0
+        }
+      ],
+      "winner_id": 138897,
+      "winner_name": "TrafficPills Esports",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873578,
+      "name": "Upper Bracket Quarterfinal 2: FOR vs Y27",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T21:49:34Z",
+      "end_at": "2026-12-15T23:08:18Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137953,
+          "score": 2
+        },
+        {
+          "team_id": 139245,
+          "score": 0
+        }
+      ],
+      "winner_id": 137953,
+      "winner_name": "Fortress",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873581,
+      "name": "Upper Bracket Quarterfinal 3: POOHANK vs TravaMonaco",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-15T21:55:45Z",
+      "end_at": "2026-12-16T00:38:14Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 136059,
+          "name": "POOHANK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136059/530px_poohank_allmode.png"
+        },
+        {
+          "id": 139746,
+          "name": "TravaMonaco",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136059,
+          "score": 2
+        },
+        {
+          "team_id": 139746,
+          "score": 1
+        }
+      ],
+      "winner_id": 136059,
+      "winner_name": "POOHANK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873576,
+      "name": "Lower Bracket Round 1 Match 2: Borealis vs BoysBand",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T19:17:54Z",
+      "end_at": "2026-12-16T20:53:43Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139750,
+          "name": "Borealis",
+          "image_url": null
+        },
+        {
+          "id": 139751,
+          "name": "BoysBand",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139750,
+          "score": 0
+        },
+        {
+          "team_id": 139751,
+          "score": 2
+        }
+      ],
+      "winner_id": 139751,
+      "winner_name": "BoysBand",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873575,
+      "name": "Lower Bracket Round 1 Match 1: MASQ vs 1wing Lab",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T19:23:46Z",
+      "end_at": "2026-12-16T21:10:18Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138578,
+          "name": "MASQ",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138578/449px_masq_allmode.png"
+        },
+        {
+          "id": 139747,
+          "name": "1wing Lab",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138578,
+          "score": 0
+        },
+        {
+          "team_id": 139747,
+          "score": 2
+        }
+      ],
+      "winner_id": 139747,
+      "winner_name": "1wing Lab",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873582,
+      "name": "Upper Bracket Quarterfinal 4: jouluposti2005 vs Haze",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T21:49:16Z",
+      "end_at": "2026-12-16T23:19:26Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139748,
+          "name": "jouluposti2005",
+          "image_url": null
+        },
+        {
+          "id": 139621,
+          "name": "Haze",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139748,
+          "score": 0
+        },
+        {
+          "team_id": 139621,
+          "score": 2
+        }
+      ],
+      "winner_id": 139621,
+      "winner_name": "Haze",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873577,
+      "name": "Upper Bracket Quarterfinal 1: DNK vs YNG",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-16T21:50:49Z",
+      "end_at": "2026-12-17T00:40:19Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 137360,
+          "name": "yngods",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137360/yngods_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 2
+        },
+        {
+          "team_id": 137360,
+          "score": 1
+        }
+      ],
+      "winner_id": 138729,
+      "winner_name": "DNK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873583,
+      "name": "Lower Bracket Round 2 Match 1: jouluposti2005 vs 1wing Lab",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T19:11:57Z",
+      "end_at": "2026-12-17T22:01:01Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139748,
+          "name": "jouluposti2005",
+          "image_url": null
+        },
+        {
+          "id": 139747,
+          "name": "1wing Lab",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139748,
+          "score": 1
+        },
+        {
+          "team_id": 139747,
+          "score": 2
+        }
+      ],
+      "winner_id": 139747,
+      "winner_name": "1wing Lab",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873584,
+      "name": "Lower Bracket Round 2 Match 2: TravaMonaco vs BoysBand",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T19:17:02Z",
+      "end_at": "2026-12-17T22:14:17Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139746,
+          "name": "TravaMonaco",
+          "image_url": null
+        },
+        {
+          "id": 139751,
+          "name": "BoysBand",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139746,
+          "score": 1
+        },
+        {
+          "team_id": 139751,
+          "score": 2
+        }
+      ],
+      "winner_id": 139751,
+      "winner_name": "BoysBand",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873586,
+      "name": "Lower Bracket Round 2 Match 4: YNG vs ENCELADE",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-17T22:34:43Z",
+      "end_at": "2026-12-18T01:04:37Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 137360,
+          "name": "yngods",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137360/yngods_allmode.png"
+        },
+        {
+          "id": 139625,
+          "name": "ENCELADE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137360,
+          "score": 0
+        },
+        {
+          "team_id": 139625,
+          "score": 2
+        }
+      ],
+      "winner_id": 139625,
+      "winner_name": "ENCELADE",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873589,
+      "name": "Upper Bracket Semifinal 1: DNK vs FOR",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T21:56:53Z",
+      "end_at": "2026-12-18T23:33:37Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 2
+        },
+        {
+          "team_id": 137953,
+          "score": 0
+        }
+      ],
+      "winner_id": 138729,
+      "winner_name": "DNK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873590,
+      "name": "Upper Bracket Semifinal 2: POOHANK vs Haze",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T22:05:30Z",
+      "end_at": "2026-12-18T23:53:39Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 136059,
+          "name": "POOHANK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136059/530px_poohank_allmode.png"
+        },
+        {
+          "id": 139621,
+          "name": "Haze",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136059,
+          "score": 0
+        },
+        {
+          "team_id": 139621,
+          "score": 2
+        }
+      ],
+      "winner_id": 139621,
+      "winner_name": "Haze",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873591,
+      "name": "Lower Bracket Quarterfinal 1: 1wing Lab vs FOR",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T19:12:43Z",
+      "end_at": "2026-12-19T22:35:27Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139747,
+          "name": "1wing Lab",
+          "image_url": null
+        },
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139747,
+          "score": 1
+        },
+        {
+          "team_id": 137953,
+          "score": 2
+        }
+      ],
+      "winner_id": 137953,
+      "winner_name": "Fortress",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873592,
+      "name": "Lower Bracket Quarterfinal 2: ENCELADE vs POOHANK",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T22:55:34Z",
+      "end_at": "2026-12-20T00:48:26Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139625,
+          "name": "ENCELADE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
+        },
+        {
+          "id": 136059,
+          "name": "POOHANK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136059/530px_poohank_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139625,
+          "score": 2
+        },
+        {
+          "team_id": 136059,
+          "score": 1
+        }
+      ],
+      "winner_id": 139625,
+      "winner_name": "ENCELADE",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873597,
+      "name": "Upper Bracket Final: DNK vs Haze",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T19:15:07Z",
+      "end_at": "2026-12-20T20:56:05Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 139621,
+          "name": "Haze",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 0
+        },
+        {
+          "team_id": 139621,
+          "score": 2
+        }
+      ],
+      "winner_id": 139621,
+      "winner_name": "Haze",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873598,
+      "name": "Lower Bracket Semifinal: FOR vs ENCELADE",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T21:53:13Z",
+      "end_at": "2026-12-21T00:11:18Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+        },
+        {
+          "id": 139625,
+          "name": "ENCELADE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137953,
+          "score": 1
+        },
+        {
+          "team_id": 139625,
+          "score": 2
+        }
+      ],
+      "winner_id": 139625,
+      "winner_name": "ENCELADE",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873599,
+      "name": "Lower Bracket Final: DNK vs ENCELADE",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T19:08:36Z",
+      "end_at": "2026-12-21T22:14:28Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        },
+        {
+          "id": 139625,
+          "name": "ENCELADE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138729,
+          "score": 2
+        },
+        {
+          "team_id": 139625,
+          "score": 1
+        }
+      ],
+      "winner_id": 138729,
+      "winner_name": "DNK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1873600,
+      "name": "Grand Final: Haze vs DNK",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T22:57:12Z",
+      "end_at": "2026-12-22T01:51:47Z",
+      "league": "CCT Europe",
+      "serie": "Contenders #12 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22644,
+      "opponents": [
+        {
+          "id": 139621,
+          "name": "Haze",
+          "image_url": null
+        },
+        {
+          "id": 138729,
+          "name": "DNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139621,
+          "score": 1
+        },
+        {
+          "team_id": 138729,
+          "score": 2
+        }
+      ],
+      "winner_id": 138729,
+      "winner_name": "DNK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882365,
+      "name": "CHO vs Team VladRagovsky",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T11:00:00Z",
+      "end_at": "2026-12-18T12:15:00Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group B",
+      "tournament_id": 22691,
+      "opponents": [
+        {
+          "id": 139800,
+          "name": "Team chopper",
+          "image_url": null
+        },
+        {
+          "id": 139799,
+          "name": "Team VladRagovsky",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139799/team_vlad_ragovsky_bsb6_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139800,
+          "score": 0
+        },
+        {
+          "team_id": 139799,
+          "score": 2
+        }
+      ],
+      "winner_id": 139799,
+      "winner_name": "Team VladRagovsky",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882360,
+      "name": "Shadowkek vs Team VladRagovsky",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T12:14:24Z",
+      "end_at": "2026-12-19T13:35:17Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group B",
+      "tournament_id": 22691,
+      "opponents": [
+        {
+          "id": 137747,
+          "name": "Team Shadowkek",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png"
+        },
+        {
+          "id": 139799,
+          "name": "Team VladRagovsky",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139799/team_vlad_ragovsky_bsb6_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137747,
+          "score": 0
+        },
+        {
+          "team_id": 139799,
+          "score": 2
+        }
+      ],
+      "winner_id": 139799,
+      "winner_name": "Team VladRagovsky",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882361,
+      "name": "CHO vs Shadowkek",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T16:14:52Z",
+      "end_at": "2026-12-19T17:24:40Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group B",
+      "tournament_id": 22691,
+      "opponents": [
+        {
+          "id": 139800,
+          "name": "Team chopper",
+          "image_url": null
+        },
+        {
+          "id": 137747,
+          "name": "Team Shadowkek",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139800,
+          "score": 2
+        },
+        {
+          "team_id": 137747,
+          "score": 0
+        }
+      ],
+      "winner_id": 139800,
+      "winner_name": "Team chopper",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882362,
+      "name": "CHO vs buster",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T18:22:43Z",
+      "end_at": "2026-12-19T21:04:49Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group B",
+      "tournament_id": 22691,
+      "opponents": [
+        {
+          "id": 139800,
+          "name": "Team chopper",
+          "image_url": null
+        },
+        {
+          "id": 137741,
+          "name": "Team buster",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137741/team_buster_bbsb7_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139800,
+          "score": 1
+        },
+        {
+          "team_id": 137741,
+          "score": 2
+        }
+      ],
+      "winner_id": 137741,
+      "winner_name": "Team buster",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882363,
+      "name": "buster vs Team VladRagovsky",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T15:15:59Z",
+      "end_at": "2026-12-20T16:32:09Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group B",
+      "tournament_id": 22691,
+      "opponents": [
+        {
+          "id": 137741,
+          "name": "Team buster",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137741/team_buster_bbsb7_allmode.png"
+        },
+        {
+          "id": 139799,
+          "name": "Team VladRagovsky",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139799/team_vlad_ragovsky_bsb6_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137741,
+          "score": 0
+        },
+        {
+          "team_id": 139799,
+          "score": 2
+        }
+      ],
+      "winner_id": 139799,
+      "winner_name": "Team VladRagovsky",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882364,
+      "name": "buster vs Shadowkek",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T18:10:52Z",
+      "end_at": "2026-12-21T20:52:20Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group B",
+      "tournament_id": 22691,
+      "opponents": [
+        {
+          "id": 137741,
+          "name": "Team buster",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137741/team_buster_bbsb7_allmode.png"
+        },
+        {
+          "id": 137747,
+          "name": "Team Shadowkek",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137741,
+          "score": 0
+        },
+        {
+          "team_id": 137747,
+          "score": 2
+        }
+      ],
+      "winner_id": 137747,
+      "winner_name": "Team Shadowkek",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882368,
+      "name": "AUNK vs Solo",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T13:00:00Z",
+      "end_at": "2026-12-18T14:15:00Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group A",
+      "tournament_id": 22690,
+      "opponents": [
+        {
+          "id": 138880,
+          "name": "Team Aunkere",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png"
+        },
+        {
+          "id": 139798,
+          "name": "Team Solo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139798/team_solo_bbsb7_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138880,
+          "score": 0
+        },
+        {
+          "team_id": 139798,
+          "score": 2
+        }
+      ],
+      "winner_id": 139798,
+      "winner_name": "Team Solo",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882369,
+      "name": "AUNK vs StRoGo",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-18T16:00:00Z",
+      "end_at": "2026-12-18T17:15:00Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group A",
+      "tournament_id": 22690,
+      "opponents": [
+        {
+          "id": 138880,
+          "name": "Team Aunkere",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png"
+        },
+        {
+          "id": 137748,
+          "name": "Team StRoGo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137748/533px_st_ro_go_team_bbsb5_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138880,
+          "score": 0
+        },
+        {
+          "team_id": 137748,
+          "score": 2
+        }
+      ],
+      "winner_id": 137748,
+      "winner_name": "Team StRoGo",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882370,
+      "name": "StRoGo vs Solo",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-19T14:42:49Z",
+      "end_at": "2026-12-19T16:43:58Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group A",
+      "tournament_id": 22690,
+      "opponents": [
+        {
+          "id": 137748,
+          "name": "Team StRoGo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137748/533px_st_ro_go_team_bbsb5_lightmode.png"
+        },
+        {
+          "id": 139798,
+          "name": "Team Solo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139798/team_solo_bbsb7_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137748,
+          "score": 0
+        },
+        {
+          "team_id": 139798,
+          "score": 2
+        }
+      ],
+      "winner_id": 139798,
+      "winner_name": "Team Solo",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882371,
+      "name": "OverDrive vs StRoGo",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-20T18:16:58Z",
+      "end_at": "2026-12-20T20:08:24Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group A",
+      "tournament_id": 22690,
+      "opponents": [
+        {
+          "id": 137745,
+          "name": "Team OverDrive",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png"
+        },
+        {
+          "id": 137748,
+          "name": "Team StRoGo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137748/533px_st_ro_go_team_bbsb5_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137745,
+          "score": 2
+        },
+        {
+          "team_id": 137748,
+          "score": 0
+        }
+      ],
+      "winner_id": 137745,
+      "winner_name": "Team OverDrive",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882372,
+      "name": "OverDrive vs Solo",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T12:20:10Z",
+      "end_at": "2026-12-21T14:21:49Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group A",
+      "tournament_id": 22690,
+      "opponents": [
+        {
+          "id": 137745,
+          "name": "Team OverDrive",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png"
+        },
+        {
+          "id": 139798,
+          "name": "Team Solo",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139798/team_solo_bbsb7_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137745,
+          "score": 1
+        },
+        {
+          "team_id": 139798,
+          "score": 2
+        }
+      ],
+      "winner_id": 139798,
+      "winner_name": "Team Solo",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1882373,
+      "name": "OverDrive vs AUNK",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T15:22:22Z",
+      "end_at": "2026-12-21T17:08:09Z",
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Group A",
+      "tournament_id": 22690,
+      "opponents": [
+        {
+          "id": 137745,
+          "name": "Team OverDrive",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137745/533px_team_over_drive_bbsb5_allmode.png"
+        },
+        {
+          "id": 138880,
+          "name": "Team Aunkere",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137745,
+          "score": 2
+        },
+        {
+          "team_id": 138880,
+          "score": 0
+        }
+      ],
+      "winner_id": 137745,
+      "winner_name": "Team OverDrive",
       "winner_type": "Team",
       "forfeit": false
     }
