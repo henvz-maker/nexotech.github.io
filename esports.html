@@ -14,7 +14,7 @@ header{border-bottom:1px solid var(--line);background:#080e19}.head{min-height:7
 h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;margin:10px 0}.intro{max-width:680px;color:var(--muted)}
 .tools{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.filter{border:1px solid var(--line);background:#0c1421;color:#b8c9dc;border-radius:999px;padding:8px 14px;cursor:pointer}.filter.active,.filter:hover{border-color:var(--blue);color:var(--blue)}
 .status{color:var(--muted);font-size:.8rem;margin:12px 0 18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:50px}
-.card-link{display:block;color:inherit;text-decoration:none;border-radius:16px;outline-offset:4px}.card-link:focus-visible{outline:2px solid var(--blue)}.card{height:100%;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#101a2a,#0b111c);overflow:hidden;min-height:210px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}.card-link:hover .card{transform:translateY(-3px);border-color:#8a741d;box-shadow:0 12px 35px rgba(0,0,0,.2)}.card-content{padding:18px;display:flex;flex-direction:column;flex:1}.news-thumb{width:100%;height:180px;object-fit:cover;display:block;background:#101a2a}
+.card-link{display:block;color:inherit;text-decoration:none;border-radius:16px;outline-offset:4px}.card-link:focus-visible{outline:2px solid var(--blue)}.card{height:100%;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#101a2a,#0b111c);overflow:hidden;min-height:210px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s,box-shadow .2s}.card-link:hover .card{transform:translateY(-3px);border-color:#8a741d;box-shadow:0 12px 35px rgba(0,0,0,.2)}.card-content{padding:18px;display:flex;flex-direction:column;flex:1}.news-thumb{width:100%;height:180px;object-fit:cover;display:block;background:#101a2a}.news-placeholder{display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#24334b,#0b111c 70%);color:#ffe600;font-weight:900;letter-spacing:.28em;font-size:1.15rem}
 .tag{color:var(--blue);font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.card h2{font-size:1.08rem;line-height:1.35;margin:10px 0}.card p{font-size:.86rem;color:var(--muted);margin:0 0 15px}.meta{margin-top:auto;color:#7f93ac;font-size:.72rem;display:flex;justify-content:space-between;gap:10px}.read{color:var(--blue);font-weight:700}
 .empty{border:1px dashed #34465d;border-radius:16px;padding:30px;color:var(--muted);grid-column:1/-1}
 footer{border-top:1px solid var(--line);padding:20px 0;color:#71839b;font-size:.75rem}
@@ -103,7 +103,9 @@ function render(){
   const destination=typeof x.url==='string'&&/^https?:\/\//i.test(x.url)?x.url:'';
   const image=x.image_url&&(x.image_url.startsWith('https://')||x.image_url.startsWith('http://'))?'<img class="news-thumb" src="'+esc(x.image_url)+'" alt="Imagem da notícia: '+esc(x.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
   const date=x.published_at&& !Number.isNaN(new Date(x.published_at).getTime())?new Date(x.published_at).toLocaleString('pt-BR'):'';
-  return '<a class="card-link" href="'+esc(destination||'#news')+'" target="'+(destination?'_blank':'_self')+'" rel="noopener noreferrer" aria-label="Abrir notícia: '+esc(x.title)+'"><article class="card" data-game="'+esc(x.game)+'">'+image+'<div class="card-content"><span class="tag">'+esc(x.game)+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.summary||'Leia os detalhes na publicação original.')+'</p><div class="meta"><span>'+esc(x.source||'Fonte original')+(date?' · '+esc(date):'')+'</span></div></div></article></a>';
+  const media=image||'<div class="news-thumb news-placeholder" aria-label="Imagem indisponível"><span>NINE</span></div>';
+  const card='<article class="card" data-game="'+esc(x.game)+'">'+media+'<div class="card-content"><span class="tag">'+esc(x.game)+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.summary||'Leia os detalhes na publicação original.')+'</p><div class="meta"><span>'+esc(x.source||'Fonte original')+(date?' · '+esc(date):'')+'</span><span class="read">'+(destination?'LER NA FONTE ↗':(x.brief_status==='pending'?'LINK EM VERIFICAÇÃO':'FONTE INDISPONÍVEL'))+'</span></div></div></article>';
+  return destination?'<a class="card-link" href="'+esc(destination)+'" target="_blank" rel="noopener noreferrer" aria-label="Abrir notícia: '+esc(x.title)+'">'+card+'</a>':card;
  }).join(''):'<div class="empty">Nenhuma notícia recente nesta categoria. Tente novamente mais tarde.</div>';
 }
 async function load(){
@@ -111,15 +113,22 @@ async function load(){
   const articleResponse=await fetch('./data/esports-articles.json?t='+Date.now(),{cache:'no-store'});
   let articleData={articles:[]};
   if(articleResponse.ok)articleData=await articleResponse.json();
-  if(Array.isArray(articleData.articles)&&articleData.articles.length){
-   allItems=articleData.articles.map(a=>({game:a.game,title:a.title,summary:a.excerpt,source:a.source,url:a.source_url,image_url:a.image_url,published_at:a.published_at||a.generated_at}));
-   status.textContent='Matérias produzidas com apoio de IA · '+allItems.length+' publicações. Consulte a fonte original em cada matéria.';
-  }else{
-   const response=await fetch(FEED_URL+'?t='+Date.now(),{cache:'no-store'});
-   if(!response.ok)throw new Error('Feed ainda não publicado');
-   const data=await response.json();allItems=Array.isArray(data.items)?data.items:[];
-   status.textContent='Manchetes coletadas · '+allItems.length+' itens. As matérias completas aparecerão após o processamento pela IA.';
-  }
+  const articleItems=Array.isArray(articleData.articles)?articleData.articles.map(a=>({
+   game:a.game,title:a.title,summary:a.excerpt||a.body,source:a.source,
+   url:a.publisher_url||'',image_url:a.image_url,published_at:a.published_at||a.generated_at,
+   source_url:a.source_url,brief_status:a.brief_status
+  })):[];
+  const response=await fetch(FEED_URL+'?t='+Date.now(),{cache:'no-store'});
+  const feedData=response.ok?await response.json():{items:[]};
+  const headlines=Array.isArray(feedData.items)?feedData.items:[];
+  const known=new Set(articleItems.map(a=>a.source_url).filter(Boolean));
+  const pending=headlines.filter(x=>!known.has(x.url)).map(x=>({
+   game:x.game,title:x.title,summary:x.summary,source:x.source,
+   url:x.publisher_url||'',image_url:x.image_url,published_at:x.published_at,
+   source_url:x.url,brief_status:'pending'
+  }));
+  allItems=[...articleItems,...pending].sort((a,b)=>(Date.parse(b.published_at||'')||0)-(Date.parse(a.published_at||'')||0));
+  status.textContent='Matérias e manchetes em processamento · '+allItems.length+' publicações. Links diretos são exibidos quando a fonte original foi identificada.';
   render();
  }catch(e){status.textContent='O feed ainda está aguardando a primeira execução da coleta automática.';news.innerHTML='<div class="empty">A estrutura está pronta. Assim que o GitHub Actions executar o coletor, as notícias aparecerão aqui.</div>';render();}
 }
