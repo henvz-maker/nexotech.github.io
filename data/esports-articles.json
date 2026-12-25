@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-25T01:55:51.458726+00:00",
-  "count": 8,
+  "updated_at": "2026-12-25T02:29:23.110700+00:00",
+  "count": 9,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "Gen.G e Virtus.pro anunciam saída de jogadores de PUBG",
+      "excerpt": "As duas organizações informaram que todos os seus jogadores de PUBG: Battlegrounds estão deixando as equipes.",
+      "body": "Gen.G e Virtus.pro anunciaram a saída de todos os seus jogadores de PUBG: Battlegrounds. A informação foi publicada pelo Vietnam.vn.",
+      "source": "Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE5fX3pBRmJ4ajg2Z2FteW1oSlFtd1NzQV9KbjR4VGNmTHFqUV9rRDhuM0pzbjQ1aGYtQUN2UUttWkdxa0NzZGZfN2tBM1lOXzc4eFJjYWxvZHkwYmNoZ1liTGg1bjdodDh4TXpOUk5mc0RXcjBRdTB2dFJRNk1TMk1wRlhJSzNYZVRYcXBtbURzQXNRbnhwMVJtVXVpWm5DckE?oc=5",
+      "publisher_url": "https://www.vietnam.vn/pt/gen-g-va-virtus-pro-thong-bao-chia-tay-toan-bo-doi-hinh-pubg-battlegrounds",
+      "published_at": "2026-12-22T16:13:53+00:00",
+      "generated_at": "2026-12-25T02:29:23.110532+00:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/22/1797942705853_thumb-geng-vp-pubg-1209x756-17979415919531798486603-92-0-725-1209-crop-1797941602430820324351.jpeg",
+      "image_credit": "Vietnam.vn"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
       "game": "CS2",
