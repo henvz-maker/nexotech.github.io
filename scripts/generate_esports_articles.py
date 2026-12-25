@@ -291,6 +291,24 @@ def find_openverse_image(article):
     return None
 
 
+def fallback_brief(item):
+    """Keep a sourced headline visible without inventing facts when RSS is thin."""
+    title = re.sub(r"\\s+", " ", str(item.get("title") or "")).strip()
+    summary = re.sub(r"<[^>]+>", " ", str(item.get("summary") or ""))
+    summary = re.sub(r"\\s+", " ", summary).strip()
+    summary = summary[:700]
+    if summary and len(summary) >= 45:
+        excerpt = summary
+        body = (summary + "\\n\\nEsta nota foi montada a partir do resumo disponibilizado no feed. "
+                "Consulte a publicação original para acompanhar a atualização completa.")
+    else:
+        excerpt = "Manchete identificada no feed; os detalhes ainda não foram confirmados."
+        body = ("A manchete foi identificada na fonte " + str(item.get("source") or "original") +
+                ", mas o resumo disponível não contém informações suficientes para ampliar a notícia. "
+                "O NINE manterá o registro sem acrescentar detalhes não confirmados.")
+    return {"title": title, "excerpt": excerpt, "body": body, "brief_status": "limited_source_data"}
+
+
 def generate(item, api_key):
     prompt = f"""
 Você é editor do NEXO TECH. Escreva uma nota curta e original em português brasileiro
@@ -334,13 +352,13 @@ def main():
     added = 0
     for item in pending:
         try:
+            publisher_url = resolve_publisher_url(item["url"])
             generated = generate(item, api_key)
             if not generated:
-                print("Ignorada por falta de dados suficientes: " + item.get("title", ""))
-                continue
-            # RSS image fields are frequently empty. Resolve the Google News
-            # redirect first, then inspect metadata on the publisher's article page.
-            publisher_url = resolve_publisher_url(item["url"])
+                generated = fallback_brief(item)
+                print("Publicada como nota breve, sem ampliar fatos: " + item.get("title", ""))
+            # Prefer the publisher's canonical URL over the Google News redirect.
+
             image_url = item.get("image_url") or find_article_image(publisher_url)
             image_fallback = None
             if not image_url:
@@ -357,6 +375,8 @@ def main():
                 "title": generated["title"].strip(), "excerpt": generated["excerpt"].strip(),
                 "body": generated["body"].strip(), "source": item.get("source", "Fonte original"),
                 "source_url": item["url"], "publisher_url": publisher_url,
+                "link_status": "resolved" if publisher_url else "unresolved",
+                "brief_status": generated.get("brief_status", "complete"),
                 "published_at": item.get("published_at"),
                 "generated_at": datetime.now(timezone.utc).isoformat()
             }
@@ -391,6 +411,9 @@ def main():
             publisher_url = resolve_publisher_url(article.get("source_url"))
             if publisher_url:
                 article["publisher_url"] = publisher_url
+                article["link_status"] = "resolved"
+        elif not article.get("link_status"):
+            article["link_status"] = "resolved"
         if not current and publisher_url:
             image_url = find_article_image(publisher_url)
             if image_url and image_url not in used_images:
