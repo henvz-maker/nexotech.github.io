@@ -187,10 +187,29 @@ function render(){
  filters.innerHTML=games.map(g=>'<button class="filter '+(active===g?'active':'')+'" data-game="'+esc(g)+'">'+esc(g)+'</button>').join('');
  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.game;window.setNexoTheme(active);render();}));
  const matchesGame=t=>active==='Todos'||t.game===active;
- const live=all.filter(t=>matchesGame(t)&&t.status==='running');
- const next=all.filter(t=>matchesGame(t)&&t.status==='upcoming').sort((a,b)=>String(a.begin_at||'9999').localeCompare(String(b.begin_at||'9999')));
- const ended=finishedAll.filter(matchesGame).sort((a,b)=>String(b.end_at||b.begin_at||'').localeCompare(String(a.end_at||a.begin_at||'')));
- const past=pastMatchesAll.filter(matchesGame).sort((a,b)=>String(b.begin_at||'').localeCompare(String(a.begin_at||'')));
+ const dateValue=t=>{
+  const raw=t.begin_at||t.scheduled_at||t.end_at;
+  const value=raw?Date.parse(raw):NaN;
+  return Number.isFinite(value)?value:null;
+ };
+ const chronological=(a,b)=>{
+  const da=dateValue(a),db=dateValue(b);
+  if(da===null&&db===null)return String(a.name||'').localeCompare(String(b.name||''),'pt-BR');
+  if(da===null)return 1;
+  if(db===null)return -1;
+  return da-db;
+ };
+ const newestFirst=(a,b)=>{
+  const da=dateValue(a),db=dateValue(b);
+  if(da===null&&db===null)return String(a.name||'').localeCompare(String(b.name||''),'pt-BR');
+  if(da===null)return 1;
+  if(db===null)return -1;
+  return db-da;
+ };
+ const live=all.filter(t=>matchesGame(t)&&t.status==='running').sort(chronological);
+ const next=all.filter(t=>matchesGame(t)&&t.status==='upcoming').sort(chronological);
+ const ended=finishedAll.filter(matchesGame).sort(newestFirst);
+ const past=pastMatchesAll.filter(matchesGame).sort(newestFirst);
  activeSections.hidden=statusFilter==='finished';
  finishedSections.hidden=statusFilter!=='finished';
  runningSection.hidden=statusFilter==='upcoming';
