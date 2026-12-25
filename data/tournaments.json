@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:38:37.123347+00:00",
+  "updated_at": "2026-12-25T03:37:58.460363+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -798,7 +798,7 @@
       "name": "Group B",
       "slug": "cs-go-void-masters-2026-group-b",
       "game": "CS2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2026-12-25T03:00:00Z",
       "end_at": "2026-12-30T22:00:00Z",
       "prizepool": null,
