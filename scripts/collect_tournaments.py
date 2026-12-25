@@ -98,6 +98,13 @@ def main():
             print(f"Torneios {state}: HTTP {exc.code}")
         except Exception as exc:
             errors.append({"state":state,"error":type(exc).__name__}); print(f"Torneios {state}: {type(exc).__name__}: {exc}")
+    # Proteção de integridade: nunca substituir o último calendário válido por um feed vazio
+    # causado por falha simultânea da API. O workflow deve falhar e gerar alerta visível.
+    if not any(state not in {e.get("state") for e in errors} for state in ("running","upcoming")):
+        raise SystemExit("Falha ao consultar running e upcoming; calendário anterior preservado.")
+    if not records:
+        raise SystemExit("A PandaScore retornou zero campeonatos ativos/próximos; calendário anterior preservado por segurança.")
+
     # Histórico básico de torneios e partidas, sem solicitar estatísticas pós-jogo pagas.
     past_tournaments=[]
     try:
