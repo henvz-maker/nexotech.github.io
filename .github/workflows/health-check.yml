@@ -1,0 +1,45 @@
+name: NINE Health — monitoramento do portal
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/health_check.py"
+      - ".github/workflows/health-check.yml"
+      - "data/**"
+      - "index.html"
+      - "ao-vivo.html"
+      - "campeonatos.html"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: nine-health-monitor
+  cancel-in-progress: true
+
+jobs:
+  health-check:
+    name: Verificar feeds e site publicado
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Executar verificações de saúde
+        id: health
+        run: python scripts/health_check.py
+      - name: Guardar relatório de diagnóstico
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nine-health-report
+          path: health-report.json
+          if-no-files-found: warn
+          retention-days: 14
