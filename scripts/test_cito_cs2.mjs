@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { appendFileSync } from "node:fs";
 /**
  * NINE - Cito API CS2 smoke test.
  * Manual-only diagnostic: never publishes provider data to GitHub Pages.
@@ -41,7 +42,7 @@ async function get(path) {
 function output(markdown) {
   console.log(markdown.replace(/\n/g, "\n"));
   const file = process.env.GITHUB_STEP_SUMMARY;
-  if (file) require("node:fs").appendFileSync(file, markdown + "\n");
+  if (file) appendFileSync(file, markdown + "\n");
 }
 async function main() {
   if (!API_KEY) throw new Error("Secret CITO_API_KEY não configurado.");
