@@ -27,6 +27,7 @@ body[data-theme="Valorant"]{--theme-primary:#ff5ca8;--theme-secondary:#a855f7;--
 body[data-theme="League of Legends"]{--theme-primary:#f8fafc;--theme-secondary:#d4af37;--theme-glow:rgba(212,175,55,.14)}
 body[data-theme="Dota 2"]{--theme-primary:#22c55e;--theme-secondary:#5eead4;--theme-glow:rgba(34,197,94,.14)}
 body[data-theme="Rainbow Six Siege"]{--theme-primary:#ffe600;--theme-secondary:#111827;--theme-glow:rgba(255,230,0,.14)}
+body[data-theme="PUBG: Battlegrounds"]{--theme-primary:#f59e0b;--theme-secondary:#475569;--theme-glow:rgba(245,158,11,.15)}
 body{background-image:radial-gradient(ellipse at 82% 0,var(--theme-glow),transparent 39%)}
 header{border-bottom-color:color-mix(in srgb,var(--theme-primary) 28%,var(--line,#1c2c43))}
 .brand b,.back,.eyebrow,.tag,.game,.esports-label,.see-all,.live-home-link,.read{color:var(--theme-primary)!important}
@@ -46,6 +47,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .esports-card[data-game="League of Legends"],.live-home-card[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}
 .esports-card[data-game="Dota 2"],.live-home-card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
 .esports-card[data-game="Rainbow Six Siege"],.live-home-card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
+.esports-card[data-game="PUBG: Battlegrounds"],.live-home-card[data-game="PUBG: Battlegrounds"]{--game-primary:#f59e0b;--game-secondary:#475569}
 
 
 /* Paleta individual aplicada aos cards de qualquer editoria competitiva */
@@ -55,6 +57,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 .card[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}
 .card[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}
 .card[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}
+.card[data-game="PUBG: Battlegrounds"]{--game-primary:#f59e0b;--game-secondary:#475569}
 .card[data-game] .game,.card[data-game] .tag{color:var(--game-primary,var(--theme-primary))}
 
 </style>
@@ -62,7 +65,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 <body>
 <header><div class="wrap head"><a class="brand" href="./"><svg class="nine-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 22 20 5Q21 3 23 6L29 20Q32 19 35 20L41 6Q43 3 44 5L51 22 48 38Q45 50 32 54Q19 50 16 38Z" fill="#70452f"/><path d="M18 23Q32 15 46 23L44 38Q41 47 32 50Q23 47 20 38Z" fill="#87583b"/><path d="M23 34Q32 29 41 34L38 42Q32 47 26 42Z" fill="#b07a53"/><path d="M25 30h1M38 30h1" stroke="#ead7c4" stroke-width="2.5" stroke-linecap="round"/><path d="M29 39Q32 41 35 39" fill="none" stroke="#3b241b" stroke-width="2" stroke-linecap="round"/><path d="M21 49Q32 45 43 49L49 62H15Z" fill="#70452f"/><path d="M28 50 32 56 36 50" fill="none" stroke="#b98a65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>NINE <b>/ E-SPORTS</b></span></a><a class="back" href="./">← Voltar ao portal</a></div></header>
 <main class="wrap">
-<section class="hero"><div class="eyebrow">Notícias competitivas • Mundo</div><h1>NEXO <span style="color:var(--blue)">E-SPORTS</span></h1><p class="intro">Acompanhe manchetes e atualizações do cenário competitivo internacional de CS2, League of Legends, Valorant, Dota 2 e Rainbow Six Siege. As matérias abrem na fonte original.</p></section>
+<section class="hero"><div class="eyebrow">Notícias competitivas • Mundo</div><h1>NEXO <span style="color:var(--blue)">E-SPORTS</span></h1><p class="intro">Acompanhe manchetes e atualizações do cenário competitivo internacional de CS2, League of Legends, Valorant, Dota 2, Rainbow Six Siege e PUBG: Battlegrounds. As matérias abrem na fonte original.</p></section>
 <div class="tools" id="filters" aria-label="Filtrar por jogo"></div>
 <div class="status" id="status">Carregando atualizações…</div>
 <section class="grid" id="news" aria-live="polite"><div class="empty">Buscando manchetes…</div></section>
@@ -71,7 +74,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 
 <script>
 (function(){
- const themes=['CS2','Valorant','League of Legends','Dota 2','Rainbow Six Siege'];
+ const themes=['CS2','Valorant','League of Legends','Dota 2','Rainbow Six Siege','PUBG: Battlegrounds'];
  window.setNexoTheme=function(game){
   const selected=themes.includes(game)?game:'default';
   document.body.dataset.theme=selected==='default'?'':selected;
@@ -84,7 +87,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 
 <script>
 const FEED_URL='./data/esports-news.json';
-const games=['Todos','CS2','League of Legends','Valorant','Dota 2','Rainbow Six Siege'];
+const games=['Todos','CS2','League of Legends','Valorant','Dota 2','Rainbow Six Siege','PUBG: Battlegrounds'];
 let allItems=[],active='Todos';
 const filters=document.getElementById('filters'),news=document.getElementById('news'),status=document.getElementById('status');
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
