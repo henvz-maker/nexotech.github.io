@@ -115,7 +115,7 @@ async function load(){
   if(articleResponse.ok)articleData=await articleResponse.json();
   const articleItems=Array.isArray(articleData.articles)?articleData.articles.map(a=>({
    game:a.game,title:a.title,summary:a.excerpt||a.body,source:a.source,
-   url:(a.publisher_url||a.source_url||'').match(/^https?:\/\//i)&&!/^https?:\/\/(?:news\.google\.com|[^/]+\.google\.com)\//i.test(a.publisher_url||a.source_url)?(a.publisher_url||a.source_url):'',image_url:a.image_url,published_at:a.published_at||a.generated_at,
+   url:a.link_status==='unavailable'?'':((a.publisher_url||a.source_url||'').match(/^https?:\/\//i)&&!/^https?:\/\/(?:news\.google\.com|[^/]+\.google\.com)\//i.test(a.publisher_url||a.source_url)?(a.publisher_url||a.source_url):''),image_url:a.image_url,published_at:a.published_at||a.generated_at,
    source_url:a.source_url,brief_status:a.brief_status
   })):[];
   const response=await fetch(FEED_URL+'?t='+Date.now(),{cache:'no-store'});
