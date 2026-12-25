@@ -1,114 +1,8 @@
 {
-  "updated_at": "2026-12-25T13:30:46.709935+00:00",
+  "updated_at": "2026-12-25T14:15:46.134330+00:00",
   "provider": "PandaScore",
-  "count": 6,
+  "count": 5,
   "matches": [
-    {
-      "id": 1885239,
-      "game": "CS2",
-      "name": "Lower Bracket Quarterfinal 2: BBV vs Invicta",
-      "status": "running",
-      "begin_at": "2026-12-25T11:43:10Z",
-      "scheduled_at": "2026-12-25T11:30:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139500,
-          "name": "Bad Beavers",
-          "acronym": "BBV",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
-          "players": [
-            {
-              "id": 62211,
-              "name": "Y4G1Z",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 62371,
-              "name": "s0nglex",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 62374,
-              "name": "GAYEW",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 137951,
-          "name": "Invicta",
-          "acronym": "Invicta",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
-          "players": [
-            {
-              "id": 31702,
-              "name": "vigg0",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 32378,
-              "name": "Griller",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 60460,
-              "name": "SinK",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63690,
-              "name": "artie",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63692,
-              "name": "Meldola",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139500,
-          "score": 0
-        },
-        {
-          "team_id": 137951,
-          "score": 1
-        }
-      ],
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/united21_en"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1884275,
       "game": "CS2",
@@ -429,7 +323,7 @@
         },
         {
           "team_id": 1931,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "EPL Masters",
@@ -507,7 +401,7 @@
         },
         {
           "team_id": 138719,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Winline Star Series",
@@ -577,7 +471,7 @@
         },
         {
           "team_id": 139810,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Winline Star Series",
