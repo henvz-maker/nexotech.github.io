@@ -449,7 +449,10 @@ def main():
                 else:
                     article["link_status"] = "unavailable"
         elif not article.get("link_status"):
-            article["link_status"] = "resolved"
+            checked_url = validate_publisher_url(publisher_url)
+            article["link_status"] = "resolved" if checked_url else "unavailable"
+            if checked_url:
+                article["publisher_url"] = checked_url
         if not current and publisher_url:
             image_url = find_article_image(publisher_url)
             if image_url and image_url not in used_images:
