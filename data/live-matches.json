@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:26:59.867844+00:00",
+  "updated_at": "2026-12-25T04:28:35.921146+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
@@ -75,6 +75,13 @@
               "image_url": null,
               "nationality": "CN",
               "role": null
+            },
+            {
+              "id": 69632,
+              "name": "Lays",
+              "image_url": null,
+              "nationality": null,
+              "role": null
             }
           ]
         }
@@ -82,7 +89,7 @@
       "results": [
         {
           "team_id": 126439,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 137523,
