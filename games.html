@@ -16,7 +16,7 @@ h1{font-size:clamp(2rem,5vw,3.4rem);margin:8px 0}.intro{color:var(--muted);max-w
 .status{color:var(--muted);font-size:.85rem;margin:0 0 14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:40px}
 .card-link{display:block;color:inherit;text-decoration:none;border-radius:16px;outline-offset:4px}.card-link:focus-visible{outline:2px solid var(--accent)}
 .card{height:100%;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#101a2a,#0b111c);transition:.2s}.card-link:hover .card{transform:translateY(-3px);border-color:#8a741d;box-shadow:0 12px 35px #0005}
-.thumb{width:100%;height:155px;object-fit:cover;display:block;background:#101a2a}.body{padding:14px}.body h2{font-size:1.02rem;line-height:1.3;margin:8px 0}.body p{font-size:.83rem;color:var(--muted);margin:0 0 12px}.meta{font-size:.72rem;color:var(--muted)}
+.thumb{width:100%;height:155px;object-fit:cover;display:block;background:#101a2a}.news-placeholder{display:grid;place-items:center;background:radial-gradient(circle at 50% 30%,#24334b,#0b111c 70%);color:#ffe600;font-weight:900;letter-spacing:.28em;font-size:1.15rem}.body{padding:14px}.body h2{font-size:1.02rem;line-height:1.3;margin:8px 0}.body p{font-size:.83rem;color:var(--muted);margin:0 0 12px}.meta{font-size:.72rem;color:var(--muted)}
 .empty{padding:26px;border:1px dashed var(--line);border-radius:14px;color:var(--muted);grid-column:1/-1}
 footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:.78rem}
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.grid{grid-template-columns:1fr}.thumb{height:190px}.hero{padding-top:28px}}
@@ -93,20 +93,30 @@ function render(){
  filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.platform;render();}));
  const list=all.filter(a=>active==='Todos'||a.platform===active);
  news.innerHTML=list.length?list.map(a=>{
-  const url=typeof a.source_url==='string'&&/^https?:\/\//i.test(a.source_url)?a.source_url:'#news';
+  const url=typeof a.publisher_url==='string'&&/^https?:\/\//i.test(a.publisher_url)?a.publisher_url:'';
   const image=a.image_url&&/^https?:\/\//i.test(a.image_url)?'<img class="thumb" src="'+esc(a.image_url)+'" alt="Imagem da notícia: '+esc(a.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
   const d=a.published_at||a.generated_at;
   const date=d&&!Number.isNaN(new Date(d).getTime())?new Date(d).toLocaleString('pt-BR'):'';
-  return '<a class="card-link" href="'+esc(url)+'" target="'+(url==='#news'?'_self':'_blank')+'" rel="noopener noreferrer"><article class="card">'+image+'<div class="body"><span class="tag">'+esc(a.platform||'Games')+'</span><h2>'+esc(a.title)+'</h2><p>'+esc(a.excerpt||'Confira os detalhes na publicação original.')+'</p><div class="meta">'+esc(a.source||'Fonte original')+(date?' · '+esc(date):'')+'</div></div></article></a>';
+  const media=image||'<div class="thumb news-placeholder" aria-label="Imagem indisponível"><span>NINE</span></div>';
+  const card='<article class="card">'+media+'<div class="body"><span class="tag">'+esc(a.platform||'Games')+'</span><h2>'+esc(a.title)+'</h2><p>'+esc(a.excerpt||'Confira os detalhes na publicação original.')+'</p><div class="meta">'+esc(a.source||'Fonte original')+(date?' · '+esc(date):'')+' · '+(url?'LINK ORIGINAL':'LINK EM VERIFICAÇÃO')+'</div></div></article>';
+  return url?'<a class="card-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+card+'</a>':card;
  }).join(''):'<div class="empty">Nenhuma notícia recente nesta plataforma. Tente novamente mais tarde.</div>';
 }
 async function load(){
  try{
   const response=await fetch('./data/games-articles.json?t='+Date.now(),{cache:'no-store'});
-  if(!response.ok)throw new Error('Feed indisponível');
-  const data=await response.json();all=Array.isArray(data.articles)?data.articles:[];
-  all.sort((a,b)=>new Date(b.published_at||b.generated_at||0)-new Date(a.published_at||a.generated_at||0));
-  status.textContent='Matérias produzidas com apoio de IA · '+all.length+' publicações. Consulte a fonte original em cada matéria.';
+  const data=response.ok?await response.json():{articles:[]};
+  const articles=Array.isArray(data.articles)?data.articles:[];
+  const feedResponse=await fetch('./data/games-news.json?t='+Date.now(),{cache:'no-store'});
+  const feed=feedResponse.ok?await feedResponse.json():{items:[]};
+  const known=new Set(articles.map(a=>a.source_url).filter(Boolean));
+  const pending=(Array.isArray(feed.items)?feed.items:[]).filter(x=>!known.has(x.url)).map(x=>({
+   platform:x.platform,game:x.platform,title:x.title,excerpt:x.summary,source:x.source,
+   source_url:x.url,publisher_url:x.publisher_url||'',image_url:x.image_url,
+   published_at:x.published_at,brief_status:'pending'
+  }));
+  all=[...articles,...pending].sort((a,b)=>new Date(b.published_at||b.generated_at||0)-new Date(a.published_at||a.generated_at||0));
+  status.textContent='Matérias publicadas e manchetes em processamento · '+all.length+' publicações.';
   render();
  }catch(e){status.textContent='A coleta automática ainda não publicou as primeiras matérias.';news.innerHTML='<div class="empty">As notícias aparecerão aqui após a primeira execução da automação.</div>';}
 }
