@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Histórico de resultados de e-sports: partidas encerradas, placares e equipes de CS2, Valorant, League of Legends, Dota 2 e Rainbow Six Siege.">
+<meta name="theme-color" content="#080d18"><title>Resultados — NINE</title>
+<style>
+:root{--bg:#070b13;--panel:#101a2a;--line:#1c2c43;--text:#edf5ff;--muted:#91a3bb;--accent:#ffe600}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,rgba(255,230,0,.09),transparent 36%),var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(1180px,calc(100% - 32px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#080e19}.head{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:inline-flex;align-items:center;gap:9px;font-weight:900;letter-spacing:.08em}.nine-mark{width:25px;height:27px;display:block;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}.brand b,.back{color:var(--accent)}.back{font-size:.9rem}
+.hero{padding:42px 0 22px}.eyebrow{color:var(--accent);font-weight:900;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2.2rem,5vw,3.7rem);line-height:1.05;margin:9px 0}.intro{max-width:780px;color:var(--muted);margin:0}
+.toolbar{display:grid;grid-template-columns:minmax(220px,1.6fr) repeat(3,minmax(130px,1fr));gap:10px;margin:22px 0 12px}
+.control{width:100%;min-width:0;background:#0c1421;border:1px solid var(--line);border-radius:11px;padding:11px 13px;color:var(--text);outline:none}.control:focus{border-color:var(--accent)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0 20px}.filter{border:1px solid var(--line);background:#0c1421;color:#b8c9dc;border-radius:999px;padding:7px 13px;cursor:pointer;font-size:.78rem}.filter.active,.filter:hover{border-color:var(--game-primary,var(--accent));color:var(--game-primary,var(--accent));background:color-mix(in srgb,var(--game-primary,var(--accent)) 9%,transparent)}
+.filter[data-game="CS2"]{--game-primary:#ffe600}.filter[data-game="Valorant"]{--game-primary:#ff5ca8}.filter[data-game="League of Legends"]{--game-primary:#d4af37}.filter[data-game="Dota 2"]{--game-primary:#22c55e}.filter[data-game="Rainbow Six Siege"]{--game-primary:#ffe600}.filter[data-game="PUBG: Battlegrounds"]{--game-primary:#f59e0b}
+.status{font-size:.82rem;color:var(--muted);margin:0 0 15px}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.match{border:1px solid var(--line);border-top:3px solid var(--game-primary,var(--accent));border-radius:15px;background:linear-gradient(145deg,color-mix(in srgb,var(--game-primary,var(--accent)) 8%,#101a2a),#0b111c 62%);padding:15px;min-width:0}
+.match[data-game="CS2"]{--game-primary:#ffe600;--game-secondary:#3b82f6}.match[data-game="Valorant"]{--game-primary:#ff5ca8;--game-secondary:#a855f7}.match[data-game="League of Legends"]{--game-primary:#f8fafc;--game-secondary:#d4af37}.match[data-game="Dota 2"]{--game-primary:#22c55e;--game-secondary:#5eead4}.match[data-game="Rainbow Six Siege"]{--game-primary:#ffe600;--game-secondary:#111827}.match[data-game="PUBG: Battlegrounds"]{--game-primary:#f59e0b;--game-secondary:#475569}
+.match-top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.68rem;font-weight:900;letter-spacing:.09em;text-transform:uppercase}.game{color:var(--game-primary)}.date{color:var(--muted);font-weight:600;letter-spacing:0;text-transform:none}
+.teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:19px 0 14px}.team{display:flex;align-items:center;gap:9px;min-width:0;font-weight:800;font-size:.88rem}.team:last-child{justify-content:flex-end;text-align:right}.team-name{overflow-wrap:anywhere}.team img{width:34px;height:34px;object-fit:contain;flex:none}.score{font-size:1.35rem;font-weight:950;letter-spacing:.08em;white-space:nowrap}.score span{color:var(--muted);font-size:.8rem;padding:0 3px}.match-bottom{border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;gap:10px;align-items:center;color:var(--muted);font-size:.72rem}.winner{color:#63e6be;font-weight:800}.event{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.empty{grid-column:1/-1;border:1px dashed #34465d;border-radius:15px;padding:24px;color:var(--muted);text-align:center}
+.more-wrap{text-align:center;padding:22px 0 8px}.more{border:1px solid #66520f;background:linear-gradient(90deg,#ffb800,#ffe600);color:#07101c;border-radius:10px;padding:10px 18px;font-weight:900;cursor:pointer}.more[hidden]{display:none}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:20px 0;color:var(--muted);font-size:.76rem}
+@media(max-width:760px){.toolbar{grid-template-columns:1fr 1fr}.toolbar .searchbox{grid-column:1/-1}}@media(max-width:560px){.results{grid-template-columns:1fr}.hero{padding-top:30px}.head{min-height:66px}.team{font-size:.8rem}.team img{width:28px;height:28px}.match{padding:13px}}
+/* Tema global sincronizado entre páginas */
+:root{--theme-primary:#ffe600;--theme-secondary:#3b82f6;--theme-glow:rgba(255,230,0,.14)}
+body[data-theme="Valorant"]{--theme-primary:#ff5ca8;--theme-secondary:#a855f7;--theme-glow:rgba(255,92,168,.14)}
+body[data-theme="League of Legends"]{--theme-primary:#f8fafc;--theme-secondary:#d4af37;--theme-glow:rgba(212,175,55,.14)}
+body[data-theme="Dota 2"]{--theme-primary:#22c55e;--theme-secondary:#5eead4;--theme-glow:rgba(34,197,94,.14)}
+body[data-theme="Rainbow Six Siege"]{--theme-primary:#ffe600;--theme-secondary:#111827;--theme-glow:rgba(255,230,0,.14)}
+body[data-theme="PUBG: Battlegrounds"]{--theme-primary:#f59e0b;--theme-secondary:#475569;--theme-glow:rgba(245,158,11,.15)}
+body{background-image:radial-gradient(ellipse at 82% 0,var(--theme-glow),transparent 39%)}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="./"><svg class="nine-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 22 20 5Q21 3 23 6L29 20Q32 19 35 20L41 6Q43 3 44 5L51 22 48 38Q45 50 32 54Q19 50 16 38Z" fill="#70452f"/><path d="M18 23Q32 15 46 23L44 38Q41 47 32 50Q23 47 20 38Z" fill="#87583b"/><path d="M23 34Q32 29 41 34L38 42Q32 47 26 42Z" fill="#b07a53"/><path d="M25 30h1M38 30h1" stroke="#ead7c4" stroke-width="2.5" stroke-linecap="round"/><path d="M29 39Q32 41 35 39" fill="none" stroke="#3b241b" stroke-width="2" stroke-linecap="round"/><path d="M21 49Q32 45 43 49L49 62H15Z" fill="#70452f"/><path d="M28 50 32 56 36 50" fill="none" stroke="#b98a65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>NINE <b>/ RESULTADOS</b></span></a><a class="back" href="./campeonatos.html">Campeonatos ↗</a></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Histórico competitivo</div><h1>RESULTADOS <span style="color:var(--accent)">E-SPORTS</span></h1><p class="intro">Consulte partidas encerradas, placares e equipes. Pesquise por time, campeonato ou confronto e filtre por modalidade e período.</p></section>
+<div class="toolbar">
+<input class="control searchbox" id="search" type="search" placeholder="Buscar equipe, campeonato ou partida…" aria-label="Buscar resultados">
+<select class="control" id="game"><option value="">Todos os jogos</option><option>CS2</option><option>Valorant</option><option>League of Legends</option><option>Dota 2</option><option>Rainbow Six Siege</option><option>PUBG: Battlegrounds</option></select>
+<input class="control" id="from" type="date" aria-label="Data inicial">
+<input class="control" id="to" type="date" aria-label="Data final">
+</div>
+<div class="filters" id="quickFilters" aria-label="Filtrar período"><button class="filter active" data-days="0">Todo o histórico disponível</button><button class="filter" data-days="7">Últimos 7 dias</button><button class="filter" data-days="30">Últimos 30 dias</button></div>
+<div class="status" id="status" aria-live="polite">Carregando histórico de partidas…</div>
+<section class="results" id="results"><div class="empty">Consultando resultados…</div></section>
+<div class="more-wrap"><button class="more" id="more" hidden>Carregar mais resultados</button></div>
+</main>
+<footer><div class="wrap">NINE · Histórico de resultados fornecido pela PandaScore. A disponibilidade depende da cobertura e dos dados publicados pela fonte.</div></footer>
+<script>
+(function(){
+ const games=['CS2','Valorant','League of Legends','Dota 2','Rainbow Six Siege','PUBG: Battlegrounds'];
+ const $=id=>document.getElementById(id);let all=[],filtered=[],visible=30,quickDays=0,updated=null;
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const validDate=v=>{const d=v?new Date(v):null;return d&&!Number.isNaN(d.getTime())?d:null};
+ const fmt=v=>{const d=validDate(v);return d?d.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}):'Data não informada'};
+ const scoreFor=(m,team)=>{const r=(m.results||[]).find(x=>String(x.team_id)===String(team?.id));return r&&r.score!==null&&r.score!==undefined?r.score:'–'};
+ function card(m){
+  const ops=Array.isArray(m.opponents)?m.opponents:[],a=ops[0]||{},b=ops[1]||{};
+  const sa=scoreFor(m,a),sb=scoreFor(m,b),winner=m.winner_name||'';
+  const team=(t,score)=>'<div class="team">'+(t.image_url?'<img src="'+esc(t.image_url)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'">':'')+'<span class="team-name">'+esc(t.name||'Equipe')+'</span></div>';
+  const tournament=[m.league,m.serie,m.tournament].filter(Boolean).join(' · ');
+  return '<article class="match" data-game="'+esc(m.game||'')+'"><div class="match-top"><span class="game">'+esc(m.game||'E-sports')+'</span><time class="date" datetime="'+esc(m.begin_at||'')+'">'+fmt(m.begin_at)+'</time></div><div class="teams">'+team(a,sa)+'<div class="score">'+esc(sa)+'<span>×</span>'+esc(sb)+'</div>'+team(b,sb)+'</div><div class="match-bottom"><span class="event" title="'+esc(tournament||m.name||'')+'">'+esc(tournament||m.name||'Partida encerrada')+'</span><span class="winner">'+(winner?'Vitória: '+esc(winner):'Finalizada')+'</span></div></article>';
+ }
+ function apply(){
+  const q=$('search').value.trim().toLocaleLowerCase('pt-BR'),g=$('game').value,from=$('from').value,to=$('to').value;
+  let start=from?new Date(from+'T00:00:00'):null,end=to?new Date(to+'T23:59:59'):null;
+  if(!from&&!to&&quickDays){start=new Date(Date.now()-quickDays*86400000);}
+  filtered=all.filter(m=>{
+   if(g&&m.game!==g)return false;
+   const d=validDate(m.begin_at);if(start&&(!d||d<start))return false;if(end&&(!d||d>end))return false;
+   if(q){const hay=[m.name,m.game,m.league,m.serie,m.tournament,...(m.opponents||[]).map(t=>t.name),m.winner_name].join(' ').toLocaleLowerCase('pt-BR');if(!hay.includes(q))return false;}
+   return true;
+  }).sort((a,b)=>(validDate(b.begin_at)?.getTime()||0)-(validDate(a.begin_at)?.getTime()||0));
+  visible=30;render();
+ }
+ function render(){
+  const shown=filtered.slice(0,visible);$('results').innerHTML=shown.length?shown.map(card).join(''):'<div class="empty">Nenhum resultado encontrado com esses filtros. Tente outro jogo, equipe ou período.</div>';
+  $('status').textContent=filtered.length+' resultado(s) encontrado(s) · '+all.length+' partida(s) no histórico'+(updated?' · Atualizado em '+updated.toLocaleString('pt-BR'):'')+'.';
+  $('more').hidden=visible>=filtered.length;
+ }
+ async function load(){
+  try{
+   const response=await fetch('./data/past-matches.json?ts='+Date.now(),{cache:'no-store'});
+   if(!response.ok)throw new Error('Feed indisponível');
+   const data=await response.json();all=Array.isArray(data.matches)?data.matches.filter(m=>m&&m.status==='finished'):[];
+   updated=validDate(data.updated_at);
+   if(!all.length){$('status').textContent='O histórico foi carregado, mas ainda não há partidas finalizadas disponíveis.';$('results').innerHTML='<div class="empty">Novos resultados aparecerão aqui assim que forem publicados pela fonte.</div>';return;}
+   apply();
+  }catch(e){$('status').textContent='Não foi possível carregar o histórico de resultados.';$('results').innerHTML='<div class="empty">O feed de resultados está temporariamente indisponível. Tente novamente mais tarde.</div>';console.error('NINE Resultados:',e);}
+ }
+ ['search','game','from','to'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{quickDays=0;document.querySelectorAll('[data-days]').forEach(b=>b.classList.toggle('active',Number(b.dataset.days)===0));apply();}));
+ document.querySelectorAll('[data-days]').forEach(b=>b.addEventListener('click',()=>{quickDays=Number(b.dataset.days);$('from').value='';$('to').value='';document.querySelectorAll('[data-days]').forEach(x=>x.classList.toggle('active',x===b));apply();}));
+ $('more').addEventListener('click',()=>{visible+=30;render();});
+ const themes=games;let saved='default';try{saved=localStorage.getItem('nexoThemeGame')||'default';}catch(e){}if(themes.includes(saved))document.body.dataset.theme=saved;
+ load();
+})();
+</script>
+</body></html>
