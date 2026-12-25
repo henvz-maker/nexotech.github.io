@@ -293,13 +293,13 @@ def find_openverse_image(article):
 
 def fallback_brief(item):
     """Keep a sourced headline visible without inventing facts when RSS is thin."""
-    title = re.sub(r"\\s+", " ", str(item.get("title") or "")).strip()
+    title = re.sub(r"\s+", " ", str(item.get("title") or "")).strip()
     summary = re.sub(r"<[^>]+>", " ", str(item.get("summary") or ""))
-    summary = re.sub(r"\\s+", " ", summary).strip()
+    summary = re.sub(r"\s+", " ", summary).strip()
     summary = summary[:700]
     if summary and len(summary) >= 45:
         excerpt = summary
-        body = (summary + "\\n\\nEsta nota foi montada a partir do resumo disponibilizado no feed. "
+        body = (summary + "\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. "
                 "Consulte a publicação original para acompanhar a atualização completa.")
     else:
         excerpt = "Manchete identificada no feed; os detalhes ainda não foram confirmados."
