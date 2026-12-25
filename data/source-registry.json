@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "policy": {
+    "default_enabled": false,
+    "allowed_methods": [
+      "official_api",
+      "authorized_rss",
+      "permitted_scraping"
+    ],
+    "require_verified_permission": true,
+    "max_requests_per_minute_per_host": 6,
+    "respect_retry_after": true,
+    "never_bypass": [
+      "captcha",
+      "authentication",
+      "paywall",
+      "robots_or_access_controls",
+      "rate_limits"
+    ],
+    "store": [
+      "title",
+      "url",
+      "published_at",
+      "source",
+      "game",
+      "permitted_image_url"
+    ],
+    "content_rule": "Do not republish full articles. Link to the original source and write original summaries."
+  },
+  "sources": [
+    {
+      "id": "riot_esports_news",
+      "name": "Riot Games / LoL Esports",
+      "games": [
+        "league_of_legends",
+        "valorant"
+      ],
+      "method": "official_api_or_authorized_rss",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://lolesports.com/"
+    },
+    {
+      "id": "ubisoft_r6_esports",
+      "name": "Ubisoft / Rainbow Six Esports",
+      "games": [
+        "rainbow_six_siege"
+      ],
+      "method": "official_api_or_authorized_rss",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://www.ubisoft.com/"
+    },
+    {
+      "id": "valve_dota2",
+      "name": "Valve / Dota 2",
+      "games": [
+        "dota_2"
+      ],
+      "method": "official_api_or_authorized_rss",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://www.dota2.com/"
+    },
+    {
+      "id": "valve_cs2",
+      "name": "Valve / Counter-Strike",
+      "games": [
+        "cs2"
+      ],
+      "method": "official_api_or_authorized_rss",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://www.counter-strike.net/"
+    },
+    {
+      "id": "esl",
+      "name": "ESL",
+      "games": [
+        "cs2",
+        "dota_2",
+        "rainbow_six_siege"
+      ],
+      "method": "authorized_rss_or_api",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://www.esl.com/"
+    },
+    {
+      "id": "blast",
+      "name": "BLAST",
+      "games": [
+        "cs2"
+      ],
+      "method": "authorized_rss_or_api",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://blast.tv/"
+    },
+    {
+      "id": "pgl",
+      "name": "PGL",
+      "games": [
+        "cs2",
+        "dota_2"
+      ],
+      "method": "authorized_rss_or_api",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://www.pglesports.com/"
+    },
+    {
+      "id": "liquipedia",
+      "name": "Liquipedia",
+      "games": [
+        "cs2",
+        "league_of_legends",
+        "valorant",
+        "dota_2",
+        "rainbow_six_siege"
+      ],
+      "method": "official_api",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://liquipedia.net/"
+    },
+    {
+      "id": "dust2br",
+      "name": "Dust2 Brasil",
+      "games": [
+        "cs2"
+      ],
+      "method": "authorized_rss_or_permitted_scraping",
+      "status": "needs_review",
+      "enabled": false,
+      "url": "https://www.dust2.com.br/"
+    },
+    {
+      "id": "hltv",
+      "name": "HLTV",
+      "games": [
+        "cs2"
+      ],
+      "method": "permission_required",
+      "status": "excluded_pending_permission",
+      "enabled": false,
+      "url": "https://www.hltv.org/"
+    },
+    {
+      "id": "vlr",
+      "name": "VLR.gg",
+      "games": [
+        "valorant"
+      ],
+      "method": "permission_required",
+      "status": "excluded_pending_permission",
+      "enabled": false,
+      "url": "https://www.vlr.gg/"
+    }
+  ]
+}
