@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T23:34:53.812180+00:00",
-  "count": 1,
+  "updated_at": "2026-12-25T00:50:02.507686+00:00",
+  "count": 2,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVZMENMTERGX2I4THdMRlBXbG9vdTFkU2E1UGlUTm1KdTdXZVNTangycWlIcHBraTZwTG44WG5aeERJNkExemliWnhjd2U3WjFlaHF6ZFBCeTNsdkFHeWJ5SkNfQW9fbms0VlZnSWFHdEx0aVVCOGtVVDJvVDROVVBISFhqTGx1Z1VN?oc=5",
@@ -11,6 +11,16 @@
       "source": "Spike Chunsoft",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVZMENMTERGX2I4THdMRlBXbG9vdTFkU2E1UGlUTm1KdTdXZVNTangycWlIcHBraTZwTG44WG5aeERJNkExemliWnhjd2U3WjFlaHF6ZFBCeTNsdkFHeWJ5SkNfQW9fbms0VlZnSWFHdEx0aVVCOGtVVDJvVDROVVBISFhqTGx1Z1VN?oc=5",
       "published_at": "2026-12-23T01:50:17+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmpjWkY0V1JvRzlyR1RaMFB6a3owRlk3ZFZGRkVnQ2FmQmJveWFueDJ6THIzQ3dKWFpXV2tWTzhqWHN1OHhzMXoyREtoa3FWRWlrMllBcTlOcHJpYVA1QTFSNDQzc211RFltcXpySmx6QlE3NDIwSG1kSlJZeXU0UTlZYkVHVWFpVGFYby1QZGJ1Mlp3Uk54VFpQc0gzVklpeGFkMFU2RlY2eTVzUjZRd29HUDBNMVE?oc=5",
+      "platform": "Nintendo",
+      "game": "Nintendo",
+      "title": "Divinity: Original Sin 2 libera multiplayer entre gerações no PlayStation e Switch - Critical Hits",
+      "summary": " Divinity: Original Sin 2 libera multiplayer entre gerações no PlayStation e Switch   Critical Hits ",
+      "source": "Critical Hits",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmpjWkY0V1JvRzlyR1RaMFB6a3owRlk3ZFZGRkVnQ2FmQmJveWFueDJ6THIzQ3dKWFpXV2tWTzhqWHN1OHhzMXoyREtoa3FWRWlrMllBcTlOcHJpYVA1QTFSNDQzc211RFltcXpySmx6QlE3NDIwSG1kSlJZeXU0UTlZYkVHVWFpVGFYby1QZGJ1Mlp3Uk54VFpQc0gzVklpeGFkMFU2RlY2eTVzUjZRd29HUDBNMVE?oc=5",
+      "published_at": "2026-12-21T17:27:53+00:00"
     }
   ],
   "collection_notes": []

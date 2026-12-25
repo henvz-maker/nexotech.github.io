@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-24T23:35:00.156019+00:00",
-  "count": 3,
+  "updated_at": "2026-12-25T00:50:12.099562+00:00",
+  "count": 4,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmpjWkY0V1JvRzlyR1RaMFB6a3owRlk3ZFZGRkVnQ2FmQmJveWFueDJ6THIzQ3dKWFpXV2tWTzhqWHN1OHhzMXoyREtoa3FWRWlrMllBcTlOcHJpYVA1QTFSNDQzc211RFltcXpySmx6QlE3NDIwSG1kSlJZeXU0UTlZYkVHVWFpVGFYby1QZGJ1Mlp3Uk54VFpQc0gzVklpeGFkMFU2RlY2eTVzUjZRd29HUDBNMVE?oc=5",
+      "platform": "Nintendo",
+      "game": "Nintendo",
+      "title": "Divinity: Original Sin 2 libera multiplayer entre gerações",
+      "excerpt": "Recurso é anunciado para PlayStation e Switch, segundo o título da Critical Hits.",
+      "body": "Divinity: Original Sin 2 liberou multiplayer entre gerações no PlayStation e no Switch, informa o título publicado pelo site Critical Hits. O trecho disponível não traz detalhes adicionais sobre o recurso.",
+      "source": "Critical Hits",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmpjWkY0V1JvRzlyR1RaMFB6a3owRlk3ZFZGRkVnQ2FmQmJveWFueDJ6THIzQ3dKWFpXV2tWTzhqWHN1OHhzMXoyREtoa3FWRWlrMllBcTlOcHJpYVA1QTFSNDQzc211RFltcXpySmx6QlE3NDIwSG1kSlJZeXU0UTlZYkVHVWFpVGFYby1QZGJ1Mlp3Uk54VFpQc0gzVklpeGFkMFU2RlY2eTVzUjZRd29HUDBNMVE?oc=5",
+      "publisher_url": "https://criticalhits.com.br/games/divinity-original-sin-2-libera-multiplayer-entre-geracoes-no-playstation-e-switch/",
+      "published_at": "2026-12-21T17:27:53+00:00",
+      "generated_at": "2026-12-25T00:50:12.099480+00:00",
+      "image_url": "https://criticalhits.com.br/wp-content/uploads/2026/12/divinity-original-sin-2-libera-multiplayer-entre-geracoes-no-playstation-e-featured.jpg",
+      "image_credit": "Critical Hits",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcUV2YTloRFdoVzUxdDRjT1ZFOFNyNEJaX0s2VFk5NW53M3JmbXNxTmtoY2FtaVVQaU9jOFEyamhNQlpGU1BqemN1RmNNQ0pXQmQwS25LTlZUZmZpMndOckZnRkQxbkJmQzZMeF9HUGpnLXA0VWpsekMzQm9OVzBPMF95b0FVZ1RkdGpyUUMzX1VZdUl2LWF4bG9HNjBUQmt4a1RjOVNtLXAxLTQ4UmlFbGJIT2FhbjRFeUVzNw?oc=5",
       "platform": "Xbox",
