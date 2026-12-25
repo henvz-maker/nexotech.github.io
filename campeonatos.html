@@ -257,23 +257,35 @@ function render(){
  }
  document.querySelectorAll('.card[role="button"]').forEach(el=>{const go=()=>openTournament(el.dataset.id);el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
 }
+let loadingCalendar=false;
 async function load(){
+ if(loadingCalendar)return;
+ loadingCalendar=true;
  try{
-  const [r,p]=await Promise.all([
-   fetch('./data/tournaments.json?t='+Date.now(),{cache:'no-store'}),
-   fetch('./data/past-matches.json?t='+Date.now(),{cache:'no-store'})
+  const [calendarResult,matchesResult]=await Promise.allSettled([
+   fetch('./data/tournaments.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status+' no calendário');return r.json();}),
+   fetch('./data/past-matches.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status+' no histórico');return r.json();})
   ]);
-  if(!r.ok)throw new Error('Calendário indisponível');
-  const d=await r.json();all=Array.isArray(d.tournaments)?d.tournaments:[];
-  finishedAll=Array.isArray(d.finished_tournaments)?d.finished_tournaments:[];
-  if(p.ok){const pd=await p.json();pastMatchesAll=Array.isArray(pd.matches)?pd.matches:[];}
-  statusEl.textContent=(all.length+finishedAll.length)+' campeonato(s) no calendário · '+pastMatchesAll.length+' partidas encerradas'+(d.updated_at?' · Atualizado em '+new Date(d.updated_at).toLocaleString('pt-BR'):'')+'. Fonte: PandaScore.';
+  if(calendarResult.status!=='fulfilled')throw calendarResult.reason||new Error('Calendário indisponível');
+  const d=calendarResult.value;
+  if(!d||!Array.isArray(d.tournaments))throw new Error('Formato inválido em data/tournaments.json');
+  all=d.tournaments.filter(t=>t&&t.game&&t.name);
+  finishedAll=Array.isArray(d.finished_tournaments)?d.finished_tournaments.filter(t=>t&&t.game&&t.name):[];
+  let matchesWarning='';
+  if(matchesResult.status==='fulfilled'&&Array.isArray(matchesResult.value.matches)){
+   pastMatchesAll=matchesResult.value.matches;
+  }else{
+   matchesWarning=' · Histórico de partidas temporariamente indisponível';
+  }
+  statusEl.textContent=(all.length+finishedAll.length)+' campeonato(s) no calendário · '+pastMatchesAll.length+' partidas encerradas'+(d.updated_at?' · Atualizado em '+new Date(d.updated_at).toLocaleString('pt-BR'):'')+matchesWarning+'. Fonte: PandaScore.';
   render();
  }catch(e){
-  statusEl.textContent='Não foi possível carregar o calendário agora.';
-  running.innerHTML='<div class="empty">A coleta automática ainda está sendo configurada.</div>';
-  upcoming.innerHTML='<div class="empty">Tente novamente em alguns minutos.</div>';
- }
+  statusEl.textContent='Falha ao carregar campeonatos: '+(e&&e.message?e.message:'erro inesperado')+'. Os dados anteriores serão mantidos; tentando novamente.';
+  if(!all.length&&!finishedAll.length){
+   running.innerHTML='<div class="empty">Não foi possível carregar os dados agora. Atualizaremos automaticamente em alguns minutos.</div>';
+   upcoming.innerHTML='<div class="empty">Verifique sua conexão ou tente atualizar a página.</div>';
+  }else render();
+ }finally{loadingCalendar=false;}
 }
 document.getElementById('detailBackdrop').addEventListener('click',e=>{if(e.target.id==='detailBackdrop')closeTournament();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeTournament();});
 load().then(()=>{const requested=new URLSearchParams(location.search).get('id');if(requested)openTournament(requested);});setInterval(load,5*60*1000);
