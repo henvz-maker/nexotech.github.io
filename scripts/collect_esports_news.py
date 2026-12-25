@@ -39,6 +39,11 @@ FEEDS = {
         '"Rainbow Six Siege" esports',
         '"Rainbow Six Siege" esports Brasil',
     ],
+    "PUBG: Battlegrounds": [
+        '"PUBG: Battlegrounds" esports',
+        'PUBG esports tournament',
+        'PUBG esports Brasil',
+    ],
 }
 BASE = "https://news.google.com/rss/search"
 OUTPUT = Path("data/esports-news.json")
