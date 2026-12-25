@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="Status operacional e disponibilidade dos serviços do NINE.">
+<title>Status do sistema — NINE</title>
+<style>
+:root{color-scheme:dark;--bg:#070b13;--panel:#101a2a;--line:#1c2c43;--text:#edf5ff;--muted:#91a3bb;--accent:#ffe600;--green:#63e6be;--red:#ff647c;--yellow:#fbbf24}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% 0,rgba(255,230,0,.08),transparent 36%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1050px,calc(100% - 32px));margin:auto}
+header{border-bottom:1px solid var(--line);background:#080e19}.head{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:950;letter-spacing:.12em;font-size:1.15rem}.brand b{color:var(--accent)}.back{color:var(--accent);font-size:.85rem}
+main{padding:38px 0 55px}.eyebrow{color:var(--accent);font-size:.7rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:9px 0}.intro{color:var(--muted);max-width:690px;margin:0}
+.overview{margin:25px 0 20px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(135deg,#111e30,#0c1421);padding:20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.overview strong{display:block;font-size:1.15rem}.overview small{color:var(--muted)}.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:.78rem;font-weight:850}.dot{width:8px;height:8px;border-radius:50%;background:var(--yellow)}.healthy .dot{background:var(--green);box-shadow:0 0 12px var(--green)}.critical .dot{background:var(--red);box-shadow:0 0 12px var(--red)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{border:1px solid var(--line);border-radius:15px;background:linear-gradient(180deg,#101a2a,#0b111c);padding:16px;min-width:0}.card-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.card h2{font-size:.96rem;margin:0}.state{font-size:.68rem;font-weight:900;letter-spacing:.08em;color:var(--yellow)}.state.ok{color:var(--green)}.state.bad{color:var(--red)}.detail{font-size:.8rem;color:var(--muted);margin:8px 0 0;overflow-wrap:anywhere}
+.section{margin-top:30px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:13px}.section h2{font-size:1.2rem;margin:0}.section p{font-size:.8rem;color:var(--muted);margin:3px 0 0}
+.history{border:1px solid var(--line);border-radius:15px;overflow:hidden}.run{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 15px;border-bottom:1px solid var(--line);font-size:.82rem}.run:last-child{border-bottom:0}.run-info{min-width:0}.run-info strong{display:block}.run-info small{color:var(--muted)}.run-result{font-weight:900;font-size:.7rem;white-space:nowrap}.run-result.success{color:var(--green)}.run-result.failure{color:var(--red)}.run-result.pending{color:var(--yellow)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:#111e30;border-radius:10px;padding:9px 13px;font-size:.8rem;font-weight:800}.btn.primary{border-color:#776b18;color:var(--accent)}
+.note{margin-top:18px;padding:13px 15px;border:1px solid #5a4a12;background:#ffe6000a;border-radius:12px;color:#c9c4a0;font-size:.78rem}
+footer{border-top:1px solid var(--line);padding:20px 0;color:var(--muted);font-size:.75rem}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.overview{align-items:flex-start}.run{align-items:flex-start}.run-result{padding-top:3px}}
+</style>
+</head>
+<body>
+<header><div class="wrap head"><a class="brand" href="index.html">NINE<b>.</b></a><a class="back" href="index.html">← Voltar ao portal</a></div></header>
+<main class="wrap">
+<div class="eyebrow">Transparência operacional</div>
+<h1>Status do sistema</h1>
+<p class="intro">Acompanhe a disponibilidade das principais áreas do NINE, a atualização dos dados e as últimas verificações automáticas.</p>
+<section class="overview" aria-live="polite">
+<div><strong id="overall-title">Verificando serviços…</strong><small id="overall-sub">Consultando feeds e monitoramento automático.</small></div>
+<span class="pill" id="overall-pill"><i class="dot"></i><span id="overall-state">ANALISANDO</span></span>
+</section>
+<div class="grid" id="services">
+<div class="card"><div class="card-top"><h2>Partidas ao vivo</h2><span class="state">VERIFICANDO</span></div><p class="detail">Consultando atualização dos dados…</p></div>
+<div class="card"><div class="card-top"><h2>Campeonatos</h2><span class="state">VERIFICANDO</span></div><p class="detail">Consultando atualização dos dados…</p></div>
+<div class="card"><div class="card-top"><h2>Partidas finalizadas</h2><span class="state">VERIFICANDO</span></div><p class="detail">Consultando atualização dos dados…</p></div>
+<div class="card"><div class="card-top"><h2>Notícias de e-sports</h2><span class="state">VERIFICANDO</span></div><p class="detail">Consultando atualização dos dados…</p></div>
+<div class="card"><div class="card-top"><h2>Notícias de games</h2><span class="state">VERIFICANDO</span></div><p class="detail">Consultando atualização dos dados…</p></div>
+<div class="card"><div class="card-top"><h2>Matérias publicadas</h2><span class="state">VERIFICANDO</span></div><p class="detail">Consultando atualização dos dados…</p></div>
+</div>
+<section class="section">
+<div class="section-head"><div><h2>Monitoramento automático</h2><p>Execuções recentes do NINE Health no GitHub Actions.</p></div></div>
+<div class="history" id="history"><div class="run"><div class="run-info"><strong>Carregando histórico…</strong><small>Aguarde um instante.</small></div></div></div>
+<div class="actions"><a class="btn primary" href="https://github.com/henvz-maker/nexotech.github.io/actions/workflows/health-check.yml" target="_blank" rel="noopener">Abrir monitoramento completo ↗</a><button class="btn" id="refresh" type="button">Atualizar agora</button></div>
+</section>
+<div class="note">Os dados desta página são consultados diretamente dos feeds públicos e da API pública do GitHub. O histórico de execuções não substitui um serviço externo de monitoramento independente.</div>
+</main>
+<footer><div class="wrap">NINE Health · Monitoramento operacional do portal NINE</div></footer>
+<script>
+const $=s=>document.querySelector(s);
+const fmtDate=v=>{if(!v)return "Horário indisponível";const d=new Date(v);return d.toLocaleString("pt-BR",{dateStyle:"short",timeStyle:"short",timeZone:"America/Sao_Paulo"})+" (BRT)"};
+const ageText=m=>m<1?"agora":m<60?Math.round(m)+" min atrás":m<1440?Math.floor(m/60)+" h atrás":Math.floor(m/1440)+" d atrás";
+const feeds=[
+ {name:"Partidas ao vivo",file:"live-matches.json",key:"matches",max:30,nonempty:false},
+ {name:"Campeonatos",file:"tournaments.json",key:"tournaments",max:120,nonempty:true},
+ {name:"Partidas finalizadas",file:"past-matches.json",key:"matches",max:240,nonempty:false},
+ {name:"Notícias de e-sports",file:"esports-news.json",key:"items",max:240,nonempty:false},
+ {name:"Notícias de games",file:"games-news.json",key:"items",max:240,nonempty:false},
+ {name:"Matérias publicadas",file:"esports-articles.json",key:"articles",max:360,nonempty:false}
+];
+async function checkFeed(f){
+ const r=await fetch("data/"+f.file+"?t="+Date.now(),{cache:"no-store"});
+ if(!r.ok)throw Error("HTTP "+r.status);
+ const d=await r.json();if(!Array.isArray(d[f.key]))throw Error("Formato de dados inválido");
+ const date=new Date(d.updated_at);if(!d.updated_at||!Number.isFinite(date.getTime()))throw Error("Data de atualização inválida");
+ const mins=(Date.now()-date.getTime())/60000;
+ if(mins>f.max)throw Error("Dados desatualizados: "+ageText(mins));
+ if(mins< -10)throw Error("Data de atualização inválida");
+ if(f.nonempty&&!d[f.key].length)throw Error("Nenhum registro retornado");
+ if(typeof d.count==="number"&&d.count!==d[f.key].length)throw Error("Contagem de registros divergente");
+ return {ok:true,count:d[f.key].length,mins,updated:d.updated_at};
+}
+async function render(){
+ const results=await Promise.all(feeds.map(async f=>({feed:f,result:await checkFeed(f).catch(e=>({ok:false,error:e.message}))})));
+ $("#services").innerHTML=results.map(({feed,result})=>'<article class="card"><div class="card-top"><h2>'+feed.name+'</h2><span class="state '+(result.ok?"ok":"bad")+'">'+(result.ok?"OPERACIONAL":"ATENÇÃO")+'</span></div><p class="detail">'+(result.ok?result.count+" registros · atualizado "+ageText(result.mins)+" · "+fmtDate(result.updated):result.error)+'</p></article>').join("");
+ const bad=results.filter(x=>!x.result.ok).length;
+ $("#overall-title").textContent=bad?"Alguns serviços precisam de atenção":"Serviços de dados operacionais";
+ $("#overall-sub").textContent=(feeds.length-bad)+" de "+feeds.length+" feeds aprovados na consulta direta.";
+ $("#overall-state").textContent=bad?"ATENÇÃO":"OPERACIONAL";
+ $("#overall-pill").className="pill "+(bad?"critical":"healthy");
+}
+async function history(){
+ const box=$("#history");
+ try{
+  const r=await fetch("https://api.github.com/repos/henvz-maker/nexotech.github.io/actions/workflows/health-check.yml/runs?per_page=8",{headers:{Accept:"application/vnd.github+json"},cache:"no-store"});
+  if(!r.ok)throw Error("API GitHub respondeu HTTP "+r.status);
+  const d=await r.json();const runs=d.workflow_runs||[];
+  if(!runs.length)throw Error("Ainda não há execuções registradas.");
+  box.innerHTML=runs.map(x=>{const state=x.status==="completed"?(x.conclusion==="success"?"success":"failure"):"pending";const label=x.status==="completed"?(x.conclusion==="success"?"APROVADO":"FALHOU"):x.status==="in_progress"?"EM EXECUÇÃO":"NA FILA";return '<a class="run" href="'+x.html_url+'" target="_blank" rel="noopener"><div class="run-info"><strong>'+label+'</strong><small>'+fmtDate(x.created_at)+' · execução #'+x.run_number+'</small></div><span class="run-result '+state+'">VER DETALHES ↗</span></a>'}).join("");
+ }catch(e){box.innerHTML='<div class="run"><div class="run-info"><strong>Histórico indisponível no momento</strong><small>'+e.message+'</small></div></div>'}
+}
+async function refresh(){ $("#refresh").disabled=true;await Promise.all([render(),history()]);$("#refresh").disabled=false}
+$("#refresh").addEventListener("click",refresh);refresh();setInterval(refresh,60000);
+</script>
+</body></html>
