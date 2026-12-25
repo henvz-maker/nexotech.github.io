@@ -8,7 +8,7 @@ from pathlib import Path
 API="https://api.pandascore.co"
 TOKEN=os.environ.get("PANDASCORE_TOKEN","").strip()
 OUTPUT=Path("data/tournaments.json")
-GAMES={"counter-strike":"CS2","counter-strike 2":"CS2","cs:go":"CS2","league of legends":"League of Legends","lol":"League of Legends","valorant":"Valorant","dota 2":"Dota 2","dota2":"Dota 2","rainbow six siege":"Rainbow Six Siege","rainbow six":"Rainbow Six Siege","rainbow 6 siege":"Rainbow Six Siege"}
+GAMES={"counter-strike":"CS2","counter-strike 2":"CS2","cs:go":"CS2","league of legends":"League of Legends","lol":"League of Legends","valorant":"Valorant","dota 2":"Dota 2","dota2":"Dota 2","rainbow six siege":"Rainbow Six Siege","rainbow six":"Rainbow Six Siege","rainbow 6 siege":"Rainbow Six Siege","pubg":"PUBG: Battlegrounds","pubg: battlegrounds":"PUBG: Battlegrounds","playerunknown's battlegrounds":"PUBG: Battlegrounds"}
 
 def get_items(state):
     req=urllib.request.Request(f"{API}/tournaments/{state}?per_page=100",headers={"Accept":"application/json","Authorization":f"Bearer {TOKEN}","User-Agent":"NEXO-TECH-TournamentCalendar/2.0"})
@@ -71,7 +71,7 @@ def main():
             errors.append({"state":state,"error":type(exc).__name__}); print(f"Torneios {state}: {type(exc).__name__}: {exc}")
     tournaments=list(records.values()); tournaments.sort(key=lambda x:(x["status"]!="running",x.get("begin_at") or "9999"))
     payload={"updated_at":now.isoformat(),"provider":"PandaScore","count":len(tournaments),"tournaments":tournaments,
-      "coverage":{"games":["CS2","League of Legends","Valorant","Dota 2","Rainbow Six Siege"],"note":"Escudos, banners e elencos dependem dos campos fornecidos pela PandaScore para cada evento/equipe."},"errors":errors}
+      "coverage":{"games":["CS2","League of Legends","Valorant","Dota 2","Rainbow Six Siege","PUBG: Battlegrounds"],"note":"Escudos, banners e elencos dependem dos campos fornecidos pela PandaScore para cada evento/equipe."},"errors":errors}
     OUTPUT.parent.mkdir(parents=True,exist_ok=True); OUTPUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Feed salvo: {len(tournaments)} campeonato(s), {len(errors)} erro(s).")
 if __name__=="__main__": main()
