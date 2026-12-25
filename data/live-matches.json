@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T17:12:56.602701+00:00",
+  "updated_at": "2026-12-25T17:51:17.173040+00:00",
   "provider": "PandaScore",
   "count": 4,
   "matches": [
@@ -353,7 +353,7 @@
         },
         {
           "team_id": 139245,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CyberClash",
