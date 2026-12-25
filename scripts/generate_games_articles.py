@@ -5,7 +5,7 @@ import json, os
 from datetime import datetime, timezone
 from pathlib import Path
 from generate_esports_articles import (
-    load_json, generate, fallback_brief, resolve_publisher_url,
+    load_json, generate, fallback_brief, resolve_publisher_url, validate_publisher_url,
     find_article_image, find_commons_image, find_openverse_image
 )
 
@@ -24,8 +24,12 @@ def main():
     added=0
     for item in pending:
         try:
-            publisher_url=resolve_publisher_url(item["url"])
-            generated=generate(item,api_key)
+            publisher_url=validate_publisher_url(resolve_publisher_url(item["url"]))
+            try:
+                generated=generate(item,api_key)
+            except Exception as generation_error:
+                print(f"IA indisponível para '{item.get('title','')}': {type(generation_error).__name__}")
+                generated=None
             if not generated:
                 generated=fallback_brief(item)
                 print("Publicada como nota breve, sem ampliar fatos: "+item.get("title",""))
@@ -42,7 +46,7 @@ def main():
                 "game":item.get("platform","PC"),"title":generated["title"].strip(),
                 "excerpt":generated["excerpt"].strip(),"body":generated["body"].strip(),
                 "source":item.get("source","Fonte original"),"source_url":item["url"],
-                "publisher_url":publisher_url,"link_status":"resolved" if publisher_url else "unresolved",
+                "publisher_url":publisher_url,"link_status":"resolved" if publisher_url else "unavailable",
                 "brief_status":generated.get("brief_status","complete"),
                 "published_at":item.get("published_at"),
                 "generated_at":datetime.now(timezone.utc).isoformat()
@@ -62,8 +66,12 @@ def main():
         if not article.get("publisher_url"):
             direct=resolve_publisher_url(article.get("source_url"))
             if direct:
-                article["publisher_url"]=direct
-                article["link_status"]="resolved"
+                direct=validate_publisher_url(direct)
+                if direct:
+                    article["publisher_url"]=direct
+                    article["link_status"]="resolved"
+                else:
+                    article["link_status"]="unavailable"
     articles=articles[:300]
     OUTPUT.parent.mkdir(parents=True,exist_ok=True)
     OUTPUT.write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),

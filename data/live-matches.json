@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T15:39:08.560323+00:00",
+  "updated_at": "2026-12-25T15:00:06.478676+00:00",
   "provider": "PandaScore",
-  "count": 1,
+  "count": 3,
   "matches": [
     {
       "id": 1884275,
@@ -126,6 +126,154 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/epl_pro"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1894326,
+      "game": "Dota 2",
+      "name": "Upper Bracket Semifinals 1: Stariy Bog Club vs Daxak Club",
+      "status": "running",
+      "begin_at": "2026-12-25T13:04:29Z",
+      "scheduled_at": "2026-12-25T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+          "players": [
+            {
+              "id": 67857,
+              "name": "Davay_Po_novoY",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            }
+          ]
+        },
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+          "players": [
+            {
+              "id": 66167,
+              "name": "Eccobladee2k",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 66168,
+              "name": "MISOLO3",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67837,
+              "name": "R4DOM1R",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138727,
+          "score": 0
+        },
+        {
+          "team_id": 138719,
+          "score": 1
+        }
+      ],
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1894327,
+      "game": "Dota 2",
+      "name": "Upper Bracket Semifinals 2: NS Club vs GPK Club",
+      "status": "running",
+      "begin_at": "2026-12-25T13:04:30Z",
+      "scheduled_at": "2026-12-25T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
+          "players": [
+            {
+              "id": 69604,
+              "name": "ihuntnoobs",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            },
+            {
+              "id": 69607,
+              "name": "ГОРОХ",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            },
+            {
+              "id": 69631,
+              "name": "Balabama",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 0
+        },
+        {
+          "team_id": 139810,
+          "score": 1
+        }
+      ],
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/zarichw"
         }
       ],
       "url": null

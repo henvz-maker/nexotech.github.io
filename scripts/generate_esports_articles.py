@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate short, source-linked esports briefs from newly collected RSS items."""
 from __future__ import annotations
-import json, os, re, urllib.request, urllib.parse
+import json, os, re, html, urllib.request, urllib.parse
 from html.parser import HTMLParser
 from urllib.parse import urlparse
 from datetime import datetime, timezone
@@ -109,6 +109,34 @@ def resolve_publisher_url(article_url):
         return publisher_url
     except Exception as exc:
         print(f"Não foi possível resolver link do Google News: {type(exc).__name__}")
+        return None
+
+
+def validate_publisher_url(article_url):
+    """Check that a publisher URL resolves before making it clickable."""
+    if not article_url:
+        return None
+    parsed = urlparse(article_url)
+    if parsed.scheme != "https" or not parsed.hostname:
+        return None
+    request = urllib.request.Request(article_url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; NINE-NewsBot/1.0)",
+        "Range": "bytes=0-0",
+    })
+    try:
+        with urllib.request.urlopen(request, timeout=10) as response:
+            final_url = response.geturl()
+            final = urlparse(final_url)
+            if response.status < 400 and final.scheme == "https" and final.hostname:
+                return final_url
+            return None
+    except urllib.error.HTTPError as exc:
+        # Some publishers block automated readers but still serve human browsers.
+        if exc.code in (403, 405, 429):
+            return article_url
+        return None
+    except Exception as exc:
+        print(f"Link da fonte não validado: {type(exc).__name__}")
         return None
 
 
@@ -294,7 +322,7 @@ def find_openverse_image(article):
 def fallback_brief(item):
     """Keep a sourced headline visible without inventing facts when RSS is thin."""
     title = re.sub(r"\s+", " ", str(item.get("title") or "")).strip()
-    summary = re.sub(r"<[^>]+>", " ", str(item.get("summary") or ""))
+    summary = html.unescape(re.sub(r"<[^>]+>", " ", str(item.get("summary") or "")))
     summary = re.sub(r"\s+", " ", summary).strip()
     summary = summary[:700]
     if summary and len(summary) >= 45:
@@ -352,8 +380,12 @@ def main():
     added = 0
     for item in pending:
         try:
-            publisher_url = resolve_publisher_url(item["url"])
-            generated = generate(item, api_key)
+            publisher_url = validate_publisher_url(resolve_publisher_url(item["url"]))
+            try:
+                generated = generate(item, api_key)
+            except Exception as generation_error:
+                print(f"IA indisponível para '{item.get('title', '')}': {type(generation_error).__name__}")
+                generated = None
             if not generated:
                 generated = fallback_brief(item)
                 print("Publicada como nota breve, sem ampliar fatos: " + item.get("title", ""))
@@ -375,7 +407,7 @@ def main():
                 "title": generated["title"].strip(), "excerpt": generated["excerpt"].strip(),
                 "body": generated["body"].strip(), "source": item.get("source", "Fonte original"),
                 "source_url": item["url"], "publisher_url": publisher_url,
-                "link_status": "resolved" if publisher_url else "unresolved",
+                "link_status": "resolved" if publisher_url else "unavailable",
                 "brief_status": generated.get("brief_status", "complete"),
                 "published_at": item.get("published_at"),
                 "generated_at": datetime.now(timezone.utc).isoformat()
@@ -410,8 +442,12 @@ def main():
         if not publisher_url:
             publisher_url = resolve_publisher_url(article.get("source_url"))
             if publisher_url:
-                article["publisher_url"] = publisher_url
-                article["link_status"] = "resolved"
+                publisher_url = validate_publisher_url(publisher_url)
+                if publisher_url:
+                    article["publisher_url"] = publisher_url
+                    article["link_status"] = "resolved"
+                else:
+                    article["link_status"] = "unavailable"
         elif not article.get("link_status"):
             article["link_status"] = "resolved"
         if not current and publisher_url:
