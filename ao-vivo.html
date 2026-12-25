@@ -74,7 +74,7 @@ button:focus-visible,a:focus-visible{outline-color:var(--theme-secondary)}
 <body>
 <header><div class="wrap head"><a class="brand" href="./"><svg class="nine-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M13 22 20 5Q21 3 23 6L29 20Q32 19 35 20L41 6Q43 3 44 5L51 22 48 38Q45 50 32 54Q19 50 16 38Z" fill="#70452f"/><path d="M18 23Q32 15 46 23L44 38Q41 47 32 50Q23 47 20 38Z" fill="#87583b"/><path d="M23 34Q32 29 41 34L38 42Q32 47 26 42Z" fill="#b07a53"/><path d="M25 30h1M38 30h1" stroke="#ead7c4" stroke-width="2.5" stroke-linecap="round"/><path d="M29 39Q32 41 35 39" fill="none" stroke="#3b241b" stroke-width="2" stroke-linecap="round"/><path d="M21 49Q32 45 43 49L49 62H15Z" fill="#70452f"/><path d="M28 50 32 56 36 50" fill="none" stroke="#b98a65" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>NINE <b>/ AO VIVO</b></span></a><a class="back" href="./">← Voltar ao portal</a></div></header>
 <main class="wrap">
-<section class="hero"><div class="eyebrow">Central de partidas</div><h1>NEXO <span style="color:var(--accent)">AO VIVO</span></h1><p class="intro">Acompanhe partidas competitivas em andamento, equipes, campeonatos e placares disponibilizados pela PandaScore.</p></section>
+<section class="hero"><div class="eyebrow">Central de partidas</div><h1>NINE <span style="color:var(--accent)">AO VIVO</span></h1><p class="intro">Acompanhe partidas competitivas em andamento, equipes, campeonatos e placares disponibilizados pela PandaScore.</p></section>
 <div class="toolbar" id="filters" aria-label="Filtrar partidas por jogo"></div>
 <div class="status" id="status" aria-live="polite">Carregando partidas…</div>
 <section class="grid" id="matches"><div class="empty">Consultando partidas em andamento…</div></section>
@@ -122,8 +122,13 @@ function render(){
  }).join('');
 }
 async function load(){
+ let timeoutId;
  try{
-  const response=await fetch('./data/live-matches.json?t='+Date.now(),{cache:'no-store'});
+  const controller=new AbortController();
+  timeoutId=setTimeout(()=>controller.abort(),12000);
+  statusEl.textContent='Consultando partidas em andamento…';
+  const response=await fetch('./data/live-matches.json?t='+Date.now(),{cache:'no-store',signal:controller.signal});
+  clearTimeout(timeoutId);
   if(!response.ok)throw new Error('Feed ainda não publicado');
   const data=await response.json();allMatches=Array.isArray(data.matches)?data.matches:[];
   lastUpdate=data.updated_at?new Date(data.updated_at):null;
@@ -133,8 +138,18 @@ async function load(){
   render();
   const requested=new URLSearchParams(window.location.search).get('match');
   if(requested){const selected=allMatches.find(m=>String(m.id)===String(requested));if(selected)openMatchDetails(selected);}
- }catch(e){statusEl.textContent='Não foi possível carregar o feed de partidas.';target.innerHTML='<div class="empty">A integração está sendo configurada. Tente novamente em alguns minutos.</div>';}
+ }catch(e){
+  clearTimeout(timeoutId);
+  statusEl.textContent='Não foi possível carregar o feed de partidas.';
+  const reason=e&&e.name==='AbortError'?'A consulta excedeu 12 segundos. Verifique a conexão e tente novamente.':'A página não conseguiu acessar o arquivo de partidas.';
+  target.innerHTML='<div class="empty">'+esc(reason)+'</div>';
+  console.error('NINE Ao Vivo — erro ao carregar partidas:',e);
+ }
 }
+window.addEventListener('error',event=>{
+ statusEl.textContent='Ocorreu um erro ao executar a página de partidas.';
+ console.error('NINE Ao Vivo — erro de JavaScript:',event.error||event.message);
+});
 
 function openMatchDetails(match){
  const modal=document.getElementById('matchDetail'),body=document.getElementById('detailBody');
