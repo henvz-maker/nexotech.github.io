@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:36:12.234580+00:00",
+  "updated_at": "2026-12-25T10:33:53.226059+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -972,7 +972,7 @@
       "name": "Playoffs",
       "slug": "dota-2-winline-star-series-5-2026-playoffs",
       "game": "Dota 2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2026-12-25T10:00:00Z",
       "end_at": "2026-12-27T19:00:00Z",
       "prizepool": null,
