@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:17:07.710094+00:00",
+  "updated_at": "2026-12-25T21:54:42.860764+00:00",
   "provider": "PandaScore",
   "count": 2,
   "matches": [
@@ -159,7 +159,7 @@
       "results": [
         {
           "team_id": 138721,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 138727,
