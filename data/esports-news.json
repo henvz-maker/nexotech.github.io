@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-25T09:15:12.291282+00:00",
-  "count": 3,
+  "updated_at": "2026-12-25T10:16:16.352708+00:00",
+  "count": 4,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
+      "game": "CS2",
+      "title": "Counter Strike 2: jogador da FURIA é eleito o 19° melhor do mundo em 2026 - Rádio Itatiaia",
+      "summary": " Counter Strike 2: jogador da FURIA é eleito o 19° melhor do mundo em 2026 &nbsp;&nbsp; Rádio Itatiaia ",
+      "source": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjNFNFJrM1ZuY0xVdTZHOVo0encxb21aSFdoQWJHaUhHWkwwMDA2bnJYWHh4ODh3LWNjOGZkdW9JcTB1QlV6bWJGZ003UElwVzNhYTNPODBWWlRGQ0otNkJsRnNUNHdzYm1QMkV6MFp1WkVxa3FZeHVCT1BhQlB4S296dC0tazFhNEFMMnBNLUd3WG1yWjByN29OQjRBQmJsUlpvMkpvWVJvbnFqUllEcHp2dU92N3oy?oc=5",
+      "published_at": "2026-12-24T19:15:17+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5wQ2JocUhVdGJrUVJTelc4bE5Dbzk4T2twSkg3NUFzTFlUdHhzZDJrWEtxNzkxZ3JpS0VJ?oc=5",
       "game": "Valorant",
@@ -34,6 +44,8 @@
     }
   ],
   "collection_notes": [
-    "CS2: HTTPError"
+    "Valorant: HTTPError",
+    "Rainbow Six Siege: HTTPError",
+    "PUBG: Battlegrounds: HTTPError"
   ]
 }
