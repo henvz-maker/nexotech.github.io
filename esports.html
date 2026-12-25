@@ -101,7 +101,7 @@ function render(){
  });
  news.innerHTML=list.length?list.map(x=>{
   const destination=typeof x.url==='string'&&/^https?:\/\//i.test(x.url)?x.url:'';
-  const image=x.image_url&&(x.image_url.startsWith('https://')||x.image_url.startsWith('http://'))?'<img class="news-thumb" src="'+esc(x.image_url)+'" alt="Imagem da notícia: '+esc(x.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':'';
+  const image=x.image_url&&(x.image_url.startsWith('https://')||x.image_url.startsWith('http://'))?'<img class="news-thumb" src="'+esc(x.image_url)+'" alt="Imagem da notícia: '+esc(x.title)+'" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='&lt;div class=&quot;news-thumb news-placeholder&quot;&gt;NINE&lt;/div&gt;'">':'';
   const date=x.published_at&& !Number.isNaN(new Date(x.published_at).getTime())?new Date(x.published_at).toLocaleString('pt-BR'):'';
   const media=image||'<div class="news-thumb news-placeholder" aria-label="Imagem indisponível"><span>NINE</span></div>';
   const card='<article class="card" data-game="'+esc(x.game)+'">'+media+'<div class="card-content"><span class="tag">'+esc(x.game)+'</span><h2>'+esc(x.title)+'</h2><p>'+esc(x.summary||'Leia os detalhes na publicação original.')+'</p><div class="meta"><span>'+esc(x.source||'Fonte original')+(date?' · '+esc(date):'')+'</span><span class="read">'+(destination?'LER NA FONTE ↗':(x.brief_status==='pending'?'LINK EM VERIFICAÇÃO':'FONTE INDISPONÍVEL'))+'</span></div></div></article>';
