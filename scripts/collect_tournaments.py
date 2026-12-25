@@ -44,7 +44,7 @@ def simplify(t,state):
     teams=[x for x in (clean_team(item) for item in raw_teams) if x]
     return {
       "id":t.get("id"),"name":t.get("name") or t.get("slug") or "Campeonato sem nome","slug":t.get("slug"),"game":game,
-      "status":"running" if state=="running" else "upcoming","begin_at":t.get("begin_at"),"end_at":t.get("end_at"),
+      "status":state if state in ("running","upcoming","finished") else "upcoming","begin_at":t.get("begin_at"),"end_at":t.get("end_at"),
       "prizepool":t.get("prizepool"),"tier":t.get("tier"),"league":league.get("name"),"serie":serie.get("full_name") or serie.get("name"),
       "location":loc.get("country") or loc.get("name") or loc.get("city"),"venue":loc.get("venue"),
       "team_count":len(teams) if teams else t.get("teams_count"),"teams":teams[:32],
