@@ -1,128 +1,8 @@
 {
-  "updated_at": "2026-12-25T12:22:33.354465+00:00",
+  "updated_at": "2026-12-25T13:24:30.698809+00:00",
   "provider": "PandaScore",
-  "count": 4,
+  "count": 6,
   "matches": [
-    {
-      "id": 1876607,
-      "game": "Dota 2",
-      "name": "Upper Bracket Semifinals 1: RISE vs LEGION",
-      "status": "running",
-      "begin_at": "2026-12-25T10:06:42Z",
-      "scheduled_at": "2026-12-25T10:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139671,
-          "name": "RISE",
-          "acronym": "RISE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
-          "players": [
-            {
-              "id": 9379,
-              "name": "Tims",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9379/ezgif_7346952ac5fe0778.png",
-              "nationality": "PH",
-              "role": "4"
-            },
-            {
-              "id": 9381,
-              "name": "Raven",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9381/68b0b966c0097543de19f55efba90d08050711cb.png",
-              "nationality": "PH",
-              "role": "3"
-            },
-            {
-              "id": 9385,
-              "name": "MidOne",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9385/29e04fc76e5806c2cad3abef66a2354f9fb2868e.png",
-              "nationality": "MY",
-              "role": "2"
-            },
-            {
-              "id": 9831,
-              "name": "xNova",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9831/32503839_876856075840540_7203690848758792192_n_removebg_preview.png",
-              "nationality": "MY",
-              "role": "5"
-            },
-            {
-              "id": 25974,
-              "name": "Ghost",
-              "image_url": null,
-              "nationality": "MY",
-              "role": "1"
-            }
-          ]
-        },
-        {
-          "id": 139340,
-          "name": "LEGION",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
-          "players": [
-            {
-              "id": 9993,
-              "name": "Zayac",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9993/pic_20170508_380x460_3264852468.png",
-              "nationality": "KG",
-              "role": "4"
-            },
-            {
-              "id": 24495,
-              "name": "Malik",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": "3"
-            },
-            {
-              "id": 28042,
-              "name": "Copy",
-              "image_url": null,
-              "nationality": "DE",
-              "role": "2"
-            },
-            {
-              "id": 37208,
-              "name": "Xakoda",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            },
-            {
-              "id": 38393,
-              "name": "DarkLord^",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/38393/darklord__2024_9_pandas.png",
-              "nationality": "UA",
-              "role": "1"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139671,
-          "score": 0
-        },
-        {
-          "team_id": 139340,
-          "score": 1
-        }
-      ],
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1885239,
       "game": "CS2",
@@ -445,7 +325,7 @@
         },
         {
           "team_id": 139664,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Esports Pro Circuit ",
@@ -462,6 +342,253 @@
           "language": "en",
           "main": false,
           "url": "https://www.twitch.tv/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1876609,
+      "game": "Dota 2",
+      "name": "Lower Bracket Round 1 Match 1: V vs YeS",
+      "status": "running",
+      "begin_at": "2026-12-25T13:03:12Z",
+      "scheduled_at": "2026-12-25T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 10006,
+              "name": "Palantimos",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10006/pic-20170922-800x500-6370371622.png",
+              "nationality": "BY",
+              "role": "3"
+            },
+            {
+              "id": 10416,
+              "name": "Ponlo",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10416/ponlo.png",
+              "nationality": "SG",
+              "role": "4"
+            },
+            {
+              "id": 21888,
+              "name": "Mo13ei",
+              "image_url": null,
+              "nationality": "DE",
+              "role": "2"
+            },
+            {
+              "id": 37816,
+              "name": "Nande",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/37816/600px_nande_2022_monaspa.png",
+              "nationality": "GE",
+              "role": "1"
+            },
+            {
+              "id": 56181,
+              "name": "help urself",
+              "image_url": null,
+              "nationality": "PL",
+              "role": "5"
+            }
+          ]
+        },
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "players": [
+            {
+              "id": 37182,
+              "name": "Shigetsu",
+              "image_url": null,
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 51355,
+              "name": "Rain",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139662,
+          "score": 0
+        },
+        {
+          "team_id": 1931,
+          "score": 0
+        }
+      ],
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epldota_en2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1894326,
+      "game": "Dota 2",
+      "name": "Upper Bracket Semifinals 1: Stariy Bog Club vs Daxak Club",
+      "status": "running",
+      "begin_at": "2026-12-25T13:04:29Z",
+      "scheduled_at": "2026-12-25T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
+          "players": [
+            {
+              "id": 67857,
+              "name": "Davay_Po_novoY",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            }
+          ]
+        },
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+          "players": [
+            {
+              "id": 66167,
+              "name": "Eccobladee2k",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 66168,
+              "name": "MISOLO3",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67837,
+              "name": "R4DOM1R",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138727,
+          "score": 0
+        },
+        {
+          "team_id": 138719,
+          "score": 0
+        }
+      ],
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1894327,
+      "game": "Dota 2",
+      "name": "Upper Bracket Semifinals 2: NS Club vs GPK Club",
+      "status": "running",
+      "begin_at": "2026-12-25T13:04:30Z",
+      "scheduled_at": "2026-12-25T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
+          "players": [
+            {
+              "id": 69604,
+              "name": "ihuntnoobs",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            },
+            {
+              "id": 69607,
+              "name": "ГОРОХ",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            },
+            {
+              "id": 69631,
+              "name": "Balabama",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 0
+        },
+        {
+          "team_id": 139810,
+          "score": 0
+        }
+      ],
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/zarichw"
         }
       ],
       "url": null
