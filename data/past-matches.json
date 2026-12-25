@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T04:42:54.550282+00:00",
+  "updated_at": "2026-12-25T04:43:26.922436+00:00",
   "provider": "PandaScore",
   "count": 3,
   "matches": [
@@ -8,7 +8,7 @@
       "name": "TheChampionGG vs BBV",
       "game": "CS2",
       "status": "finished",
-      "begin_at": null,
+      "begin_at": "2026-12-11T14:00:00Z",
       "end_at": null,
       "league": "United21",
       "serie": "Season 60 2026",
@@ -45,7 +45,7 @@
       "name": "Upper Bracket Semifinal 2: XE vs MFT",
       "game": "Valorant",
       "status": "finished",
-      "begin_at": null,
+      "begin_at": "2026-11-28T11:00:00Z",
       "end_at": null,
       "league": "VCT",
       "serie": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
@@ -82,7 +82,7 @@
       "name": "Upper Bracket Semifinal 1: Fourdaboy vs GODX",
       "game": "Valorant",
       "status": "finished",
-      "begin_at": null,
+      "begin_at": "2026-11-28T11:00:00Z",
       "end_at": null,
       "league": "VCT",
       "serie": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
