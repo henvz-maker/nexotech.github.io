@@ -1,0 +1,51 @@
+name: Validar correções de notícias
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/generate_esports_articles.py'
+      - 'scripts/generate_games_articles.py'
+      - 'esports.html'
+      - 'games.html'
+      - 'index.html'
+      - '.github/workflows/news-validation.yml'
+  push:
+    branches:
+      - '**'
+    paths:
+      - 'scripts/generate_esports_articles.py'
+      - 'scripts/generate_games_articles.py'
+      - 'esports.html'
+      - 'games.html'
+      - 'index.html'
+      - '.github/workflows/news-validation.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validar sintaxe dos geradores
+        run: python -m py_compile scripts/generate_esports_articles.py scripts/generate_games_articles.py
+      - name: Conferir recursos editoriais
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          esports = Path("scripts/generate_esports_articles.py").read_text(encoding="utf-8")
+          games = Path("scripts/generate_games_articles.py").read_text(encoding="utf-8")
+          assert "def validate_publisher_url" in esports
+          assert "def fallback_brief" in esports
+          assert "find_commons_image" in games and "find_openverse_image" in games
+          for page in ("esports.html", "games.html", "index.html"):
+              page_text = Path(page).read_text(encoding="utf-8")
+              assert "news-placeholder" in page_text
+          print("Validações editoriais concluídas.")
+          PY
