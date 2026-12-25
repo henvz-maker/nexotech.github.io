@@ -1,71 +1,8 @@
 {
-  "updated_at": "2026-12-25T19:21:58.031860+00:00",
+  "updated_at": "2026-12-25T19:59:18.834536+00:00",
   "provider": "PandaScore",
   "count": 3,
   "matches": [
-    {
-      "id": 1872360,
-      "game": "Dota 2",
-      "name": "YeS vs 4P",
-      "status": "running",
-      "begin_at": "2026-12-25T16:02:09Z",
-      "scheduled_at": "2026-12-25T16:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 1931,
-          "name": "Yellow Submarine",
-          "acronym": "YeS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-          "players": [
-            {
-              "id": 37182,
-              "name": "Shigetsu",
-              "image_url": null,
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 51355,
-              "name": "Rain",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            }
-          ]
-        },
-        {
-          "id": 135855,
-          "name": "4Pirates",
-          "acronym": "4P",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 1931,
-          "score": 1
-        },
-        {
-          "team_id": 135855,
-          "score": 1
-        }
-      ],
-      "league": "CIS Battle",
-      "serie": "Season 5 2026",
-      "tournament": "Group Stage",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1876610,
       "game": "Dota 2",
@@ -166,7 +103,7 @@
       "results": [
         {
           "team_id": 139517,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139339,
@@ -238,6 +175,90 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1872333,
+      "game": "Dota 2",
+      "name": "Z10 vs Mnsp",
+      "status": "running",
+      "begin_at": "2026-12-25T19:48:34Z",
+      "scheduled_at": "2026-12-25T20:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "acronym": "Z10",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+          "players": [
+            {
+              "id": 10724,
+              "name": "Nefrit",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10724/nefrit_extremum_2021.png",
+              "nationality": "UA",
+              "role": "3"
+            },
+            {
+              "id": 33879,
+              "name": "Worick",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 36283,
+              "name": "desire",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/36283/ezgif_2_4257ca9d00.png",
+              "nationality": "GR",
+              "role": "4"
+            },
+            {
+              "id": 54802,
+              "name": "dream`",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/54802/600px_dream__star_ladder_minor_s3.png",
+              "nationality": "KG",
+              "role": "1"
+            },
+            {
+              "id": 58110,
+              "name": "mrls",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "4"
+            }
+          ]
+        },
+        {
+          "id": 129880,
+          "name": "Monaspa",
+          "acronym": "Mnsp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135854,
+          "score": 0
+        },
+        {
+          "team_id": 129880,
+          "score": 0
+        }
+      ],
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Group Stage",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/cisdota2"
         }
       ],
       "url": null
