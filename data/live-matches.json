@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T05:26:24.424399+00:00",
+  "updated_at": "2026-12-26T06:10:11.810441+00:00",
   "provider": "PandaScore",
-  "count": 1,
+  "count": 2,
   "matches": [
     {
       "id": 1872191,
@@ -79,7 +79,7 @@
         },
         {
           "team_id": 138494,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "ESL Challenger China",
@@ -96,6 +96,138 @@
           "language": "en",
           "main": true,
           "url": "https://www.twitch.tv/bkop"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1865915,
+      "game": "CS2",
+      "name": "Winners match: 5S vs WXM",
+      "status": "running",
+      "begin_at": "2026-12-26T05:33:54Z",
+      "scheduled_at": "2026-12-26T05:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "players": [
+            {
+              "id": 24513,
+              "name": "neuz",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 26684,
+              "name": "rate",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 26740,
+              "name": "clouden",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 39181,
+              "name": "ariucle",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 51801,
+              "name": "hoolig4n",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
+          "players": [
+            {
+              "id": 68472,
+              "name": "Genxiu",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68473,
+              "name": "1romma",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68474,
+              "name": "outccc",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68475,
+              "name": "Kinatie",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68476,
+              "name": "Currant",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 69239,
+              "name": "Liesr",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138284,
+          "score": 1
+        },
+        {
+          "team_id": 139430,
+          "score": 0
+        }
+      ],
+      "league": "VOID Masters",
+      "serie": "2026",
+      "tournament": "Group B",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/vlark"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://www.twitch.tv/vanfantv"
         }
       ],
       "url": null
