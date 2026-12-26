@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T10:38:44.298765+00:00",
+  "updated_at": "2026-12-26T11:13:23.993336+00:00",
   "provider": "PandaScore",
-  "count": 7,
+  "count": 3,
   "matches": [
     {
       "id": 1872367,
@@ -47,215 +47,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1872186,
-      "game": "Dota 2",
-      "name": "Upper Bracket Final: Xtreme vs TT",
-      "status": "running",
-      "begin_at": "2026-12-26T08:50:43Z",
-      "scheduled_at": "2026-12-26T08:45:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 128329,
-          "name": "Xtreme Gaming",
-          "acronym": "Xtreme",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
-          "players": [
-            {
-              "id": 9416,
-              "name": "BoBoKa",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9416/4_xw1nv_z.png",
-              "nationality": "CN",
-              "role": "5"
-            },
-            {
-              "id": 9530,
-              "name": "XinQ",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9530/600px_xin_q_serenity.png",
-              "nationality": "CN",
-              "role": "4"
-            },
-            {
-              "id": 9916,
-              "name": "Ame",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9916/ame_lgd_removebg_preview.png",
-              "nationality": "CN",
-              "role": "1"
-            },
-            {
-              "id": 10081,
-              "name": "Xm",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/10081/600px_xm_dream_league_s11.png",
-              "nationality": "CN",
-              "role": "2"
-            },
-            {
-              "id": 36301,
-              "name": "Zeal",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/36301/zeal.png",
-              "nationality": "MY",
-              "role": "3"
-            }
-          ]
-        },
-        {
-          "id": 136140,
-          "name": "Team Tidebound",
-          "acronym": "TT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
-          "players": [
-            {
-              "id": 9481,
-              "name": "Yang",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9481/675px_yang_2022_vici_gaming.png",
-              "nationality": "CN",
-              "role": "3"
-            },
-            {
-              "id": 9537,
-              "name": "y`",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9537/t_tg_u_ezg.png",
-              "nationality": "CN",
-              "role": "5"
-            },
-            {
-              "id": 15535,
-              "name": "NothingToSay",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/15535/obf_lkqk.png",
-              "nationality": "MY",
-              "role": "2"
-            },
-            {
-              "id": 18436,
-              "name": "planet",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/18436/900px_pl_anet_2021_phoenix_gaming.png",
-              "nationality": "CN",
-              "role": "4"
-            },
-            {
-              "id": 27153,
-              "name": "shiro",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/27153/600px_shiro_2021_phoenix_gaming.png",
-              "nationality": "CN",
-              "role": "1"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 128329,
-          "score": 1
-        },
-        {
-          "team_id": 136140,
-          "score": 0
-        }
-      ],
-      "league": "ESL Challenger China",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/kdacast"
-        },
-        {
-          "language": "zh",
-          "main": false,
-          "url": "https://www.douyu.com/3811559"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1885233,
-      "game": "CS2",
-      "name": "Upper Bracket Final: KOMANDA vs EAC",
-      "status": "running",
-      "begin_at": "2026-12-26T09:15:02Z",
-      "scheduled_at": "2026-12-26T09:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139741,
-          "name": "KOMANDA",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 138685,
-          "name": "Esport Academy Copenhagen",
-          "acronym": "EAC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
-          "players": [
-            {
-              "id": 41055,
-              "name": "LethJ",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 60101,
-              "name": "GA1De",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 61244,
-              "name": "ETYYY",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 64222,
-              "name": "Z1noz",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 65405,
-              "name": "Fallis",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139741,
-          "score": 1
-        },
-        {
-          "team_id": 138685,
-          "score": 0
-        }
-      ],
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/united21_en"
         }
       ],
       "url": null
@@ -360,7 +151,7 @@
       "results": [
         {
           "team_id": 137540,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139814,
@@ -383,90 +174,6 @@
           "url": "https://kick.com/epc_en"
         }
       ],
-      "url": null
-    },
-    {
-      "id": 1896947,
-      "game": "CS2",
-      "name": "Round of 16 Match 5: APG vs STRASHLIKI",
-      "status": "running",
-      "begin_at": "2026-12-26T09:44:20Z",
-      "scheduled_at": "2026-12-26T09:40:00Z",
-      "match_type": "best_of",
-      "number_of_games": 1,
-      "opponents": [
-        {
-          "id": 139828,
-          "name": "APG",
-          "acronym": "APG",
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 139829,
-          "name": "STRASHLIKI",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139828,
-          "score": 0
-        },
-        {
-          "team_id": 139829,
-          "score": 0
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [],
-      "url": null
-    },
-    {
-      "id": 1896950,
-      "game": "CS2",
-      "name": "Round of 16 Match 8: RCSF x crazytime vs Nightmare Esports",
-      "status": "running",
-      "begin_at": "2026-12-26T09:44:23Z",
-      "scheduled_at": "2026-12-26T09:40:00Z",
-      "match_type": "best_of",
-      "number_of_games": 1,
-      "opponents": [
-        {
-          "id": 139831,
-          "name": "RCSF x crazytime",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 139832,
-          "name": "Nightmare Esports",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139831,
-          "score": 0
-        },
-        {
-          "team_id": 139832,
-          "score": 0
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [],
       "url": null
     },
     {
@@ -573,7 +280,7 @@
         },
         {
           "team_id": 139517,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "EPL Masters",
