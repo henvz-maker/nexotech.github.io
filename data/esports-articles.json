@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-26T17:28:19.557074+00:00",
-  "count": 17,
+  "updated_at": "2026-12-26T18:00:07.196750+00:00",
+  "count": 18,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3EyQm9BQXVYVDZYVjR3WFpPWDV2MlNVYUpzZnVKY3NHQ2pVbGZNRUNZTUdtbk9DVDVTdi1GQmczNWhITk1VYUU5Rkx2OHROeHdPYmhYVGJMck1Fckx5eElFYkFNYUd4V1kwWXpRVFF0ZmpaZzhyR19BNzZCd2E1ZHU3ejFXV0MxNkkwdEZDQ2RzWWJucHNMSFBmX3g?oc=5",
+      "game": "Dota 2",
+      "title": "Dota 2: todos os campeões dos grandes torneios de 2026 - games.gg",
+      "excerpt": "Dota 2: todos os campeões dos grandes torneios de 2026 games.gg",
+      "body": "Dota 2: todos os campeões dos grandes torneios de 2026 games.gg\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3EyQm9BQXVYVDZYVjR3WFpPWDV2MlNVYUpzZnVKY3NHQ2pVbGZNRUNZTUdtbk9DVDVTdi1GQmczNWhITk1VYUU5Rkx2OHROeHdPYmhYVGJMck1Fckx5eElFYkFNYUd4V1kwWXpRVFF0ZmpaZzhyR19BNzZCd2E1ZHU3ejFXV0MxNkkwdEZDQ2RzWWJucHNMSFBmX3g?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/dota-2/guides/dota-2-todos-os-campe%C3%B5es-dos-grandes-torneios-de-2026/",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-26T15:55:17+00:00",
+      "generated_at": "2026-12-26T18:00:07.123458+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=dota-2-todos-os-campe%C3%B5es-dos-grandes-torneios-de-2026&lang=pt-BR&u=tqntqf&v=3",
+      "image_credit": "games.gg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmlpWDZkUDEybF9QMmRmbnFEeTJfY1RuV1l3eGpkWFg5SHlFb0sxZnNVa0k2T0tVLVFWSXFiQ2ZVVkloeDZFSUpxQ20wRzdCOW5NX0JKNEs0QU0zUnVWWVJLUkRXMmdwckVMSWJpSWJ0UW9QUW1KZHFhTHNCbEZQOTRqeGNuTGZBT1R4RU8wWXItT3VrOG5MTzBlaHhBR0I3cHU0MnIyczY3QURPYjhhZE1rSWw5WFUtY2c0RnJrU3VRWUVCbHF4TA?oc=5",
       "game": "CS2",
