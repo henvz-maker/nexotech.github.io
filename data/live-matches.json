@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T16:59:29.246605+00:00",
+  "updated_at": "2026-12-26T17:32:45.427984+00:00",
   "provider": "PandaScore",
-  "count": 8,
+  "count": 5,
   "matches": [
     {
       "id": 1872369,
@@ -140,263 +140,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1896955,
-      "game": "CS2",
-      "name": "Semifinal 1: mskLANERS vs VP.P",
-      "status": "running",
-      "begin_at": "2026-12-26T14:21:41Z",
-      "scheduled_at": "2026-12-26T14:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "acronym": "VP.P",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
-          "players": [
-            {
-              "id": 56819,
-              "name": "TriBorgg1",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 61353,
-              "name": "rokilan",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64312,
-              "name": "fudzhy",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64313,
-              "name": "dep999",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64314,
-              "name": "Swem",
-              "image_url": null,
-              "nationality": "BY",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 1
-        },
-        {
-          "team_id": 127899,
-          "score": 1
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/lockstocky"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1896212,
-      "game": "Dota 2",
-      "name": "V vs Pandilo Brothers",
-      "status": "running",
-      "begin_at": "2026-12-26T15:29:59Z",
-      "scheduled_at": "2026-12-26T15:30:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139662,
-          "name": "V",
-          "acronym": null,
-          "image_url": null,
-          "players": [
-            {
-              "id": 10006,
-              "name": "Palantimos",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/10006/pic-20170922-800x500-6370371622.png",
-              "nationality": "BY",
-              "role": "3"
-            },
-            {
-              "id": 10416,
-              "name": "Ponlo",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/10416/ponlo.png",
-              "nationality": "SG",
-              "role": "4"
-            },
-            {
-              "id": 21888,
-              "name": "Mo13ei",
-              "image_url": null,
-              "nationality": "DE",
-              "role": "2"
-            },
-            {
-              "id": 37816,
-              "name": "Nande",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/37816/600px_nande_2022_monaspa.png",
-              "nationality": "GE",
-              "role": "1"
-            },
-            {
-              "id": 56181,
-              "name": "help urself",
-              "image_url": null,
-              "nationality": "PL",
-              "role": "5"
-            }
-          ]
-        },
-        {
-          "id": 139809,
-          "name": "Pandilo Brothers",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139662,
-          "score": 1
-        },
-        {
-          "team_id": 139809,
-          "score": 0
-        }
-      ],
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "tournament": "Decider Stage B",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/epc_ru"
-        },
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epc_en"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1896956,
-      "game": "CS2",
-      "name": "Semifinal 2: LT vs APG",
-      "status": "running",
-      "begin_at": "2026-12-26T15:41:54Z",
-      "scheduled_at": "2026-12-26T15:40:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "acronym": "LT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
-          "players": [
-            {
-              "id": 35034,
-              "name": "1NVISIBLE",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 36241,
-              "name": "k4nfuz",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 54002,
-              "name": "xm1nd",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 56470,
-              "name": "z3ndeR1221",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 67251,
-              "name": "saizius",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 139828,
-          "name": "APG",
-          "acronym": "APG",
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139491,
-          "score": 0
-        },
-        {
-          "team_id": 139828,
-          "score": 1
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/gluck_esports"
         }
       ],
       "url": null
@@ -587,7 +330,7 @@
         },
         {
           "team_id": 139810,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Winline Star Series",
@@ -675,7 +418,7 @@
       "results": [
         {
           "team_id": 134208,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 1931,
