@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T20:57:18.182991+00:00",
+  "updated_at": "2026-12-26T21:24:07.950713+00:00",
   "provider": "PandaScore",
-  "count": 20,
+  "count": 19,
   "tournaments": [
     {
       "id": 22679,
@@ -912,163 +912,6 @@
       "description": null
     },
     {
-      "id": 22723,
-      "name": "Playoffs",
-      "slug": "cs-go-gluck-community-rave-2026-playoffs",
-      "game": "CS2",
-      "status": "running",
-      "begin_at": "2026-12-26T08:00:00Z",
-      "end_at": "2026-12-26T21:00:00Z",
-      "prizepool": "300000 Russian Ruble",
-      "tier": "d",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 16,
-      "teams": [
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "acronym": "VP.P",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 133891,
-          "name": "PARTIZAN",
-          "acronym": "PRTZN",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "acronym": null,
-          "image_url": null,
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 137356,
-          "name": "JUMBO TEAM",
-          "acronym": "JUMBO",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 137793,
-          "name": "WeClear",
-          "acronym": "WC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137793/127px_we_clear_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139075,
-          "name": "NoTime",
-          "acronym": "NT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139075/no_time_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "acronym": "LT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139824,
-          "name": "YATOROGOD",
-          "acronym": "YAT",
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139825,
-          "name": "OPGSYPQ0",
-          "acronym": "OPG",
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139826,
-          "name": "ne priehali",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139827,
-          "name": "RBA",
-          "acronym": "RBA",
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139828,
-          "name": "APG",
-          "acronym": "APG",
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139829,
-          "name": "STRASHLIKI",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139830,
-          "name": "n9mo4ka",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139831,
-          "name": "RCSF x crazytime",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139832,
-          "name": "Nightmare Esports",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 139828,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
       "id": 22651,
       "name": "Playoffs",
       "slug": "dota-2-cis-battle-5-2026-playoffs",
@@ -1735,8 +1578,176 @@
       "description": null
     }
   ],
-  "finished_count": 80,
+  "finished_count": 81,
   "finished_tournaments": [
+    {
+      "id": 22723,
+      "name": "Playoffs",
+      "slug": "cs-go-gluck-community-rave-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-26T08:00:00Z",
+      "end_at": "2026-12-26T21:00:00Z",
+      "prizepool": "300000 Russian Ruble",
+      "tier": "d",
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 127899,
+          "name": "VP.Prodigy",
+          "acronym": "VP.P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 133891,
+          "name": "PARTIZAN",
+          "acronym": "PRTZN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 136657,
+          "name": "mskLANERS",
+          "acronym": null,
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137356,
+          "name": "JUMBO TEAM",
+          "acronym": "JUMBO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137793,
+          "name": "WeClear",
+          "acronym": "WC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137793/127px_we_clear_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139075,
+          "name": "NoTime",
+          "acronym": "NT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139075/no_time_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139491,
+          "name": "Lunacy Team",
+          "acronym": "LT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139824,
+          "name": "YATOROGOD",
+          "acronym": "YAT",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139825,
+          "name": "OPGSYPQ0",
+          "acronym": "OPG",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139826,
+          "name": "ne priehali",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139827,
+          "name": "RBA",
+          "acronym": "RBA",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139828,
+          "name": "APG",
+          "acronym": "APG",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139829,
+          "name": "STRASHLIKI",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139830,
+          "name": "n9mo4ka",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139831,
+          "name": "RCSF x crazytime",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139832,
+          "name": "Nightmare Esports",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 139828,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "runner_up": {
+        "id": 127899,
+        "name": "VP.Prodigy",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
+      },
+      "champion": {
+        "id": 139828,
+        "name": "APG",
+        "image_url": null
+      },
+      "match_count": 16
+    },
     {
       "id": 22712,
       "name": "Playoffs",
@@ -2351,17 +2362,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "champion": {
-        "id": 136962,
-        "name": "Stray Team",
-        "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
-      },
-      "runner_up": {
-        "id": 139797,
-        "name": "gpk Team",
-        "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
-      },
-      "match_count": 8
+      "match_count": 0
     },
     {
       "id": 22704,
@@ -7715,6 +7716,616 @@
     }
   ],
   "tournament_matches": {
+    "22723": [
+      {
+        "id": 1896945,
+        "name": "Round of 16 Match 3: VP.P vs ne priehali",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T08:06:01Z",
+        "end_at": "2026-12-26T08:29:24Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 127899,
+            "name": "VP.Prodigy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
+          },
+          {
+            "id": 139826,
+            "name": "ne priehali",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 127899,
+            "score": 1
+          },
+          {
+            "team_id": 139826,
+            "score": 0
+          }
+        ],
+        "winner_id": 127899,
+        "winner_name": "VP.Prodigy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896944,
+        "name": "Round of 16 Match 2: NT vs YATOROGOD",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T08:07:39Z",
+        "end_at": "2026-12-26T08:53:16Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139075,
+            "name": "NoTime",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139075/no_time_lightmode.png"
+          },
+          {
+            "id": 139824,
+            "name": "YATOROGOD",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139075,
+            "score": 0
+          },
+          {
+            "team_id": 139824,
+            "score": 1
+          }
+        ],
+        "winner_id": 139824,
+        "winner_name": "YATOROGOD",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896946,
+        "name": "Round of 16 Match 4: WC vs RBA",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T08:08:09Z",
+        "end_at": "2026-12-26T08:42:26Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 137793,
+            "name": "WeClear",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137793/127px_we_clear_lightmode.png"
+          },
+          {
+            "id": 139827,
+            "name": "RBA",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137793,
+            "score": 0
+          },
+          {
+            "team_id": 139827,
+            "score": 1
+          }
+        ],
+        "winner_id": 139827,
+        "winner_name": "RBA",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896943,
+        "name": "Round of 16 Match 1: mskLANERS vs OPGSYPQ0",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T08:08:54Z",
+        "end_at": "2026-12-26T08:51:19Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 136657,
+            "name": "mskLANERS",
+            "image_url": null
+          },
+          {
+            "id": 139825,
+            "name": "OPGSYPQ0",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 136657,
+            "score": 1
+          },
+          {
+            "team_id": 139825,
+            "score": 0
+          }
+        ],
+        "winner_id": 136657,
+        "winner_name": "mskLANERS",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896948,
+        "name": "Round of 16 Match 6: JUMBO vs PRTZN",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T09:39:14Z",
+        "end_at": "2026-12-26T10:18:02Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 137356,
+            "name": "JUMBO TEAM",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png"
+          },
+          {
+            "id": 133891,
+            "name": "PARTIZAN",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137356,
+            "score": 1
+          },
+          {
+            "team_id": 133891,
+            "score": 0
+          }
+        ],
+        "winner_id": 137356,
+        "winner_name": "JUMBO TEAM",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896947,
+        "name": "Round of 16 Match 5: APG vs STRASHLIKI",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T09:44:20Z",
+        "end_at": "2026-12-26T10:44:06Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139828,
+            "name": "APG",
+            "image_url": null
+          },
+          {
+            "id": 139829,
+            "name": "STRASHLIKI",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139828,
+            "score": 1
+          },
+          {
+            "team_id": 139829,
+            "score": 0
+          }
+        ],
+        "winner_id": 139828,
+        "winner_name": "APG",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896950,
+        "name": "Round of 16 Match 8: RCSF x crazytime vs Nightmare Esports",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T09:44:23Z",
+        "end_at": "2026-12-26T10:44:01Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139831,
+            "name": "RCSF x crazytime",
+            "image_url": null
+          },
+          {
+            "id": 139832,
+            "name": "Nightmare Esports",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139831,
+            "score": 1
+          },
+          {
+            "team_id": 139832,
+            "score": 0
+          }
+        ],
+        "winner_id": 139831,
+        "winner_name": "RCSF x crazytime",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896949,
+        "name": "Round of 16 Match 7: LT vs n9mo4ka",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T09:49:06Z",
+        "end_at": "2026-12-26T10:33:35Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139491,
+            "name": "Lunacy Team",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
+          },
+          {
+            "id": 139830,
+            "name": "n9mo4ka",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139491,
+            "score": 1
+          },
+          {
+            "team_id": 139830,
+            "score": 0
+          }
+        ],
+        "winner_id": 139491,
+        "winner_name": "Lunacy Team",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896953,
+        "name": "Quarterfinal 3: LT vs JUMBO",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T11:14:40Z",
+        "end_at": "2026-12-26T14:19:09Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139491,
+            "name": "Lunacy Team",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
+          },
+          {
+            "id": 137356,
+            "name": "JUMBO TEAM",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139491,
+            "score": 2
+          },
+          {
+            "team_id": 137356,
+            "score": 1
+          }
+        ],
+        "winner_id": 139491,
+        "winner_name": "Lunacy Team",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896952,
+        "name": "Quarterfinal 1: mskLANERS vs RBA",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T11:24:03Z",
+        "end_at": "2026-12-26T13:21:00Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 136657,
+            "name": "mskLANERS",
+            "image_url": null
+          },
+          {
+            "id": 139827,
+            "name": "RBA",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 136657,
+            "score": 2
+          },
+          {
+            "team_id": 139827,
+            "score": 1
+          }
+        ],
+        "winner_id": 136657,
+        "winner_name": "mskLANERS",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896951,
+        "name": "Quarterfinal 4: RCSF x crazytime vs APG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T11:24:42Z",
+        "end_at": "2026-12-26T14:24:37Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139831,
+            "name": "RCSF x crazytime",
+            "image_url": null
+          },
+          {
+            "id": 139828,
+            "name": "APG",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139831,
+            "score": 0
+          },
+          {
+            "team_id": 139828,
+            "score": 2
+          }
+        ],
+        "winner_id": 139828,
+        "winner_name": "APG",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896954,
+        "name": "Quarterfinal 2: YAT vs VP.P",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T11:25:33Z",
+        "end_at": "2026-12-26T12:32:59Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139824,
+            "name": "YATOROGOD",
+            "image_url": null
+          },
+          {
+            "id": 127899,
+            "name": "VP.Prodigy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139824,
+            "score": 0
+          },
+          {
+            "team_id": 127899,
+            "score": 2
+          }
+        ],
+        "winner_id": 127899,
+        "winner_name": "VP.Prodigy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896955,
+        "name": "Semifinal 1: mskLANERS vs VP.P",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T14:21:41Z",
+        "end_at": "2026-12-26T17:06:17Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 136657,
+            "name": "mskLANERS",
+            "image_url": null
+          },
+          {
+            "id": 127899,
+            "name": "VP.Prodigy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 136657,
+            "score": 1
+          },
+          {
+            "team_id": 127899,
+            "score": 2
+          }
+        ],
+        "winner_id": 127899,
+        "winner_name": "VP.Prodigy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896956,
+        "name": "Semifinal 2: LT vs APG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T15:41:54Z",
+        "end_at": "2026-12-26T17:22:41Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 139491,
+            "name": "Lunacy Team",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
+          },
+          {
+            "id": 139828,
+            "name": "APG",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139491,
+            "score": 0
+          },
+          {
+            "team_id": 139828,
+            "score": 2
+          }
+        ],
+        "winner_id": 139828,
+        "winner_name": "APG",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896957,
+        "name": "Grand Final: VP.P vs APG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T18:13:20Z",
+        "end_at": "2026-12-26T20:54:04Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 127899,
+            "name": "VP.Prodigy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
+          },
+          {
+            "id": 139828,
+            "name": "APG",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 127899,
+            "score": 1
+          },
+          {
+            "team_id": 139828,
+            "score": 2
+          }
+        ],
+        "winner_id": 139828,
+        "winner_name": "APG",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896958,
+        "name": "3rd Place Match: mskLANERS vs LT",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T18:43:18Z",
+        "end_at": "2026-12-26T20:03:03Z",
+        "league": "GLuck Community RAVE",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22723,
+        "opponents": [
+          {
+            "id": 136657,
+            "name": "mskLANERS",
+            "image_url": null
+          },
+          {
+            "id": 139491,
+            "name": "Lunacy Team",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 136657,
+            "score": 0
+          },
+          {
+            "team_id": 139491,
+            "score": 2
+          }
+        ],
+        "winner_id": 139491,
+        "winner_name": "Lunacy Team",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22704": [
       {
         "id": 1885044,
@@ -12635,312 +13246,6 @@
         ],
         "winner_id": 139812,
         "winner_name": "Elimai Esports",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22689": [
-      {
-        "id": 1882304,
-        "name": "Upper Bracket Semifinal 1: Stray vs SBT",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T13:54:50Z",
-        "end_at": "2026-12-20T16:54:58Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 136962,
-            "name": "Stray Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
-          },
-          {
-            "id": 136959,
-            "name": "Stariy bog Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136962,
-            "score": 2
-          },
-          {
-            "team_id": 136959,
-            "score": 1
-          }
-        ],
-        "winner_id": 136962,
-        "winner_name": "Stray Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882305,
-        "name": "Upper Bracket Semifinal 2: gpk Team vs Avice Team",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T17:05:19Z",
-        "end_at": "2026-12-20T19:17:21Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 139797,
-            "name": "gpk Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
-          },
-          {
-            "id": 139796,
-            "name": "Avice Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139797,
-            "score": 2
-          },
-          {
-            "team_id": 139796,
-            "score": 0
-          }
-        ],
-        "winner_id": 139797,
-        "winner_name": "gpk Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882308,
-        "name": "Lower Bracket Quarterfinal 2: Avice Team vs Gorgc",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T19:47:45Z",
-        "end_at": "2026-12-20T23:21:30Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 139796,
-            "name": "Avice Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
-          },
-          {
-            "id": 139424,
-            "name": "Gorgc Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139424/419px_gorgc_team_1w_sl2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139796,
-            "score": 2
-          },
-          {
-            "team_id": 139424,
-            "score": 1
-          }
-        ],
-        "winner_id": 139796,
-        "winner_name": "Avice Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882307,
-        "name": "Lower Bracket Quarterfinal 1: SBT vs Lizok_ssk Team",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T17:34:03Z",
-        "end_at": "2026-12-21T19:33:34Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 136959,
-            "name": "Stariy bog Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136959/600px_stariy_bog_1w_sl2_lightmode.png"
-          },
-          {
-            "id": 139794,
-            "name": "Lizok_ssk Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136959,
-            "score": 0
-          },
-          {
-            "team_id": 139794,
-            "score": 2
-          }
-        ],
-        "winner_id": 139794,
-        "winner_name": "Lizok_ssk Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882306,
-        "name": "Upper Bracket Final: Stray vs gpk Team",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T17:40:56Z",
-        "end_at": "2026-12-21T20:33:00Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 136962,
-            "name": "Stray Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
-          },
-          {
-            "id": 139797,
-            "name": "gpk Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136962,
-            "score": 1
-          },
-          {
-            "team_id": 139797,
-            "score": 2
-          }
-        ],
-        "winner_id": 139797,
-        "winner_name": "gpk Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882309,
-        "name": "Lower Bracket Semifinal: Lizok_ssk Team vs Avice Team",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T20:03:34Z",
-        "end_at": "2026-12-21T22:25:45Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 139794,
-            "name": "Lizok_ssk Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139794/800px_lizok_ssk_team_1w_sl4_lightmode.png"
-          },
-          {
-            "id": 139796,
-            "name": "Avice Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139794,
-            "score": 0
-          },
-          {
-            "team_id": 139796,
-            "score": 2
-          }
-        ],
-        "winner_id": 139796,
-        "winner_name": "Avice Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882310,
-        "name": "Lower Bracket Final: Stray vs Avice Team",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T12:21:16Z",
-        "end_at": "2026-12-22T15:45:45Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 136962,
-            "name": "Stray Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
-          },
-          {
-            "id": 139796,
-            "name": "Avice Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139796/532px_avice_team_1w_sl4_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136962,
-            "score": 2
-          },
-          {
-            "team_id": 139796,
-            "score": 1
-          }
-        ],
-        "winner_id": 136962,
-        "winner_name": "Stray Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1882311,
-        "name": "Grand Final: gpk Team vs Stray",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T16:29:02Z",
-        "end_at": "2026-12-22T19:19:31Z",
-        "league": "1win Streamers League",
-        "serie": "#4 2026",
-        "tournament": "Playoffs",
-        "tournament_id": 22689,
-        "opponents": [
-          {
-            "id": 139797,
-            "name": "gpk Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139797/623px_gpk_team_1w_sl4_lightmode.png"
-          },
-          {
-            "id": 136962,
-            "name": "Stray Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136962/623px_stray_team_1w_sl2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139797,
-            "score": 0
-          },
-          {
-            "team_id": 136962,
-            "score": 3
-          }
-        ],
-        "winner_id": 136962,
-        "winner_name": "Stray Team",
         "winner_type": "Team",
         "forfeit": false
       }
