@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:06:13.327786+00:00",
+  "updated_at": "2026-12-26T12:00:06.949215+00:00",
   "count": 2,
   "items": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVZMENMTERGX2I4THdMRlBXbG9vdTFkU2E1UGlUTm1KdTdXZVNTangycWlIcHBraTZwTG44WG5aeERJNkExemliWnhjd2U3WjFlaHF6ZFBCeTNsdkFHeWJ5SkNfQW9fbms0VlZnSWFHdEx0aVVCOGtVVDJvVDROVVBISFhqTGx1Z1VN?oc=5",
-      "platform": "PlayStation",
-      "game": "PlayStation",
+      "platform": "PC",
+      "game": "PC",
       "title": "Danganronpa 2×2 New Character Trailer Released - Spike Chunsoft",
       "summary": " Danganronpa 2×2 New Character Trailer Released   Spike Chunsoft ",
       "source": "Spike Chunsoft",
@@ -23,7 +23,5 @@
       "published_at": "2026-12-23T01:50:17+00:00"
     }
   ],
-  "collection_notes": [
-    "PC: HTTPError"
-  ]
+  "collection_notes": []
 }
