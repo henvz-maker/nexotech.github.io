@@ -1,8 +1,134 @@
 {
-  "updated_at": "2026-12-26T02:20:28.496113+00:00",
+  "updated_at": "2026-12-26T03:09:46.782004+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1865907,
+      "game": "CS2",
+      "name": "Winners match: LVG vs MSTAR",
+      "status": "running",
+      "begin_at": "2026-12-26T03:02:55Z",
+      "scheduled_at": "2026-12-26T03:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "players": [
+            {
+              "id": 24434,
+              "name": "z4kr",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/24434/mitsuha_in_wesg_2019_greater_china.png",
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 24435,
+              "name": "Westmelon",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 26541,
+              "name": "Starry",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 47577,
+              "name": "EmiliaQAQ",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 48423,
+              "name": "C4LLM3SU3",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "players": [
+            {
+              "id": 17795,
+              "name": "buster",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17795/600px_buster___iem_cologne_2021.png",
+              "nationality": "KZ",
+              "role": null
+            },
+            {
+              "id": 17812,
+              "name": "Freeman",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17812/freeman_epl_s10.png",
+              "nationality": "HK",
+              "role": null
+            },
+            {
+              "id": 55740,
+              "name": "kenz1",
+              "image_url": null,
+              "nationality": "KG",
+              "role": null
+            },
+            {
+              "id": 67143,
+              "name": "Apraki",
+              "image_url": null,
+              "nationality": "HK",
+              "role": null
+            },
+            {
+              "id": 67145,
+              "name": "RyverS",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 126439,
+          "score": 0
+        },
+        {
+          "team_id": 137763,
+          "score": 0
+        }
+      ],
+      "league": "VOID Masters",
+      "serie": "2026",
+      "tournament": "Group A",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/vlark"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://www.twitch.tv/vanfantv"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
