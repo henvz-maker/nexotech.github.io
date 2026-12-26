@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:22:29.404514+00:00",
+  "updated_at": "2026-12-26T16:59:29.246605+00:00",
   "provider": "PandaScore",
   "count": 8,
   "matches": [
@@ -128,7 +128,7 @@
         },
         {
           "team_id": 137540,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CIS Battle",
@@ -385,7 +385,7 @@
         },
         {
           "team_id": 139828,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "GLuck Community RAVE",
@@ -512,7 +512,7 @@
         },
         {
           "team_id": 137289,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CyberClash",
@@ -792,7 +792,7 @@
         },
         {
           "team_id": 139327,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Spike Series",
