@@ -1,85 +1,8 @@
 {
-  "updated_at": "2026-12-26T21:57:06.906584+00:00",
+  "updated_at": "2026-12-26T22:24:04.519201+00:00",
   "provider": "PandaScore",
-  "count": 19,
+  "count": 18,
   "tournaments": [
-    {
-      "id": 22679,
-      "name": "Playoffs",
-      "slug": "valorant-spike-series-convergence-emea-turkiye-2026-playoffs",
-      "game": "Valorant",
-      "status": "running",
-      "begin_at": "2026-12-04T15:00:00Z",
-      "end_at": "2026-12-26T22:00:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "Spike Series",
-      "serie": "Convergence EMEA - Türkiye 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 6,
-      "teams": [
-        {
-          "id": 129194,
-          "name": "Fire Flux Esports",
-          "acronym": "FF",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129194/60b41997755c0.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 134104,
-          "name": "Pcific Esports",
-          "acronym": "PCFIC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 137017,
-          "name": "Misa Esports",
-          "acronym": "MISA",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137017/599px_misa_esports_2023_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 138450,
-          "name": "Ghosts",
-          "acronym": "GOS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138450/ghosts_turkish_team_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 139327,
-          "name": "Trigon Titans",
-          "acronym": "TT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139327/trigon_titans_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 139782,
-          "name": "Snake Team",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139782/snake_team_allmode.png",
-          "location": "TR",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": null,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
     {
       "id": 22656,
       "name": "Playoffs",
