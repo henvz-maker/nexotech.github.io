@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:13:10.915253+00:00",
+  "updated_at": "2026-12-26T09:03:39.388423+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -986,7 +986,7 @@
         {
           "id": 139824,
           "name": "YATOROGOD",
-          "acronym": null,
+          "acronym": "YAT",
           "image_url": null,
           "location": "",
           "players": []
@@ -994,7 +994,7 @@
         {
           "id": 139825,
           "name": "OPGSYPQ0",
-          "acronym": null,
+          "acronym": "OPG",
           "image_url": null,
           "location": "",
           "players": []
@@ -1010,7 +1010,7 @@
         {
           "id": 139827,
           "name": "RBA",
-          "acronym": null,
+          "acronym": "RBA",
           "image_url": null,
           "location": "",
           "players": []
@@ -1018,7 +1018,7 @@
         {
           "id": 139828,
           "name": "APG",
-          "acronym": null,
+          "acronym": "APG",
           "image_url": null,
           "location": "",
           "players": []
