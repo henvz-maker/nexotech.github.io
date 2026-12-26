@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-26T05:37:23.771906+00:00",
-  "count": 13,
+  "updated_at": "2026-12-26T06:46:42.538938+00:00",
+  "count": 14,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVN0dXlPU1NpR3g0RjVhY1FJM1UyX3VhNlRPUlJjMlRNS1FraG1JQ2ZRTVVsSExidGJTQjNHYUIyWGptUERMcXFEdm8zaUsxeXJyZU02cnV4ZF9nYUhLQ2wySTdRWWZxNldtbmxFZXdFc1pERmtwTzE4WU9QMEJXS1BCU0F3cEpiUS1jNkdfM3lwNXA0YjRQWW5FX3RTREkzY1FJY0VJS2ttdmtROUNPUVZn?oc=5",
+      "game": "League of Legends",
+      "title": "Doublelift comenta mudanças no LoL New Dawn",
+      "excerpt": "Título de publicação atribui ao jogador a avaliação de que quase tudo mudou.",
+      "body": "Doublelift comentou o LoL New Dawn e, segundo o título publicado pelo Arena Esports, avaliou que “mudaram praticamente tudo”.",
+      "source": "arenaesports.com.br",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVN0dXlPU1NpR3g0RjVhY1FJM1UyX3VhNlRPUlJjMlRNS1FraG1JQ2ZRTVVsSExidGJTQjNHYUIyWGptUERMcXFEdm8zaUsxeXJyZU02cnV4ZF9nYUhLQ2wySTdRWWZxNldtbmxFZXdFc1pERmtwTzE4WU9QMEJXS1BCU0F3cEpiUS1jNkdfM3lwNXA0YjRQWW5FX3RTREkzY1FJY0VJS2ttdmtROUNPUVZn?oc=5",
+      "publisher_url": "https://arenaesports.com.br/league-of-legends/mudaram-praticamente-tudo-comenta-doublelift-sobre-o-lol-new-dawn/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-26T00:48:00+00:00",
+      "generated_at": "2026-12-26T06:46:42.462700+00:00",
+      "image_url": "https://arenaesports.com.br/wp-content/uploads/2026/12/doublelift-sobre-lol-new-dawn.jpg",
+      "image_credit": "arenaesports.com.br"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUcV9MMnNrekkyQmRMbGhzNHRXUi04Z3NOdUg4MWVMVGNNRXpJR2ZtaTV1Y0dtVHhTaTAzVGp5YV9zQnFIMmo2Q2J4TWpsTGN2cXVCaGRJZld5Yl9zSkNsQ1ZCenJ3aXA0Sk5zRm04bw?oc=5",
       "game": "CS2",
