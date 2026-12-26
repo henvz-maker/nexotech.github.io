@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T11:49:25.381262+00:00",
+  "updated_at": "2026-12-26T12:24:16.404979+00:00",
   "provider": "PandaScore",
-  "count": 7,
+  "count": 9,
   "matches": [
     {
       "id": 1876612,
@@ -103,7 +103,7 @@
       "results": [
         {
           "team_id": 139671,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139517,
@@ -213,7 +213,7 @@
         },
         {
           "team_id": 137356,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "GLuck Community RAVE",
@@ -257,7 +257,7 @@
       "results": [
         {
           "team_id": 136657,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139827,
@@ -387,7 +387,7 @@
         },
         {
           "team_id": 127899,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "GLuck Community RAVE",
@@ -507,7 +507,7 @@
         },
         {
           "team_id": 136140,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "ESL Challenger China",
@@ -623,7 +623,7 @@
       "results": [
         {
           "team_id": 137953,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 137951,
@@ -639,6 +639,189 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/united21_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1872368,
+      "game": "Dota 2",
+      "name": "Upper bracket quarterfinal 2: YeS vs 4P",
+      "status": "running",
+      "begin_at": "2026-12-26T12:02:56Z",
+      "scheduled_at": "2026-12-26T12:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "players": [
+            {
+              "id": 37182,
+              "name": "Shigetsu",
+              "image_url": null,
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 51355,
+              "name": "Rain",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            }
+          ]
+        },
+        {
+          "id": 135855,
+          "name": "4Pirates",
+          "acronym": "4P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 0
+        },
+        {
+          "team_id": 135855,
+          "score": 0
+        }
+      ],
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1884277,
+      "game": "CS2",
+      "name": "Upper bracket final: LUN vs Y27",
+      "status": "running",
+      "begin_at": "2026-12-26T12:07:33Z",
+      "scheduled_at": "2026-12-26T12:10:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "players": [
+            {
+              "id": 28433,
+              "name": "SynyX",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 59652,
+              "name": "SquEzxc",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62185,
+              "name": "tw1sterzaza",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62187,
+              "name": "pleynnn",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64142,
+              "name": "DAN9ARMATURA",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "players": [
+            {
+              "id": 51153,
+              "name": "Aliot",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 61760,
+              "name": "seberya",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67883,
+              "name": "desway",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67884,
+              "name": "Larlo",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67885,
+              "name": "mero",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139594,
+          "score": 0
+        },
+        {
+          "team_id": 139245,
+          "score": 0
+        }
+      ],
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/epl_pro"
         }
       ],
       "url": null
