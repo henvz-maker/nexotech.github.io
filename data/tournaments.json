@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T07:28:56.757385+00:00",
+  "updated_at": "2026-12-26T08:13:10.915253+00:00",
   "provider": "PandaScore",
-  "count": 19,
+  "count": 20,
   "tournaments": [
     {
       "id": 22679,
@@ -912,11 +912,168 @@
       "description": null
     },
     {
+      "id": 22723,
+      "name": "Playoffs",
+      "slug": "cs-go-gluck-community-rave-2026-playoffs",
+      "game": "CS2",
+      "status": "running",
+      "begin_at": "2026-12-26T08:00:00Z",
+      "end_at": "2026-12-26T21:00:00Z",
+      "prizepool": "300000 Russian Ruble",
+      "tier": "d",
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 16,
+      "teams": [
+        {
+          "id": 127899,
+          "name": "VP.Prodigy",
+          "acronym": "VP.P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 133891,
+          "name": "PARTIZAN",
+          "acronym": "PRTZN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 136657,
+          "name": "mskLANERS",
+          "acronym": null,
+          "image_url": null,
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137356,
+          "name": "JUMBO TEAM",
+          "acronym": "JUMBO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 137793,
+          "name": "WeClear",
+          "acronym": "WC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137793/127px_we_clear_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139075,
+          "name": "NoTime",
+          "acronym": "NT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139075/no_time_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139491,
+          "name": "Lunacy Team",
+          "acronym": "LT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139824,
+          "name": "YATOROGOD",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139825,
+          "name": "OPGSYPQ0",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139826,
+          "name": "ne priehali",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139827,
+          "name": "RBA",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139828,
+          "name": "APG",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139829,
+          "name": "STRASHLIKI",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139830,
+          "name": "n9mo4ka",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139831,
+          "name": "RCSF x crazytime",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139832,
+          "name": "Nightmare Esports",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
       "id": 22651,
       "name": "Playoffs",
       "slug": "dota-2-cis-battle-5-2026-playoffs",
       "game": "Dota 2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2026-12-26T08:00:00Z",
       "end_at": "2026-12-29T20:00:00Z",
       "prizepool": "20000 United States Dollar",
