@@ -1,148 +1,8 @@
 {
-  "updated_at": "2026-12-26T19:25:21.032872+00:00",
+  "updated_at": "2026-12-26T19:59:13.008959+00:00",
   "provider": "PandaScore",
-  "count": 4,
+  "count": 2,
   "matches": [
-    {
-      "id": 1894332,
-      "game": "Dota 2",
-      "name": "Upper Bracket Final: Daxak Club vs GPK Club",
-      "status": "running",
-      "begin_at": "2026-12-26T16:02:29Z",
-      "scheduled_at": "2026-12-26T16:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 138719,
-          "name": "Daxak Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-          "players": [
-            {
-              "id": 66167,
-              "name": "Eccobladee2k",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "1"
-            },
-            {
-              "id": 66168,
-              "name": "MISOLO3",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 67837,
-              "name": "R4DOM1R",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            }
-          ]
-        },
-        {
-          "id": 139810,
-          "name": "GPK Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138719,
-          "score": 1
-        },
-        {
-          "team_id": 139810,
-          "score": 1
-        }
-      ],
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/winlinestarseries"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1872370,
-      "game": "Dota 2",
-      "name": "Upper bracket quarterfinal 4: MODUS vs GGS",
-      "status": "running",
-      "begin_at": "2026-12-26T17:58:27Z",
-      "scheduled_at": "2026-12-26T18:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 138442,
-          "name": "MODUS",
-          "acronym": "MODUS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-          "players": []
-        },
-        {
-          "id": 139808,
-          "name": "ggsel",
-          "acronym": "GGS",
-          "image_url": null,
-          "players": [
-            {
-              "id": 69563,
-              "name": "shprot",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 69564,
-              "name": "aguwa",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 69572,
-              "name": "papa Fezor~",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138442,
-          "score": 1
-        },
-        {
-          "team_id": 139808,
-          "score": 0
-        }
-      ],
-      "league": "CIS Battle",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1896957,
       "game": "CS2",
@@ -207,7 +67,7 @@
       "results": [
         {
           "team_id": 127899,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139828,
