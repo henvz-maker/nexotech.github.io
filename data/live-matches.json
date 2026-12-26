@@ -1,129 +1,101 @@
 {
-  "updated_at": "2026-12-26T04:43:58.425725+00:00",
+  "updated_at": "2026-12-26T05:26:24.424399+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1865907,
-      "game": "CS2",
-      "name": "Winners match: LVG vs MSTAR",
+      "id": 1872191,
+      "game": "Dota 2",
+      "name": "Lower Bracket Semifinal: CR vs TR",
       "status": "running",
-      "begin_at": "2026-12-26T03:02:55Z",
-      "scheduled_at": "2026-12-26T03:00:00Z",
+      "begin_at": "2026-12-26T05:02:12Z",
+      "scheduled_at": "2026-12-26T05:00:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 126439,
-          "name": "Lynn Vision",
-          "acronym": "LVG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "id": 137428,
+          "name": "Cloud Rising",
+          "acronym": "CR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137428/219px_cloud_rising_lightmode.png",
           "players": [
             {
-              "id": 24434,
-              "name": "z4kr",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/24434/mitsuha_in_wesg_2019_greater_china.png",
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 24435,
-              "name": "Westmelon",
+              "id": 67696,
+              "name": "Q7",
               "image_url": null,
               "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 26541,
-              "name": "Starry",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 47577,
-              "name": "EmiliaQAQ",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 48423,
-              "name": "C4LLM3SU3",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
+              "role": "2"
             }
           ]
         },
         {
-          "id": 137763,
-          "name": "Morningstar",
-          "acronym": "MSTAR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "id": 138494,
+          "name": "Team Resilience",
+          "acronym": "TR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138494/800px_team_resilience__dota2__lightmode.png",
           "players": [
             {
-              "id": 17795,
-              "name": "buster",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/17795/600px_buster___iem_cologne_2021.png",
-              "nationality": "KZ",
-              "role": null
+              "id": 10389,
+              "name": "Erika",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10389/600px_erica_keen_gaming.png",
+              "nationality": "CN",
+              "role": "1"
             },
             {
-              "id": 17812,
-              "name": "Freeman",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/17812/freeman_epl_s10.png",
-              "nationality": "HK",
-              "role": null
+              "id": 18439,
+              "name": "Echozz",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/18439/600px_blood_2021_cdec.png",
+              "nationality": "CN",
+              "role": "2"
             },
             {
-              "id": 55740,
-              "name": "kenz1",
-              "image_url": null,
-              "nationality": "KG",
-              "role": null
+              "id": 25251,
+              "name": "niu",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/25251/600px_b_a_b_vici_gaming.png",
+              "nationality": "CN",
+              "role": "3"
             },
             {
-              "id": 67143,
-              "name": "Apraki",
-              "image_url": null,
-              "nationality": "HK",
-              "role": null
-            },
-            {
-              "id": 67145,
-              "name": "RyverS",
+              "id": 27152,
+              "name": "zzq",
               "image_url": null,
               "nationality": "CN",
-              "role": null
+              "role": "5"
+            },
+            {
+              "id": 38278,
+              "name": "TK",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/38278/600px_tk_2023_aster.aries.png",
+              "nationality": "CN",
+              "role": "4"
             }
           ]
         }
       ],
       "results": [
         {
-          "team_id": 126439,
-          "score": 1
+          "team_id": 137428,
+          "score": 0
         },
         {
-          "team_id": 137763,
+          "team_id": 138494,
           "score": 0
         }
       ],
-      "league": "VOID Masters",
-      "serie": "2026",
-      "tournament": "Group A",
-      "videogame": "Counter-Strike",
+      "league": "ESL Challenger China",
+      "serie": "Season 4 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
       "streams": [
         {
           "language": "ru",
           "main": false,
-          "url": "https://www.twitch.tv/vlark"
+          "url": "https://www.twitch.tv/pro_cast2"
         },
         {
           "language": "en",
           "main": true,
-          "url": "https://www.twitch.tv/vanfantv"
+          "url": "https://www.twitch.tv/bkop"
         }
       ],
       "url": null
