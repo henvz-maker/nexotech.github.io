@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T18:47:46.451686+00:00",
+  "updated_at": "2026-12-26T19:25:21.032872+00:00",
   "provider": "PandaScore",
-  "count": 6,
+  "count": 4,
   "matches": [
     {
       "id": 1894332,
@@ -69,211 +69,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/winlinestarseries"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1876611,
-      "game": "Dota 2",
-      "name": "Lower Bracket Quarterfinals 1: KALMY vs YeS",
-      "status": "running",
-      "begin_at": "2026-12-26T16:11:10Z",
-      "scheduled_at": "2026-12-26T16:10:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 134208,
-          "name": "Kalmychata",
-          "acronym": "KALMY",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
-          "players": [
-            {
-              "id": 33454,
-              "name": "xn丶e",
-              "image_url": null,
-              "nationality": "EE",
-              "role": "2"
-            },
-            {
-              "id": 42204,
-              "name": "Ankou",
-              "image_url": null,
-              "nationality": "EE",
-              "role": "3"
-            },
-            {
-              "id": 46358,
-              "name": "ani-san",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": "4"
-            },
-            {
-              "id": 46579,
-              "name": "JANTER",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            }
-          ]
-        },
-        {
-          "id": 1931,
-          "name": "Yellow Submarine",
-          "acronym": "YeS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-          "players": [
-            {
-              "id": 37182,
-              "name": "Shigetsu",
-              "image_url": null,
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 51355,
-              "name": "Rain",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 134208,
-          "score": 1
-        },
-        {
-          "team_id": 1931,
-          "score": 1
-        }
-      ],
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1877220,
-      "game": "Valorant",
-      "name": "Grand Final: PCFIC vs TT",
-      "status": "running",
-      "begin_at": "2026-12-26T16:11:42Z",
-      "scheduled_at": "2026-12-26T16:10:00Z",
-      "match_type": "best_of",
-      "number_of_games": 5,
-      "opponents": [
-        {
-          "id": 134104,
-          "name": "Pcific Esports",
-          "acronym": "PCFIC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png",
-          "players": [
-            {
-              "id": 35565,
-              "name": "Gloomy",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 59547,
-              "name": "sh0ut",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 62298,
-              "name": "sh1ngo",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 62854,
-              "name": "VdekJeNN",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 139327,
-          "name": "Trigon Titans",
-          "acronym": "TT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139327/trigon_titans_allmode.png",
-          "players": [
-            {
-              "id": 32906,
-              "name": "STERBEN",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/32906/600px_sterben.png",
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 33261,
-              "name": "Izzy",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 47020,
-              "name": "Anima",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 47032,
-              "name": "Celasun",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 62855,
-              "name": "exe",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 134104,
-          "score": 0
-        },
-        {
-          "team_id": 139327,
-          "score": 2
-        }
-      ],
-      "league": "Spike Series",
-      "serie": "Convergence EMEA - Türkiye 2026",
-      "tournament": "Playoffs",
-      "videogame": "Valorant",
-      "streams": [
-        {
-          "language": "tr",
-          "main": true,
-          "url": "https://www.twitch.tv/SpikeseriesTR"
         }
       ],
       "url": null
@@ -416,7 +211,7 @@
         },
         {
           "team_id": 139828,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "GLuck Community RAVE",
@@ -500,7 +295,7 @@
         },
         {
           "team_id": 139491,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "GLuck Community RAVE",
