@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-26T21:05:31.905366+00:00",
-  "count": 8,
+  "updated_at": "2026-12-26T22:00:31.604179+00:00",
+  "count": 12,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblRIOFNiNkdZQzQ3ODRwbFlBM1UzeGswam16QTd0NWdENHZNRl90dzlIdi1EUTgyQ2JuZno0MnBITDVoSktDdWJMUGJzeGt5akFqQWlWQ3IzVzhoZnJWTEFoc1loeEhVQWpkb2VEOTRoS0tVbHViWnotbFRSZ3RKUDVyR2xTNTVqRmlpOFlxMkp5cUUtakZxQmFTQTRKUU9aTzBmWnhndHhRSTNzSHFla1lR?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "PUBG Esports 2027: calendário, fases, regiões, PGS e PGC - games.gg",
+      "summary": " PUBG Esports 2027: calendário, fases, regiões, PGS e PGC &nbsp;&nbsp; games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOblRIOFNiNkdZQzQ3ODRwbFlBM1UzeGswam16QTd0NWdENHZNRl90dzlIdi1EUTgyQ2JuZno0MnBITDVoSktDdWJMUGJzeGt5akFqQWlWQ3IzVzhoZnJWTEFoc1loeEhVQWpkb2VEOTRoS0tVbHViWnotbFRSZ3RKUDVyR2xTNTVqRmlpOFlxMkp5cUUtakZxQmFTQTRKUU9aTzBmWnhndHhRSTNzSHFla1lR?oc=5",
+      "published_at": "2026-12-26T17:04:20+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmlpWDZkUDEybF9QMmRmbnFEeTJfY1RuV1l3eGpkWFg5SHlFb0sxZnNVa0k2T0tVLVFWSXFiQ2ZVVkloeDZFSUpxQ20wRzdCOW5NX0JKNEs0QU0zUnVWWVJLUkRXMmdwckVMSWJpSWJ0UW9QUW1KZHFhTHNCbEZQOTRqeGNuTGZBT1R4RU8wWXItT3VrOG5MTzBlaHhBR0I3cHU0MnIyczY3QURPYjhhZE1rSWw5WFUtY2c0RnJrU3VRWUVCbHF4TA?oc=5",
       "game": "CS2",
@@ -10,6 +20,36 @@
       "source": "Rádio Itatiaia",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmlpWDZkUDEybF9QMmRmbnFEeTJfY1RuV1l3eGpkWFg5SHlFb0sxZnNVa0k2T0tVLVFWSXFiQ2ZVVkloeDZFSUpxQ20wRzdCOW5NX0JKNEs0QU0zUnVWWVJLUkRXMmdwckVMSWJpSWJ0UW9QUW1KZHFhTHNCbEZQOTRqeGNuTGZBT1R4RU8wWXItT3VrOG5MTzBlaHhBR0I3cHU0MnIyczY3QURPYjhhZE1rSWw5WFUtY2c0RnJrU3VRWUVCbHF4TA?oc=5",
       "published_at": "2026-12-26T17:02:37+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWZsZmF5RTlacDJzeTN4UllUZmRJU0wwUlVjdnJpTk0ta1FEWUVfUXBrNnRHSTBqc2RIQ1lLU3JlSXUyczJocDlUZGdONURqd0ZlLWRLQS1ta0ttOEpVMUE3MVFfM2k4all4NnBlYldYSjBFSUhycXk0TVBGU25ST3NlZVUzRmQ5dUlPZEZ2dk5nMUN0VUQwU1FBdE1qc0J3aGtJa1hzZ2U2SkE?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "PUBG: BATTLEGROUNDS: como sair de um clã passo a passo - games.gg",
+      "summary": " PUBG: BATTLEGROUNDS: como sair de um clã passo a passo &nbsp;&nbsp; games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbWZsZmF5RTlacDJzeTN4UllUZmRJU0wwUlVjdnJpTk0ta1FEWUVfUXBrNnRHSTBqc2RIQ1lLU3JlSXUyczJocDlUZGdONURqd0ZlLWRLQS1ta0ttOEpVMUE3MVFfM2k4all4NnBlYldYSjBFSUhycXk0TVBGU25ST3NlZVUzRmQ5dUlPZEZ2dk5nMUN0VUQwU1FBdE1qc0J3aGtJa1hzZ2U2SkE?oc=5",
+      "published_at": "2026-12-26T16:57:08+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGx5ODNnRWRjUTk0RWxCdDFkUFpLeThNemRTN1d5WTBLaWRuWC1xVW1ZT0l2ZHVDakVsSzU5YjFLeHh4dGg3XzVOa3RWbE10cmlTLXJfZkMzVWp6a1NQVHplX1FHdlVuQWJxaHh6cGtsd1JDeDNyanpOZkxMQzE4QUxsVlVQYXhIZ1dIeDdxci1NWTZTd2RYcW03S01XVTU0Z0tjRk1FWkNDT28xLTlIb0pydV8wekJ3MmFVQjNyVGliWnJ4TThTYw?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "PUBG PGC 2026: resultados, tabela e título da Twisted Minds - games.gg",
+      "summary": " PUBG PGC 2026: resultados, tabela e título da Twisted Minds &nbsp;&nbsp; games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGx5ODNnRWRjUTk0RWxCdDFkUFpLeThNemRTN1d5WTBLaWRuWC1xVW1ZT0l2ZHVDakVsSzU5YjFLeHh4dGg3XzVOa3RWbE10cmlTLXJfZkMzVWp6a1NQVHplX1FHdlVuQWJxaHh6cGtsd1JDeDNyanpOZkxMQzE4QUxsVlVQYXhIZ1dIeDdxci1NWTZTd2RYcW03S01XVTU0Z0tjRk1FWkNDT28xLTlIb0pydV8wekJ3MmFVQjNyVGliWnJ4TThTYw?oc=5",
+      "published_at": "2026-12-26T16:44:12+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0pEUjlkTUdSWk1iNGpFTU9fQW84azFJeDlVQ3VpTnpmZUZtY0gzemtlVXY4bWozeTJnN1hFc1p0QkttRnVEeDVPcEpYN0cwd1czR0FoUEVNVnpiV1RRVEhkNEpJbU5KZ01sSzVSZHd6d3FycHVJdEViQ0l5MUdERVBrWjRBa0g0MnlKNkQwSTdlSm1CSU1jV204OE9kRVZZanI0UlFDd09ySmFUWXJhS3NnQQ?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "PUBG: BATTLEGROUNDS: como mudar a mira híbrida de 1x para 4x - games.gg",
+      "summary": " PUBG: BATTLEGROUNDS: como mudar a mira híbrida de 1x para 4x &nbsp;&nbsp; games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0pEUjlkTUdSWk1iNGpFTU9fQW84azFJeDlVQ3VpTnpmZUZtY0gzemtlVXY4bWozeTJnN1hFc1p0QkttRnVEeDVPcEpYN0cwd1czR0FoUEVNVnpiV1RRVEhkNEpJbU5KZ01sSzVSZHd6d3FycHVJdEViQ0l5MUdERVBrWjRBa0g0MnlKNkQwSTdlSm1CSU1jV204OE9kRVZZanI0UlFDd09ySmFUWXJhS3NnQQ?oc=5",
+      "published_at": "2026-12-26T16:17:12+00:00",
       "image_url": null
     },
     {
