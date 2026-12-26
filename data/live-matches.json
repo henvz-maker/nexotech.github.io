@@ -1,128 +1,8 @@
 {
-  "updated_at": "2026-12-26T13:20:17.529464+00:00",
+  "updated_at": "2026-12-26T13:59:56.536015+00:00",
   "provider": "PandaScore",
-  "count": 9,
+  "count": 8,
   "matches": [
-    {
-      "id": 1876612,
-      "game": "Dota 2",
-      "name": "Lower Bracket Quarterfinals 2: RISE vs Froglings",
-      "status": "running",
-      "begin_at": "2026-12-26T10:00:44Z",
-      "scheduled_at": "2026-12-26T10:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139671,
-          "name": "RISE",
-          "acronym": "RISE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
-          "players": [
-            {
-              "id": 9379,
-              "name": "Tims",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9379/ezgif_7346952ac5fe0778.png",
-              "nationality": "PH",
-              "role": "4"
-            },
-            {
-              "id": 9381,
-              "name": "Raven",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9381/68b0b966c0097543de19f55efba90d08050711cb.png",
-              "nationality": "PH",
-              "role": "3"
-            },
-            {
-              "id": 9385,
-              "name": "MidOne",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9385/29e04fc76e5806c2cad3abef66a2354f9fb2868e.png",
-              "nationality": "MY",
-              "role": "2"
-            },
-            {
-              "id": 9831,
-              "name": "xNova",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9831/32503839_876856075840540_7203690848758792192_n_removebg_preview.png",
-              "nationality": "MY",
-              "role": "5"
-            },
-            {
-              "id": 25974,
-              "name": "Ghost",
-              "image_url": null,
-              "nationality": "MY",
-              "role": "1"
-            }
-          ]
-        },
-        {
-          "id": 139517,
-          "name": "Froglings",
-          "acronym": null,
-          "image_url": null,
-          "players": [
-            {
-              "id": 10784,
-              "name": "xsvampire",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/10784/x_svamp1_re_star_ladder_minor_s3.png",
-              "nationality": "KZ",
-              "role": "4"
-            },
-            {
-              "id": 14854,
-              "name": "SaberLight",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/14854/m2dg_oo3.png",
-              "nationality": "CZ",
-              "role": "3"
-            },
-            {
-              "id": 18127,
-              "name": "V-Tune",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/18127/v_tune_dota_summit_11.png",
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 26887,
-              "name": "KJ",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/26887/600px_kj_star_ladder_minor_s3.png",
-              "nationality": "BR",
-              "role": "5"
-            },
-            {
-              "id": 42027,
-              "name": "Stojkov",
-              "image_url": null,
-              "nationality": "MK",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139671,
-          "score": 1
-        },
-        {
-          "team_id": 139517,
-          "score": 1
-        }
-      ],
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1896953,
       "game": "CS2",
@@ -225,54 +105,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/bannylogovo"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1896952,
-      "game": "CS2",
-      "name": "Quarterfinal 1: mskLANERS vs RBA",
-      "status": "running",
-      "begin_at": "2026-12-26T11:24:03Z",
-      "scheduled_at": "2026-12-26T11:15:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 139827,
-          "name": "RBA",
-          "acronym": "RBA",
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 1
-        },
-        {
-          "team_id": 139827,
-          "score": 1
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/lockstocky"
         }
       ],
       "url": null
@@ -419,7 +251,7 @@
       "results": [
         {
           "team_id": 138494,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 136140,
@@ -435,126 +267,6 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/bkop"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1885237,
-      "game": "CS2",
-      "name": "Lower Bracket Semifinal: FOR vs Invicta",
-      "status": "running",
-      "begin_at": "2026-12-26T11:38:16Z",
-      "scheduled_at": "2026-12-26T11:35:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 137953,
-          "name": "Fortress",
-          "acronym": "FOR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
-          "players": [
-            {
-              "id": 63667,
-              "name": "BqreBedre",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63697,
-              "name": "GrEnNiE",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63698,
-              "name": "K1ngShield",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63699,
-              "name": "Brand",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63700,
-              "name": "As_K",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 137951,
-          "name": "Invicta",
-          "acronym": "Invicta",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
-          "players": [
-            {
-              "id": 31702,
-              "name": "vigg0",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 32378,
-              "name": "Griller",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 60460,
-              "name": "SinK",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63690,
-              "name": "artie",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63692,
-              "name": "Meldola",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137953,
-          "score": 1
-        },
-        {
-          "team_id": 137951,
-          "score": 1
-        }
-      ],
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/united21_en"
         }
       ],
       "url": null
@@ -835,6 +547,196 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1894332,
+      "game": "Dota 2",
+      "name": "Upper Bracket Final: Daxak Club vs GPK Club",
+      "status": "running",
+      "begin_at": "2026-12-26T13:47:01Z",
+      "scheduled_at": "2026-12-26T13:50:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+          "players": [
+            {
+              "id": 66167,
+              "name": "Eccobladee2k",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 66168,
+              "name": "MISOLO3",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67837,
+              "name": "R4DOM1R",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        },
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138719,
+          "score": 0
+        },
+        {
+          "team_id": 139810,
+          "score": 0
+        }
+      ],
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1876614,
+      "game": "Dota 2",
+      "name": "Upper Bracket Final: LEGION vs Na`Vi",
+      "status": "running",
+      "begin_at": "2026-12-26T13:57:12Z",
+      "scheduled_at": "2026-12-26T14:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139340,
+          "name": "LEGION",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
+          "players": [
+            {
+              "id": 9993,
+              "name": "Zayac",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9993/pic_20170508_380x460_3264852468.png",
+              "nationality": "KG",
+              "role": "4"
+            },
+            {
+              "id": 24495,
+              "name": "Malik",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": "3"
+            },
+            {
+              "id": 28042,
+              "name": "Copy",
+              "image_url": null,
+              "nationality": "DE",
+              "role": "2"
+            },
+            {
+              "id": 37208,
+              "name": "Xakoda",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            },
+            {
+              "id": 38393,
+              "name": "DarkLord^",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/38393/darklord__2024_9_pandas.png",
+              "nationality": "UA",
+              "role": "1"
+            }
+          ]
+        },
+        {
+          "id": 1699,
+          "name": "Natus Vincere",
+          "acronym": "Na`Vi",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
+          "players": [
+            {
+              "id": 42025,
+              "name": "gotthejuice",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/42025/ezgif_7e84c05d328097e6.png",
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 46471,
+              "name": "Riddys",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/46471/600px_riddys_2023_navi_junior.png",
+              "nationality": "UA",
+              "role": "5"
+            },
+            {
+              "id": 46472,
+              "name": "pma",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/46472/ezgif_70615b6373341fc1.png",
+              "nationality": "UA",
+              "role": "3"
+            },
+            {
+              "id": 46473,
+              "name": "daze",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/46473/600px_daze_2023_navi_junior.png",
+              "nationality": "KZ",
+              "role": "4"
+            },
+            {
+              "id": 50548,
+              "name": "Niku",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/50548/ezgif_73b18a57c943794e.png",
+              "nationality": "UA",
+              "role": "2"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139340,
+          "score": 0
+        },
+        {
+          "team_id": 1699,
+          "score": 0
+        }
+      ],
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epldota_en2"
         }
       ],
       "url": null
