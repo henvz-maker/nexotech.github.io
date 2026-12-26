@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:07:19.864506+00:00",
+  "updated_at": "2026-12-26T07:28:56.757385+00:00",
   "provider": "PandaScore",
   "count": 19,
   "tournaments": [
@@ -610,7 +610,7 @@
       "has_bracket": true,
       "live_supported": false,
       "url": null,
-      "winner_id": null,
+      "winner_id": 138284,
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
@@ -855,7 +855,7 @@
       "name": "Decider stage A",
       "slug": "dota-2-esports-pro-circuit-5-2026-decider-stage-a",
       "game": "Dota 2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2026-12-26T07:00:00Z",
       "end_at": "2026-12-29T17:00:00Z",
       "prizepool": null,
