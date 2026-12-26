@@ -1,128 +1,8 @@
 {
-  "updated_at": "2026-12-26T15:12:45.776816+00:00",
+  "updated_at": "2026-12-26T15:50:14.046954+00:00",
   "provider": "PandaScore",
-  "count": 3,
+  "count": 4,
   "matches": [
-    {
-      "id": 1876614,
-      "game": "Dota 2",
-      "name": "Upper Bracket Final: LEGION vs Na`Vi",
-      "status": "running",
-      "begin_at": "2026-12-26T13:57:12Z",
-      "scheduled_at": "2026-12-26T14:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139340,
-          "name": "LEGION",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
-          "players": [
-            {
-              "id": 9993,
-              "name": "Zayac",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9993/pic_20170508_380x460_3264852468.png",
-              "nationality": "KG",
-              "role": "4"
-            },
-            {
-              "id": 24495,
-              "name": "Malik",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": "3"
-            },
-            {
-              "id": 28042,
-              "name": "Copy",
-              "image_url": null,
-              "nationality": "DE",
-              "role": "2"
-            },
-            {
-              "id": 37208,
-              "name": "Xakoda",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            },
-            {
-              "id": 38393,
-              "name": "DarkLord^",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/38393/darklord__2024_9_pandas.png",
-              "nationality": "UA",
-              "role": "1"
-            }
-          ]
-        },
-        {
-          "id": 1699,
-          "name": "Natus Vincere",
-          "acronym": "Na`Vi",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
-          "players": [
-            {
-              "id": 42025,
-              "name": "gotthejuice",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/42025/ezgif_7e84c05d328097e6.png",
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 46471,
-              "name": "Riddys",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/46471/600px_riddys_2023_navi_junior.png",
-              "nationality": "UA",
-              "role": "5"
-            },
-            {
-              "id": 46472,
-              "name": "pma",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/46472/ezgif_70615b6373341fc1.png",
-              "nationality": "UA",
-              "role": "3"
-            },
-            {
-              "id": 46473,
-              "name": "daze",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/46473/600px_daze_2023_navi_junior.png",
-              "nationality": "KZ",
-              "role": "4"
-            },
-            {
-              "id": 50548,
-              "name": "Niku",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/50548/ezgif_73b18a57c943794e.png",
-              "nationality": "UA",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139340,
-          "score": 0
-        },
-        {
-          "team_id": 1699,
-          "score": 1
-        }
-      ],
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1872369,
       "game": "Dota 2",
@@ -244,7 +124,7 @@
       "results": [
         {
           "team_id": 135854,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 137540,
@@ -328,7 +208,7 @@
       "results": [
         {
           "team_id": 136657,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 127899,
@@ -344,6 +224,179 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/lockstocky"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896212,
+      "game": "Dota 2",
+      "name": "V vs Pandilo Brothers",
+      "status": "running",
+      "begin_at": "2026-12-26T15:29:59Z",
+      "scheduled_at": "2026-12-26T15:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 10006,
+              "name": "Palantimos",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10006/pic-20170922-800x500-6370371622.png",
+              "nationality": "BY",
+              "role": "3"
+            },
+            {
+              "id": 10416,
+              "name": "Ponlo",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10416/ponlo.png",
+              "nationality": "SG",
+              "role": "4"
+            },
+            {
+              "id": 21888,
+              "name": "Mo13ei",
+              "image_url": null,
+              "nationality": "DE",
+              "role": "2"
+            },
+            {
+              "id": 37816,
+              "name": "Nande",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/37816/600px_nande_2022_monaspa.png",
+              "nationality": "GE",
+              "role": "1"
+            },
+            {
+              "id": 56181,
+              "name": "help urself",
+              "image_url": null,
+              "nationality": "PL",
+              "role": "5"
+            }
+          ]
+        },
+        {
+          "id": 139809,
+          "name": "Pandilo Brothers",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139662,
+          "score": 0
+        },
+        {
+          "team_id": 139809,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider Stage B",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896956,
+      "game": "CS2",
+      "name": "Semifinal 2: LT vs APG",
+      "status": "running",
+      "begin_at": "2026-12-26T15:41:54Z",
+      "scheduled_at": "2026-12-26T15:40:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139491,
+          "name": "Lunacy Team",
+          "acronym": "LT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
+          "players": [
+            {
+              "id": 35034,
+              "name": "1NVISIBLE",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 36241,
+              "name": "k4nfuz",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 54002,
+              "name": "xm1nd",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 56470,
+              "name": "z3ndeR1221",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67251,
+              "name": "saizius",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139828,
+          "name": "APG",
+          "acronym": "APG",
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139491,
+          "score": 0
+        },
+        {
+          "team_id": 139828,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/gluck_esports"
         }
       ],
       "url": null
