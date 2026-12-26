@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-26T15:05:19.756379+00:00",
-  "count": 15,
+  "updated_at": "2026-12-26T16:00:01.106200+00:00",
+  "count": 16,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUNSaHVWUTk0Vzg1cm9ieFpmc1pGSG15TFBjUTNSakRXdHV6QmRsLVh2VEZJNUk0bUtQb29WVGNtVXViOFY0dGpiWFZVdTNRSDYtN0NLQURubGFuYWNRdDZGNFU5cmFSYnhPdkluVzNLODcydU5vSlBqOUNNYlpaYXh4dlM0Y1ZNSFRNd3NHczFkTjJOMUhJbUNISE8?oc=5",
+      "game": "League of Legends",
+      "title": "GAM Esports mira projeção global para o esports vietnamita",
+      "excerpt": "A equipe tem como objetivo levar o cenário vietnamita de esports a um patamar global.",
+      "body": "A GAM Esports aspira elevar o cenário de esports do Vietnã a um nível global, segundo o título publicado pelo Vietnam.vn.",
+      "source": "Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUNSaHVWUTk0Vzg1cm9ieFpmc1pGSG15TFBjUTNSakRXdHV6QmRsLVh2VEZJNUk0bUtQb29WVGNtVXViOFY0dGpiWFZVdTNRSDYtN0NLQURubGFuYWNRdDZGNFU5cmFSYnhPdkluVzNLODcydU5vSlBqOUNNYlpaYXh4dlM0Y1ZNSFRNd3NHczFkTjJOMUhJbUNISE8?oc=5",
+      "publisher_url": "https://www.vietnam.vn/pt/gam-esports-mang-khat-vong-the-thao-dien-tu-viet-nam-vuon-tam-the-gioi",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-26T11:17:11+00:00",
+      "generated_at": "2026-12-26T16:00:01.046959+00:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/26/1798279314322_01a2b156-4fdb-7a27-8161-ccf7c47a12d9.jpeg",
+      "image_credit": "Vietnam.vn"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jbGh0LU1zX2ZsS3NxaWt0YTIzbklXcm5nVDBDNUlkUFFFb2RMTjNLOGljV2NaZGRzYkt0ckJLTkxxRU84UjY1U25uVUNTZ1JQeXlDcS1POXI1Ukp6VHUtZjc3eUhwZHczdGplTjQ3ONIBd0FVX3lxTE9zUFI2cmVoYkx3dE1tVloxLWhESkZNbnFmaGl6ZFZSeGJjR3NlajBZRFVnRUd2amlaM3k5S0UwazhSVFF4Qk9qdWh3Z25QRjZyYnByMUg3NUFHX1BOWVhkano0R0lpbzFMVVd5UlhIVHUyaFRPMDRn?oc=5",
       "game": "Rainbow Six Siege",
