@@ -1,15 +1,27 @@
 {
-  "updated_at": "2026-12-26T19:33:10.888720+00:00",
-  "count": 0,
-  "items": [],
-  "collection_notes": [
-    "PC: HTTPError",
-    "PC: HTTPError",
-    "PlayStation: HTTPError",
-    "PlayStation: HTTPError",
-    "Xbox: HTTPError",
-    "Xbox: HTTPError",
-    "Nintendo: HTTPError",
-    "Nintendo: HTTPError"
-  ]
+  "updated_at": "2026-12-26T20:28:52.551472+00:00",
+  "count": 2,
+  "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZlZ5X0tnM0QzazlOVmFvcFROQlcxbGlYa2QweENqV2VqUlU5cVhIR2pvWnR0TUNVdC1UT0JSN3hBbFMwM1lQa2l5VUY3QlRNeW0yZUFrbFRYeFFQM283WnBockoyQkxiR1BXTFJpdjdnTlhMak83OXFCR0FiNFREc2FvZU5UNkdXcEJvY2habHFjbm11RFZYeXdCdWdXa0RIdFBrRkZrVW5iZG0tTkNNS0t6WVV5UThkLURhVm4yblZicHJxQlNUS2FLNDBZMDJTaHFnSG5kTWo4M2FhUHM0cXRicEtoZjhYTmZ0NE1QRE9mWnVRUlpfWg?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "O SDK e a BIOS do Nintendo PlayStation podem finalmente ser preservados após a descoberta inesperada de um disco rígido - Notebookcheck.info",
+      "summary": " O SDK e a BIOS do Nintendo PlayStation podem finalmente ser preservados após a descoberta inesperada de um disco rígido   Notebookcheck.info ",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZlZ5X0tnM0QzazlOVmFvcFROQlcxbGlYa2QweENqV2VqUlU5cVhIR2pvWnR0TUNVdC1UT0JSN3hBbFMwM1lQa2l5VUY3QlRNeW0yZUFrbFRYeFFQM283WnBockoyQkxiR1BXTFJpdjdnTlhMak83OXFCR0FiNFREc2FvZU5UNkdXcEJvY2habHFjbm11RFZYeXdCdWdXa0RIdFBrRkZrVW5iZG0tTkNNS0t6WVV5UThkLURhVm4yblZicHJxQlNUS2FLNDBZMDJTaHFnSG5kTWo4M2FhUHM0cXRicEtoZjhYTmZ0NE1QRE9mWnVRUlpfWg?oc=5",
+      "published_at": "2026-12-23T15:10:00+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVZMENMTERGX2I4THdMRlBXbG9vdTFkU2E1UGlUTm1KdTdXZVNTangycWlIcHBraTZwTG44WG5aeERJNkExemliWnhjd2U3WjFlaHF6ZFBCeTNsdkFHeWJ5SkNfQW9fbms0VlZnSWFHdEx0aVVCOGtVVDJvVDROVVBISFhqTGx1Z1VN?oc=5",
+      "platform": "PC",
+      "game": "PC",
+      "title": "Danganronpa 2×2 New Character Trailer Released - Spike Chunsoft",
+      "summary": " Danganronpa 2×2 New Character Trailer Released   Spike Chunsoft ",
+      "source": "Spike Chunsoft",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTVZMENMTERGX2I4THdMRlBXbG9vdTFkU2E1UGlUTm1KdTdXZVNTangycWlIcHBraTZwTG44WG5aeERJNkExemliWnhjd2U3WjFlaHF6ZFBCeTNsdkFHeWJ5SkNfQW9fbms0VlZnSWFHdEx0aVVCOGtVVDJvVDROVVBISFhqTGx1Z1VN?oc=5",
+      "published_at": "2026-12-23T01:50:17+00:00"
+    }
+  ],
+  "collection_notes": []
 }
