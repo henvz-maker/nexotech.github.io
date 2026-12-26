@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T19:59:13.008959+00:00",
+  "updated_at": "2026-12-26T20:35:27.996037+00:00",
   "provider": "PandaScore",
-  "count": 2,
+  "count": 1,
   "matches": [
     {
       "id": 1896957,
@@ -85,84 +85,6 @@
           "url": "https://www.twitch.tv/gluck_esports"
         }
       ],
-      "url": null
-    },
-    {
-      "id": 1896958,
-      "game": "CS2",
-      "name": "3rd Place Match: mskLANERS vs LT",
-      "status": "running",
-      "begin_at": "2026-12-26T18:43:18Z",
-      "scheduled_at": "2026-12-26T18:15:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "acronym": "LT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
-          "players": [
-            {
-              "id": 35034,
-              "name": "1NVISIBLE",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 36241,
-              "name": "k4nfuz",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 54002,
-              "name": "xm1nd",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 56470,
-              "name": "z3ndeR1221",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 67251,
-              "name": "saizius",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 0
-        },
-        {
-          "team_id": 139491,
-          "score": 1
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [],
       "url": null
     }
   ],
