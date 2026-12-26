@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T12:24:16.404979+00:00",
+  "updated_at": "2026-12-26T13:20:17.529464+00:00",
   "provider": "PandaScore",
   "count": 9,
   "matches": [
@@ -209,7 +209,7 @@
       "results": [
         {
           "team_id": 139491,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 137356,
@@ -317,90 +317,6 @@
       "tournament": "Playoffs",
       "videogame": "Counter-Strike",
       "streams": [],
-      "url": null
-    },
-    {
-      "id": 1896954,
-      "game": "CS2",
-      "name": "Quarterfinal 2: YAT vs VP.P",
-      "status": "running",
-      "begin_at": "2026-12-26T11:25:33Z",
-      "scheduled_at": "2026-12-26T11:25:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139824,
-          "name": "YATOROGOD",
-          "acronym": "YAT",
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "acronym": "VP.P",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
-          "players": [
-            {
-              "id": 56819,
-              "name": "TriBorgg1",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 61353,
-              "name": "rokilan",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64312,
-              "name": "fudzhy",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64313,
-              "name": "dep999",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64314,
-              "name": "Swem",
-              "image_url": null,
-              "nationality": "BY",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139824,
-          "score": 0
-        },
-        {
-          "team_id": 127899,
-          "score": 1
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/virtuspro"
-        }
-      ],
       "url": null
     },
     {
@@ -627,7 +543,7 @@
         },
         {
           "team_id": 137951,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "United21",
@@ -686,7 +602,7 @@
       "results": [
         {
           "team_id": 1931,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 135855,
@@ -810,7 +726,7 @@
         },
         {
           "team_id": 139245,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CyberClash",
@@ -822,6 +738,103 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/epl_pro"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896204,
+      "game": "Dota 2",
+      "name": "ECP vs TS",
+      "status": "running",
+      "begin_at": "2026-12-26T12:25:37Z",
+      "scheduled_at": "2026-12-26T12:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139814,
+          "name": "Eclipse",
+          "acronym": "ECP",
+          "image_url": null,
+          "players": [
+            {
+              "id": 69575,
+              "name": "unknownslayer",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": "1"
+            },
+            {
+              "id": 69576,
+              "name": "noragami aragotto",
+              "image_url": null,
+              "nationality": "EE",
+              "role": "3"
+            }
+          ]
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+          "players": [
+            {
+              "id": 41089,
+              "name": " emptiness死",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": "3"
+            },
+            {
+              "id": 44185,
+              "name": "Mikey ",
+              "image_url": null,
+              "nationality": "IR",
+              "role": "2"
+            },
+            {
+              "id": 44811,
+              "name": "Jeezy",
+              "image_url": null,
+              "nationality": "TR",
+              "role": "4"
+            },
+            {
+              "id": 46359,
+              "name": "Stoic",
+              "image_url": null,
+              "nationality": "TR",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139814,
+          "score": 0
+        },
+        {
+          "team_id": 139124,
+          "score": 1
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
         }
       ],
       "url": null
