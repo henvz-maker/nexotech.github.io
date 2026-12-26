@@ -1,140 +1,8 @@
 {
-  "updated_at": "2026-12-26T18:04:53.123780+00:00",
+  "updated_at": "2026-12-26T18:47:46.451686+00:00",
   "provider": "PandaScore",
-  "count": 5,
+  "count": 6,
   "matches": [
-    {
-      "id": 1884278,
-      "game": "CS2",
-      "name": "Lower bracket semifinal: WW vs NEM",
-      "status": "running",
-      "begin_at": "2026-12-26T16:01:03Z",
-      "scheduled_at": "2026-12-26T15:55:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 135497,
-          "name": "WW Team",
-          "acronym": "WW",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png",
-          "players": [
-            {
-              "id": 29712,
-              "name": "deko",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 39790,
-              "name": "Ryujin",
-              "image_url": null,
-              "nationality": "UZ",
-              "role": null
-            },
-            {
-              "id": 44661,
-              "name": "kelieN",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 46774,
-              "name": "tried",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 50011,
-              "name": "m3wsu",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 55701,
-              "name": "StRoGo",
-              "image_url": null,
-              "nationality": "TJ",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 137289,
-          "name": "Team Nemesis",
-          "acronym": "NEM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
-          "players": [
-            {
-              "id": 25467,
-              "name": "SELLTER",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 34992,
-              "name": "r3salt",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 37697,
-              "name": "Sdaim",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 46687,
-              "name": "tex1y",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 53409,
-              "name": "mag1k3Y",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 135497,
-          "score": 0
-        },
-        {
-          "team_id": 137289,
-          "score": 1
-        }
-      ],
-      "league": "CyberClash",
-      "serie": "Season 3 2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/97zoner"
-        },
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://kick.com/shadowgrind"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1894332,
       "game": "Dota 2",
@@ -185,7 +53,7 @@
       "results": [
         {
           "team_id": 138719,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139810,
@@ -281,7 +149,7 @@
         },
         {
           "team_id": 1931,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "EPL Masters",
@@ -394,7 +262,7 @@
         },
         {
           "team_id": 139327,
-          "score": 1
+          "score": 2
         }
       ],
       "league": "Spike Series",
@@ -460,7 +328,7 @@
       "results": [
         {
           "team_id": 138442,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139808,
@@ -478,6 +346,168 @@
           "url": "https://www.twitch.tv/cisdota2"
         }
       ],
+      "url": null
+    },
+    {
+      "id": 1896957,
+      "game": "CS2",
+      "name": "Grand Final: VP.P vs APG",
+      "status": "running",
+      "begin_at": "2026-12-26T18:13:20Z",
+      "scheduled_at": "2026-12-26T18:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 127899,
+          "name": "VP.Prodigy",
+          "acronym": "VP.P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png",
+          "players": [
+            {
+              "id": 56819,
+              "name": "TriBorgg1",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 61353,
+              "name": "rokilan",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64312,
+              "name": "fudzhy",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64313,
+              "name": "dep999",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64314,
+              "name": "Swem",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139828,
+          "name": "APG",
+          "acronym": "APG",
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 127899,
+          "score": 0
+        },
+        {
+          "team_id": 139828,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/gluck_esports"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896958,
+      "game": "CS2",
+      "name": "3rd Place Match: mskLANERS vs LT",
+      "status": "running",
+      "begin_at": "2026-12-26T18:43:18Z",
+      "scheduled_at": "2026-12-26T18:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 136657,
+          "name": "mskLANERS",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 139491,
+          "name": "Lunacy Team",
+          "acronym": "LT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
+          "players": [
+            {
+              "id": 35034,
+              "name": "1NVISIBLE",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 36241,
+              "name": "k4nfuz",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 54002,
+              "name": "xm1nd",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 56470,
+              "name": "z3ndeR1221",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67251,
+              "name": "saizius",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 136657,
+          "score": 0
+        },
+        {
+          "team_id": 139491,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [],
       "url": null
     }
   ],
