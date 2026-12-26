@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T09:23:19.248906+00:00",
+  "updated_at": "2026-12-26T10:02:01.890212+00:00",
   "provider": "PandaScore",
-  "count": 4,
+  "count": 9,
   "matches": [
     {
       "id": 1872367,
@@ -31,7 +31,7 @@
       "results": [
         {
           "team_id": 139664,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 129880,
@@ -151,7 +151,7 @@
       "results": [
         {
           "team_id": 128329,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 136140,
@@ -240,7 +240,7 @@
       "results": [
         {
           "team_id": 139741,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 138685,
@@ -381,6 +381,364 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896948,
+      "game": "CS2",
+      "name": "Round of 16 Match 6: JUMBO vs PRTZN",
+      "status": "running",
+      "begin_at": "2026-12-26T09:39:14Z",
+      "scheduled_at": "2026-12-26T09:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 1,
+      "opponents": [
+        {
+          "id": 137356,
+          "name": "JUMBO TEAM",
+          "acronym": "JUMBO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png",
+          "players": [
+            {
+              "id": 35139,
+              "name": "matusik",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 61753,
+              "name": "kinyx",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64916,
+              "name": "str0ngl",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 133891,
+          "name": "PARTIZAN",
+          "acronym": "PRTZN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137356,
+          "score": 0
+        },
+        {
+          "team_id": 133891,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/virtuspro"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896947,
+      "game": "CS2",
+      "name": "Round of 16 Match 5: APG vs STRASHLIKI",
+      "status": "running",
+      "begin_at": "2026-12-26T09:44:20Z",
+      "scheduled_at": "2026-12-26T09:40:00Z",
+      "match_type": "best_of",
+      "number_of_games": 1,
+      "opponents": [
+        {
+          "id": 139828,
+          "name": "APG",
+          "acronym": "APG",
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 139829,
+          "name": "STRASHLIKI",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139828,
+          "score": 0
+        },
+        {
+          "team_id": 139829,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [],
+      "url": null
+    },
+    {
+      "id": 1896950,
+      "game": "CS2",
+      "name": "Round of 16 Match 8: RCSF x crazytime vs Nightmare Esports",
+      "status": "running",
+      "begin_at": "2026-12-26T09:44:23Z",
+      "scheduled_at": "2026-12-26T09:40:00Z",
+      "match_type": "best_of",
+      "number_of_games": 1,
+      "opponents": [
+        {
+          "id": 139831,
+          "name": "RCSF x crazytime",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 139832,
+          "name": "Nightmare Esports",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139831,
+          "score": 0
+        },
+        {
+          "team_id": 139832,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [],
+      "url": null
+    },
+    {
+      "id": 1896949,
+      "game": "CS2",
+      "name": "Round of 16 Match 7: LT vs n9mo4ka",
+      "status": "running",
+      "begin_at": "2026-12-26T09:49:06Z",
+      "scheduled_at": "2026-12-26T09:40:00Z",
+      "match_type": "best_of",
+      "number_of_games": 1,
+      "opponents": [
+        {
+          "id": 139491,
+          "name": "Lunacy Team",
+          "acronym": "LT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
+          "players": [
+            {
+              "id": 35034,
+              "name": "1NVISIBLE",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 36241,
+              "name": "k4nfuz",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 54002,
+              "name": "xm1nd",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 56470,
+              "name": "z3ndeR1221",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67251,
+              "name": "saizius",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139830,
+          "name": "n9mo4ka",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139491,
+          "score": 0
+        },
+        {
+          "team_id": 139830,
+          "score": 0
+        }
+      ],
+      "league": "GLuck Community RAVE",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/gluck_esports"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1876612,
+      "game": "Dota 2",
+      "name": "Lower Bracket Quarterfinals 2: RISE vs Froglings",
+      "status": "running",
+      "begin_at": "2026-12-26T10:00:44Z",
+      "scheduled_at": "2026-12-26T10:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139671,
+          "name": "RISE",
+          "acronym": "RISE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
+          "players": [
+            {
+              "id": 9379,
+              "name": "Tims",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9379/ezgif_7346952ac5fe0778.png",
+              "nationality": "PH",
+              "role": "4"
+            },
+            {
+              "id": 9381,
+              "name": "Raven",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9381/68b0b966c0097543de19f55efba90d08050711cb.png",
+              "nationality": "PH",
+              "role": "3"
+            },
+            {
+              "id": 9385,
+              "name": "MidOne",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9385/29e04fc76e5806c2cad3abef66a2354f9fb2868e.png",
+              "nationality": "MY",
+              "role": "2"
+            },
+            {
+              "id": 9831,
+              "name": "xNova",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9831/32503839_876856075840540_7203690848758792192_n_removebg_preview.png",
+              "nationality": "MY",
+              "role": "5"
+            },
+            {
+              "id": 25974,
+              "name": "Ghost",
+              "image_url": null,
+              "nationality": "MY",
+              "role": "1"
+            }
+          ]
+        },
+        {
+          "id": 139517,
+          "name": "Froglings",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 10784,
+              "name": "xsvampire",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10784/x_svamp1_re_star_ladder_minor_s3.png",
+              "nationality": "KZ",
+              "role": "4"
+            },
+            {
+              "id": 14854,
+              "name": "SaberLight",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/14854/m2dg_oo3.png",
+              "nationality": "CZ",
+              "role": "3"
+            },
+            {
+              "id": 18127,
+              "name": "V-Tune",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/18127/v_tune_dota_summit_11.png",
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 26887,
+              "name": "KJ",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/26887/600px_kj_star_ladder_minor_s3.png",
+              "nationality": "BR",
+              "role": "5"
+            },
+            {
+              "id": 42027,
+              "name": "Stojkov",
+              "image_url": null,
+              "nationality": "MK",
+              "role": "2"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139671,
+          "score": 0
+        },
+        {
+          "team_id": 139517,
+          "score": 0
+        }
+      ],
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epldota_en2"
         }
       ],
       "url": null
