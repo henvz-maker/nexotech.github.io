@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-26T00:57:40.834946+00:00",
-  "count": 12,
+  "updated_at": "2026-12-26T01:55:21.325362+00:00",
+  "count": 13,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUcV9MMnNrekkyQmRMbGhzNHRXUi04Z3NOdUg4MWVMVGNNRXpJR2ZtaTV1Y0dtVHhTaTAzVGp5YV9zQnFIMmo2Q2J4TWpsTGN2cXVCaGRJZld5Yl9zSkNsQ1ZCenJ3aXA0Sk5zRm04bw?oc=5",
+      "game": "CS2",
+      "title": "Esports Charts lista a FASTCUP: TOPSKIN Cup #8 de CS2",
+      "excerpt": "Página reúne visualizador, visão geral e informações sobre o pool de prêmios do torneio.",
+      "body": "O Esports Charts apresenta uma página da FASTCUP: TOPSKIN Cup #8, torneio de CS2, com visualizador, visão geral e informações sobre o pool de prêmios. O material disponível não detalha valores, equipes ou resultados.",
+      "source": "Esports Charts",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUcV9MMnNrekkyQmRMbGhzNHRXUi04Z3NOdUg4MWVMVGNNRXpJR2ZtaTV1Y0dtVHhTaTAzVGp5YV9zQnFIMmo2Q2J4TWpsTGN2cXVCaGRJZld5Yl9zSkNsQ1ZCenJ3aXA0Sk5zRm04bw?oc=5",
+      "publisher_url": "https://escharts.com/pt/tournaments/csgo/fastcup-topskin-cup-8",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-25T21:15:36+00:00",
+      "generated_at": "2026-12-26T01:55:20.962691+00:00",
+      "image_fallback_checked_at": "2026-12-26T01:55:21.325137+00:00",
+      "image_fallback_version": 2
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR0VaMVdORWJUcVluUGRWSDgwTzdncmxuZGVzbnRVOUkzdGpFSVptRTZQdXA1XzF4ZzlnSUhEcG5QLVBEUy1nOUVhSUlsa0tYSXZJS3hkYmlsTDNwRVhTUlQ3YzBvNXo0Umk0R09qRlRYWVhJanFZbkJfcW1NUzcxUjc2Tm00MjJ2dDFLQi1RZHQwRnFNTm8ya0tmR3RFNzI5ZzJtQ1RFNzAzbXJ2emc2Sk5sTXdGLW1hSEU4a293dUpJQ1JNVURwdnlPcDRJZTA1dXQxMXAyQmpfaHRic090a0NjRHhtZw?oc=5",
       "game": "CS2",
