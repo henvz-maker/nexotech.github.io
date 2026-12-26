@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T14:36:06.969731+00:00",
+  "updated_at": "2026-12-26T15:12:45.776816+00:00",
   "provider": "PandaScore",
-  "count": 4,
+  "count": 3,
   "matches": [
     {
       "id": 1876614,
@@ -107,7 +107,7 @@
         },
         {
           "team_id": 1699,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "EPL Masters",
@@ -119,84 +119,6 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1894333,
-      "game": "Dota 2",
-      "name": "Lower Bracket Semifinal: NS Club vs Stariy Bog Club",
-      "status": "running",
-      "begin_at": "2026-12-26T14:03:45Z",
-      "scheduled_at": "2026-12-26T13:55:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 138725,
-          "name": "NS Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
-          "players": [
-            {
-              "id": 69604,
-              "name": "ihuntnoobs",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            },
-            {
-              "id": 69607,
-              "name": "ГОРОХ",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            },
-            {
-              "id": 69631,
-              "name": "Balabama",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 138727,
-          "name": "Stariy Bog Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png",
-          "players": [
-            {
-              "id": 67857,
-              "name": "Davay_Po_novoY",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138725,
-          "score": 1
-        },
-        {
-          "team_id": 138727,
-          "score": 0
-        }
-      ],
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/winlinestarseries"
         }
       ],
       "url": null
