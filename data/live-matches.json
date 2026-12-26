@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T10:02:01.890212+00:00",
+  "updated_at": "2026-12-26T10:38:44.298765+00:00",
   "provider": "PandaScore",
-  "count": 9,
+  "count": 7,
   "matches": [
     {
       "id": 1872367,
@@ -35,7 +35,7 @@
         },
         {
           "team_id": 129880,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CIS Battle",
@@ -386,76 +386,6 @@
       "url": null
     },
     {
-      "id": 1896948,
-      "game": "CS2",
-      "name": "Round of 16 Match 6: JUMBO vs PRTZN",
-      "status": "running",
-      "begin_at": "2026-12-26T09:39:14Z",
-      "scheduled_at": "2026-12-26T09:30:00Z",
-      "match_type": "best_of",
-      "number_of_games": 1,
-      "opponents": [
-        {
-          "id": 137356,
-          "name": "JUMBO TEAM",
-          "acronym": "JUMBO",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png",
-          "players": [
-            {
-              "id": 35139,
-              "name": "matusik",
-              "image_url": null,
-              "nationality": "BY",
-              "role": null
-            },
-            {
-              "id": 61753,
-              "name": "kinyx",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 64916,
-              "name": "str0ngl",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 133891,
-          "name": "PARTIZAN",
-          "acronym": "PRTZN",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137356,
-          "score": 0
-        },
-        {
-          "team_id": 133891,
-          "score": 0
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/virtuspro"
-        }
-      ],
-      "url": null
-    },
-    {
       "id": 1896947,
       "game": "CS2",
       "name": "Round of 16 Match 5: APG vs STRASHLIKI",
@@ -537,90 +467,6 @@
       "tournament": "Playoffs",
       "videogame": "Counter-Strike",
       "streams": [],
-      "url": null
-    },
-    {
-      "id": 1896949,
-      "game": "CS2",
-      "name": "Round of 16 Match 7: LT vs n9mo4ka",
-      "status": "running",
-      "begin_at": "2026-12-26T09:49:06Z",
-      "scheduled_at": "2026-12-26T09:40:00Z",
-      "match_type": "best_of",
-      "number_of_games": 1,
-      "opponents": [
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "acronym": "LT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png",
-          "players": [
-            {
-              "id": 35034,
-              "name": "1NVISIBLE",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 36241,
-              "name": "k4nfuz",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 54002,
-              "name": "xm1nd",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 56470,
-              "name": "z3ndeR1221",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 67251,
-              "name": "saizius",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 139830,
-          "name": "n9mo4ka",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139491,
-          "score": 0
-        },
-        {
-          "team_id": 139830,
-          "score": 0
-        }
-      ],
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/gluck_esports"
-        }
-      ],
       "url": null
     },
     {
