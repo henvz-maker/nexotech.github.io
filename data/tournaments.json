@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:19:41.434873+00:00",
+  "updated_at": "2026-12-26T20:57:18.182991+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -1059,7 +1059,7 @@
       "has_bracket": true,
       "live_supported": false,
       "url": null,
-      "winner_id": null,
+      "winner_id": 139828,
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
