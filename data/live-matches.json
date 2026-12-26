@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:12:20.150195+00:00",
+  "updated_at": "2026-12-26T08:05:19.385349+00:00",
   "provider": "PandaScore",
   "count": 2,
   "matches": [
@@ -101,102 +101,81 @@
       "url": null
     },
     {
-      "id": 1865915,
+      "id": 1865908,
       "game": "CS2",
-      "name": "Winners match: 5S vs WXM",
+      "name": "Elimination match: DQZS vs KG",
       "status": "running",
-      "begin_at": "2026-12-26T05:33:54Z",
-      "scheduled_at": "2026-12-26T05:30:00Z",
+      "begin_at": "2026-12-26T08:03:20Z",
+      "scheduled_at": "2026-12-26T08:30:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 138284,
-          "name": "5star",
-          "acronym": "5S",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "id": 137523,
+          "name": "DQZS",
+          "acronym": "DQZS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png",
           "players": [
             {
-              "id": 24513,
-              "name": "neuz",
+              "id": 52114,
+              "name": "Kon",
               "image_url": null,
-              "nationality": "MN",
+              "nationality": "CN",
               "role": null
             },
             {
-              "id": 26684,
-              "name": "rate",
+              "id": 62523,
+              "name": "DeathFine",
               "image_url": null,
-              "nationality": "MN",
+              "nationality": "CN",
               "role": null
             },
             {
-              "id": 26740,
-              "name": "clouden",
+              "id": 69632,
+              "name": "Lays",
               "image_url": null,
-              "nationality": "MN",
-              "role": null
-            },
-            {
-              "id": 39181,
-              "name": "ariucle",
-              "image_url": null,
-              "nationality": "MN",
-              "role": null
-            },
-            {
-              "id": 51801,
-              "name": "hoolig4n",
-              "image_url": null,
-              "nationality": "MN",
+              "nationality": null,
               "role": null
             }
           ]
         },
         {
-          "id": 139430,
-          "name": "Wept Xyloid Melancholy",
-          "acronym": "WXM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
+          "id": 137155,
+          "name": "Kaleido Gaming",
+          "acronym": "KG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png",
           "players": [
             {
-              "id": 68472,
-              "name": "Genxiu",
+              "id": 33208,
+              "name": "rage",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 68473,
-              "name": "1romma",
+              "id": 41932,
+              "name": "chuzhongT",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 68474,
-              "name": "outccc",
+              "id": 44235,
+              "name": "SPine",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 68475,
-              "name": "Kinatie",
+              "id": 50006,
+              "name": "expSasiKi",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 68476,
-              "name": "Currant",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 69239,
-              "name": "Liesr",
+              "id": 58140,
+              "name": "suki",
               "image_url": null,
               "nationality": "CN",
               "role": null
@@ -206,23 +185,23 @@
       ],
       "results": [
         {
-          "team_id": 138284,
-          "score": 1
+          "team_id": 137523,
+          "score": 0
         },
         {
-          "team_id": 139430,
+          "team_id": 137155,
           "score": 0
         }
       ],
       "league": "VOID Masters",
       "serie": "2026",
-      "tournament": "Group B",
+      "tournament": "Group A",
       "videogame": "Counter-Strike",
       "streams": [
         {
           "language": "ru",
           "main": false,
-          "url": "https://www.twitch.tv/vlark"
+          "url": "https://www.twitch.tv/kdacast2"
         },
         {
           "language": "en",
