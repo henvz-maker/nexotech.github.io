@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-26T16:38:22.820295+00:00",
-  "count": 16,
+  "updated_at": "2026-12-26T17:28:19.557074+00:00",
+  "count": 17,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmlpWDZkUDEybF9QMmRmbnFEeTJfY1RuV1l3eGpkWFg5SHlFb0sxZnNVa0k2T0tVLVFWSXFiQ2ZVVkloeDZFSUpxQ20wRzdCOW5NX0JKNEs0QU0zUnVWWVJLUkRXMmdwckVMSWJpSWJ0UW9QUW1KZHFhTHNCbEZQOTRqeGNuTGZBT1R4RU8wWXItT3VrOG5MTzBlaHhBR0I3cHU0MnIyczY3QURPYjhhZE1rSWw5WFUtY2c0RnJrU3VRWUVCbHF4TA?oc=5",
+      "game": "CS2",
+      "title": "Jogador brasileiro da Legacy fica em 17º no ranking mundial de CS2",
+      "excerpt": "Título da Rádio Itatiaia informa que um brasileiro da Legacy foi eleito o 17º melhor jogador do mundo em 2026.",
+      "body": "Um jogador brasileiro da Legacy foi eleito o 17º melhor do mundo em Counter-Strike 2 em 2026, segundo título publicado pela Rádio Itatiaia. A informação disponível não identifica o atleta.",
+      "source": "Rádio Itatiaia",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbmlpWDZkUDEybF9QMmRmbnFEeTJfY1RuV1l3eGpkWFg5SHlFb0sxZnNVa0k2T0tVLVFWSXFiQ2ZVVkloeDZFSUpxQ20wRzdCOW5NX0JKNEs0QU0zUnVWWVJLUkRXMmdwckVMSWJpSWJ0UW9QUW1KZHFhTHNCbEZQOTRqeGNuTGZBT1R4RU8wWXItT3VrOG5MTzBlaHhBR0I3cHU0MnIyczY3QURPYjhhZE1rSWw5WFUtY2c0RnJrU3VRWUVCbHF4TA?oc=5",
+      "publisher_url": "https://www.itatiaia.com.br/esportes/esports/counter-strike-2-brasileiro-da-legacy-e-eleito-o-17-melhor-jogador-do-mundo-em-2026/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-26T17:02:37+00:00",
+      "generated_at": "2026-12-26T17:28:19.457648+00:00",
+      "image_url": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/12/Latto.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
+      "image_credit": "Rádio Itatiaia"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUNSaHVWUTk0Vzg1cm9ieFpmc1pGSG15TFBjUTNSakRXdHV6QmRsLVh2VEZJNUk0bUtQb29WVGNtVXViOFY0dGpiWFZVdTNRSDYtN0NLQURubGFuYWNRdDZGNFU5cmFSYnhPdkluVzNLODcydU5vSlBqOUNNYlpaYXh4dlM0Y1ZNSFRNd3NHczFkTjJOMUhJbUNISE8?oc=5",
       "game": "League of Legends",
