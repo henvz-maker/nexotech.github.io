@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-27T16:01:52.651851+00:00",
-  "count": 28,
+  "updated_at": "2026-12-27T17:03:46.059175+00:00",
+  "count": 29,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHBLWFRvTkg4eHBPbGhUakRHZnB2MjNGczBxWi1ETTBLcUNOZVlyRzRRSjk4RUlCSjZqdmVhRVpRV0tYMzZYdkdQUnBWZlBQVzhpMmpfQXJOT1FJRGVBUWdWN2V1STBPTXBYOU5kZjRxMzN5NmNLcWhhb3JMWVhuUXNhSV9UOVhlN3Bhc2lvdXZ3ZnV2WGp0a1RFcmZlTHhhRnpNZ3B4dWd1MkgxUHE2Q21sQ2ZGZVBrWFFZZ2k5c0xEa1dzN3c?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "Alpha7 Esports fica em 3º no PMGC 2026",
+      "excerpt": "Equipe brasileira alcança o terceiro lugar no campeonato de PUBG MOBILE.",
+      "body": "A Alpha7 Esports, equipe brasileira de PUBG MOBILE, terminou em terceiro lugar no PMGC 2026.",
+      "source": "Drops de Jogos",
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHBLWFRvTkg4eHBPbGhUakRHZnB2MjNGczBxWi1ETTBLcUNOZVlyRzRRSjk4RUlCSjZqdmVhRVpRV0tYMzZYdkdQUnBWZlBQVzhpMmpfQXJOT1FJRGVBUWdWN2V1STBPTXBYOU5kZjRxMzN5NmNLcWhhb3JMWVhuUXNhSV9UOVhlN3Bhc2lvdXZ3ZnV2WGp0a1RFcmZlTHhhRnpNZ3B4dWd1MkgxUHE2Q21sQ2ZGZVBrWFFZZ2k5c0xEa1dzN3c?oc=5",
+      "publisher_url": "https://dropsdejogos.uai.com.br/noticias/industria/pubg-mobile-alpha7-esports-time-brasileiro-termina-em-3o-lugar-no-pmgc-2026/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-27T14:53:59+00:00",
+      "generated_at": "2026-12-27T17:03:46.058892+00:00",
+      "image_url": "https://dropsdejogos.uai.com.br/wp-content/uploads/sites/10/2026/12/unnamed-7-1-scaled.jpg",
+      "image_credit": "Drops de Jogos"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLW1qTGQyY0pzTlpXQks2VTExbmNrVkludk1IMDd0QkZtNG15QVg1M29nZW90VlpEeGtyX0NEdXZ2bUVvTVhVeG9PM25MZGo0OWxXS0ZVQ3Nna2RRbGE0Y1lULWk3VXFvY1l3T1hxaGpZdFZ0SDVLTTZHNUpfTUtBU1BmVQ?oc=5",
       "game": "CS2",
