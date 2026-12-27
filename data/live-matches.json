@@ -1,136 +1,67 @@
 {
-  "updated_at": "2026-12-27T07:43:01.935179+00:00",
+  "updated_at": "2026-12-27T08:28:27.053494+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1865917,
-      "game": "CS2",
-      "name": "Decider match: WXM vs BG",
+      "id": 1872373,
+      "game": "Dota 2",
+      "name": "Upper bracket semifinal 1: Legends Gaming vs YeS",
       "status": "running",
-      "begin_at": "2026-12-27T05:53:09Z",
-      "scheduled_at": "2026-12-27T05:50:00Z",
+      "begin_at": "2026-12-27T08:04:07Z",
+      "scheduled_at": "2026-12-27T08:00:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 139430,
-          "name": "Wept Xyloid Melancholy",
-          "acronym": "WXM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
-          "players": [
-            {
-              "id": 68472,
-              "name": "Genxiu",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 68473,
-              "name": "1romma",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 68474,
-              "name": "outccc",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 68475,
-              "name": "Kinatie",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 68476,
-              "name": "Currant",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 69239,
-              "name": "Liesr",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            }
-          ]
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "players": []
         },
         {
-          "id": 139737,
-          "name": "Beast Gaming",
-          "acronym": "BG",
-          "image_url": null,
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
           "players": [
             {
-              "id": 37266,
-              "name": "Miami",
+              "id": 37182,
+              "name": "Shigetsu",
               "image_url": null,
-              "nationality": "CN",
-              "role": null
+              "nationality": "UA",
+              "role": "1"
             },
             {
-              "id": 47252,
-              "name": "jiejie",
+              "id": 51355,
+              "name": "Rain",
               "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 53173,
-              "name": "3gl",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 54909,
-              "name": "Siyi",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 54910,
-              "name": "Zy88",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
+              "nationality": "RU",
+              "role": "2"
             }
           ]
         }
       ],
       "results": [
         {
-          "team_id": 139430,
-          "score": 1
+          "team_id": 139664,
+          "score": 0
         },
         {
-          "team_id": 139737,
+          "team_id": 1931,
           "score": 0
         }
       ],
-      "league": "VOID Masters",
-      "serie": "2026",
-      "tournament": "Group B",
-      "videogame": "Counter-Strike",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
       "streams": [
         {
           "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/trisscary"
-        },
-        {
-          "language": "en",
           "main": true,
-          "url": "https://www.twitch.tv/Trottah"
+          "url": "https://www.twitch.tv/cisdota2"
         }
       ],
       "url": null
