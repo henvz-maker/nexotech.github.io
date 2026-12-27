@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T11:54:03.149842+00:00",
+  "updated_at": "2026-12-27T12:38:40.631132+00:00",
   "provider": "PandaScore",
-  "count": 3,
+  "count": 5,
   "matches": [
     {
       "id": 1872193,
@@ -107,7 +107,7 @@
         },
         {
           "team_id": 136140,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "ESL Challenger China",
@@ -244,7 +244,7 @@
         },
         {
           "team_id": 138442,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CIS Battle",
@@ -256,6 +256,222 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1874464,
+      "game": "Valorant",
+      "name": "Grand Final: FUT vs EF",
+      "status": "running",
+      "begin_at": "2026-12-27T12:02:16Z",
+      "scheduled_at": "2026-12-27T12:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 5,
+      "opponents": [
+        {
+          "id": 128578,
+          "name": "FUT Esports",
+          "acronym": "FUT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png",
+          "players": [
+            {
+              "id": 33612,
+              "name": "aspas",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/33612/ezgif_6_aaaa6f426b.png",
+              "nationality": "BR",
+              "role": null
+            },
+            {
+              "id": 38554,
+              "name": "Wo0t",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/38554/ezgif_7_b9d790635c.png",
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 40643,
+              "name": "yetujey",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/40643/600px_fire_flux_esports_yetujey.png",
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 54254,
+              "name": "BatuJnAX",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 61384,
+              "name": "hezacoil",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 129662,
+          "name": "Eternal Fire",
+          "acronym": "EF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png",
+          "players": [
+            {
+              "id": 33257,
+              "name": "sociablee",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/33257/600px_fire_flux_esports_sociabl_ee.png",
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 43782,
+              "name": "KROSTALY",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 58549,
+              "name": "s0pp",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 59521,
+              "name": "echo",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 60634,
+              "name": "Favian",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 62856,
+              "name": "BadreX",
+              "image_url": null,
+              "nationality": "TR",
+              "role": null
+            },
+            {
+              "id": 68525,
+              "name": "EF dragon",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 128578,
+          "score": 0
+        },
+        {
+          "team_id": 129662,
+          "score": 0
+        }
+      ],
+      "league": "TESFED Turkish Cup",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Valorant",
+      "streams": [
+        {
+          "language": "tr",
+          "main": true,
+          "url": "https://www.twitch.tv/tesfed"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896207,
+      "game": "Dota 2",
+      "name": "P- vs TS",
+      "status": "running",
+      "begin_at": "2026-12-27T12:18:21Z",
+      "scheduled_at": "2026-12-27T12:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 129222,
+          "name": "potn9ki",
+          "acronym": "P-",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
+          "players": []
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "acronym": "TS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
+          "players": [
+            {
+              "id": 41089,
+              "name": " emptiness死",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": "3"
+            },
+            {
+              "id": 44185,
+              "name": "Mikey ",
+              "image_url": null,
+              "nationality": "IR",
+              "role": "2"
+            },
+            {
+              "id": 44811,
+              "name": "Jeezy",
+              "image_url": null,
+              "nationality": "TR",
+              "role": "4"
+            },
+            {
+              "id": 46359,
+              "name": "Stoic",
+              "image_url": null,
+              "nationality": "TR",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129222,
+          "score": 0
+        },
+        {
+          "team_id": 139124,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
         }
       ],
       "url": null
