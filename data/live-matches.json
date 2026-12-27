@@ -1,92 +1,8 @@
 {
-  "updated_at": "2026-12-27T14:12:51.281865+00:00",
+  "updated_at": "2026-12-27T14:51:24.595081+00:00",
   "provider": "PandaScore",
-  "count": 5,
+  "count": 6,
   "matches": [
-    {
-      "id": 1872374,
-      "game": "Dota 2",
-      "name": "Upper bracket semifinal 2: Z10 vs MODUS",
-      "status": "running",
-      "begin_at": "2026-12-27T11:02:48Z",
-      "scheduled_at": "2026-12-27T11:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 135854,
-          "name": "Zero Tenacity",
-          "acronym": "Z10",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-          "players": [
-            {
-              "id": 10724,
-              "name": "Nefrit",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/10724/nefrit_extremum_2021.png",
-              "nationality": "UA",
-              "role": "3"
-            },
-            {
-              "id": 33879,
-              "name": "Worick",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            },
-            {
-              "id": 36283,
-              "name": "desire",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/36283/ezgif_2_4257ca9d00.png",
-              "nationality": "GR",
-              "role": "4"
-            },
-            {
-              "id": 54802,
-              "name": "dream`",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/54802/600px_dream__star_ladder_minor_s3.png",
-              "nationality": "KG",
-              "role": "1"
-            },
-            {
-              "id": 58110,
-              "name": "mrls",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "4"
-            }
-          ]
-        },
-        {
-          "id": 138442,
-          "name": "MODUS",
-          "acronym": "MODUS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 135854,
-          "score": 1
-        },
-        {
-          "team_id": 138442,
-          "score": 1
-        }
-      ],
-      "league": "CIS Battle",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1874464,
       "game": "Valorant",
@@ -512,7 +428,7 @@
       "results": [
         {
           "team_id": 139594,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 137289,
@@ -528,6 +444,107 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/epl_pro"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1882385,
+      "game": "CS2",
+      "name": "Grand Final: AUNK vs Shadowkek",
+      "status": "running",
+      "begin_at": "2026-12-27T14:30:00Z",
+      "scheduled_at": "2026-12-27T14:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 5,
+      "opponents": [
+        {
+          "id": 138880,
+          "name": "Team Aunkere",
+          "acronym": "AUNK",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138880/533px_team_aunkere_bbsb5_allmode.png",
+          "players": []
+        },
+        {
+          "id": 137747,
+          "name": "Team Shadowkek",
+          "acronym": "Shadowkek",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138880,
+          "score": 0
+        },
+        {
+          "team_id": 137747,
+          "score": 0
+        }
+      ],
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.youtube.com/@betboomesports/live"
+        },
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/betboom_sb_cs"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1872371,
+      "game": "Dota 2",
+      "name": "Lower bracket round 1 match 1: Mnsp vs 4P",
+      "status": "running",
+      "begin_at": "2026-12-27T14:35:58Z",
+      "scheduled_at": "2026-12-27T14:35:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 129880,
+          "name": "Monaspa",
+          "acronym": "Mnsp",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
+          "players": []
+        },
+        {
+          "id": 135855,
+          "name": "4Pirates",
+          "acronym": "4P",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129880,
+          "score": 0
+        },
+        {
+          "team_id": 135855,
+          "score": 0
+        }
+      ],
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/cisdota2"
         }
       ],
       "url": null
