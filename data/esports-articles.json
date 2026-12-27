@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-27T09:33:41.276854+00:00",
-  "count": 27,
+  "updated_at": "2026-12-27T10:30:06.255875+00:00",
+  "count": 28,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLW1qTGQyY0pzTlpXQks2VTExbmNrVkludk1IMDd0QkZtNG15QVg1M29nZW90VlpEeGtyX0NEdXZ2bUVvTVhVeG9PM25MZGo0OWxXS0ZVQ3Nna2RRbGE0Y1lULWk3VXFvY1l3T1hxaGpZdFZ0SDVLTTZHNUpfTUtBU1BmVQ?oc=5",
+      "game": "CS2",
+      "title": "CS2: chamada da shattered.io menciona DX12 e quatro correções",
+      "excerpt": "O título da publicação afirma que não há prova de DX12 e cita quatro correções e 11 de novembro de 2026.",
+      "body": "Uma chamada da shattered.io sobre FPS em CS2 afirma não haver prova de DX12 e menciona quatro correções, além de citar 11 de novembro de 2026. O trecho disponível não informa quais são as correções nem apresenta detalhes sobre a alegação relacionada ao DX12.",
+      "source": "shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLW1qTGQyY0pzTlpXQks2VTExbmNrVkludk1IMDd0QkZtNG15QVg1M29nZW90VlpEeGtyX0NEdXZ2bUVvTVhVeG9PM25MZGo0OWxXS0ZVQ3Nna2RRbGE0Y1lULWk3VXFvY1l3T1hxaGpZdFZ0SDVLTTZHNUpfTUtBU1BmVQ?oc=5",
+      "publisher_url": "https://shattered.io/pt/cs2-fps-otimizacao-directx-11-reflex-anti-lag-2-2026/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-24T22:34:09+00:00",
+      "generated_at": "2026-12-27T10:30:06.255519+00:00",
+      "image_url": "https://shattered.io/pt/wp-content/uploads/sites/10/2026/11/cs2-fps-otimizacao-directx-11-reflex-anti-lag-2-2026-gen.webp",
+      "image_credit": "shattered.io"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUldQVkFtM2xYRUFsaTlzUTNacnlsN2RVdDlvTENCOFg1blhnT1VYREJPa3MxZ3QyaFNNVVM4MUlYOHlRUUVTOWd0RnRJMjA4QWtDSHlqS2sxVVQwOFBlMVZoZGhIMVhoQ0dGX1JiUzRMaWp6WTJDSTZ1LWYzMmIwWHNTSjBHTGVOel93VW1ZeC1rME9qLUY1a3ZFVlFzUQ?oc=5",
       "game": "League of Legends",

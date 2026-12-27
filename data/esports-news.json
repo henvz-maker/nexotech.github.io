@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T09:33:30.535944+00:00",
-  "count": 16,
+  "updated_at": "2026-12-27T10:29:49.023237+00:00",
+  "count": 17,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2FLZ1NsQzBVUjFwZ1h2R0F3Q1N6SDZBbWR0UzdDZmluX01QRHdEd19rYkZNY2VPZmtWYzNLUlNublNza0tzcG80TU94YnRjUlVQNUNudm5fc2VRUHlWWU02T2tMTVdTTHM5dzlabUViSDJjTU0wRUJFdXlRbTYwVzZRdzlFUnhxTUJEWmZYX2pNaXpNOC1QRndHNWgzMEZJ?oc=5",
@@ -150,6 +150,16 @@
       "source": "games.gg",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSng1b0gyQkJEN0FZZE93MVRpU3N5bkszWTRKUnVWRzB3enlWNzNiU0ExR1FzdlgxejFOVGRfbzRJSEFpLXNUQnB4UWxOM0NRZTRxdEJ0VXp4TzJRS2dkTmtLc18zcEQyZUtWektiSGFDbDJ3VE5QMXhvWlYzZnN4NlFSNW5tMVl1UGxlaVlzclJiUnRJT0Y1ZFkzTXROaVlud1p6b0V5R2F4bU9Bd0ZKbXZYTTRYcE9walRkTHVLMnhfam8xc3dMSXd4YUtka3hZVkM4c1VR?oc=5",
       "published_at": "2026-12-25T10:57:04+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLW1qTGQyY0pzTlpXQks2VTExbmNrVkludk1IMDd0QkZtNG15QVg1M29nZW90VlpEeGtyX0NEdXZ2bUVvTVhVeG9PM25MZGo0OWxXS0ZVQ3Nna2RRbGE0Y1lULWk3VXFvY1l3T1hxaGpZdFZ0SDVLTTZHNUpfTUtBU1BmVQ?oc=5",
+      "game": "CS2",
+      "title": "CS2 FPS: Sem Prova de DX12, 4 Correções a 11 Nov [2026] - shattered.io",
+      "summary": " CS2 FPS: Sem Prova de DX12, 4 Correções a 11 Nov [2026] &nbsp;&nbsp; shattered.io ",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLW1qTGQyY0pzTlpXQks2VTExbmNrVkludk1IMDd0QkZtNG15QVg1M29nZW90VlpEeGtyX0NEdXZ2bUVvTVhVeG9PM25MZGo0OWxXS0ZVQ3Nna2RRbGE0Y1lULWk3VXFvY1l3T1hxaGpZdFZ0SDVLTTZHNUpfTUtBU1BmVQ?oc=5",
+      "published_at": "2026-12-24T22:34:09+00:00",
       "image_url": null
     },
     {
