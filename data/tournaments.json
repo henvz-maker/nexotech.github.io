@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:02:18.141122+00:00",
+  "updated_at": "2026-12-27T10:56:38.765580+00:00",
   "provider": "PandaScore",
   "count": 16,
   "tournaments": [
@@ -880,8 +880,41 @@
       "serie": "2026",
       "location": null,
       "venue": null,
-      "team_count": null,
-      "teams": [],
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
+          "location": "CN",
+          "players": []
+        }
+      ],
       "has_bracket": true,
       "live_supported": false,
       "url": null,
