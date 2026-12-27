@@ -1,71 +1,8 @@
 {
-  "updated_at": "2026-12-27T09:13:55.365937+00:00",
+  "updated_at": "2026-12-27T09:57:06.878156+00:00",
   "provider": "PandaScore",
   "count": 3,
   "matches": [
-    {
-      "id": 1872373,
-      "game": "Dota 2",
-      "name": "Upper bracket semifinal 1: Legends Gaming vs YeS",
-      "status": "running",
-      "begin_at": "2026-12-27T08:04:07Z",
-      "scheduled_at": "2026-12-27T08:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139664,
-          "name": "Legends Gaming",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-          "players": []
-        },
-        {
-          "id": 1931,
-          "name": "Yellow Submarine",
-          "acronym": "YeS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-          "players": [
-            {
-              "id": 37182,
-              "name": "Shigetsu",
-              "image_url": null,
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 51355,
-              "name": "Rain",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139664,
-          "score": 0
-        },
-        {
-          "team_id": 1931,
-          "score": 1
-        }
-      ],
-      "league": "CIS Battle",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1872193,
       "game": "Dota 2",
@@ -291,7 +228,60 @@
         {
           "language": "en",
           "main": true,
-          "url": "https://www.twitch.tv/epc_en"
+          "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1882384,
+      "game": "CS2",
+      "name": "Lower Bracket Final: Shadowkek vs CHO",
+      "status": "running",
+      "begin_at": "2026-12-27T09:26:39Z",
+      "scheduled_at": "2026-12-27T09:30:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 137747,
+          "name": "Team Shadowkek",
+          "acronym": "Shadowkek",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png",
+          "players": []
+        },
+        {
+          "id": 139800,
+          "name": "Team chopper",
+          "acronym": "CHO",
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137747,
+          "score": 0
+        },
+        {
+          "team_id": 139800,
+          "score": 0
+        }
+      ],
+      "league": "BetBoom Streamers Battle",
+      "serie": "Season 7 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.youtube.com/@betboomesports/live"
+        },
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/betboom_sb_cs"
         }
       ],
       "url": null
