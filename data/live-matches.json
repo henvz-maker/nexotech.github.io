@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T12:38:40.631132+00:00",
+  "updated_at": "2026-12-27T13:30:07.962616+00:00",
   "provider": "PandaScore",
-  "count": 5,
+  "count": 7,
   "matches": [
     {
       "id": 1872193,
@@ -124,59 +124,6 @@
       "url": null
     },
     {
-      "id": 1882384,
-      "game": "CS2",
-      "name": "Lower Bracket Final: Shadowkek vs CHO",
-      "status": "running",
-      "begin_at": "2026-12-27T09:26:39Z",
-      "scheduled_at": "2026-12-27T09:30:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 137747,
-          "name": "Team Shadowkek",
-          "acronym": "Shadowkek",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137747/533px_team_shadowkek_bbsb5_allmode.png",
-          "players": []
-        },
-        {
-          "id": 139800,
-          "name": "Team chopper",
-          "acronym": "CHO",
-          "image_url": null,
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137747,
-          "score": 1
-        },
-        {
-          "team_id": 139800,
-          "score": 1
-        }
-      ],
-      "league": "BetBoom Streamers Battle",
-      "serie": "Season 7 2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "ru",
-          "main": false,
-          "url": "https://www.youtube.com/@betboomesports/live"
-        },
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/betboom_sb_cs"
-        }
-      ],
-      "url": null
-    },
-    {
       "id": 1872374,
       "game": "Dota 2",
       "name": "Upper bracket semifinal 2: Z10 vs MODUS",
@@ -240,7 +187,7 @@
       "results": [
         {
           "team_id": 135854,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 138442,
@@ -374,7 +321,7 @@
       "results": [
         {
           "team_id": 128578,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 129662,
@@ -455,7 +402,7 @@
         },
         {
           "team_id": 139124,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Esports Pro Circuit ",
@@ -472,6 +419,317 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1894334,
+      "game": "Dota 2",
+      "name": "Lower Bracket Final : Daxak Club vs NS Club",
+      "status": "running",
+      "begin_at": "2026-12-27T13:02:12Z",
+      "scheduled_at": "2026-12-27T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
+          "players": [
+            {
+              "id": 66167,
+              "name": "Eccobladee2k",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 66168,
+              "name": "MISOLO3",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67837,
+              "name": "R4DOM1R",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        },
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
+          "players": [
+            {
+              "id": 69604,
+              "name": "ihuntnoobs",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            },
+            {
+              "id": 69607,
+              "name": "ГОРОХ",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            },
+            {
+              "id": 69631,
+              "name": "Balabama",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138719,
+          "score": 0
+        },
+        {
+          "team_id": 138725,
+          "score": 0
+        }
+      ],
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1876613,
+      "game": "Dota 2",
+      "name": "Lower Bracket Semifinal : YeS vs RISE",
+      "status": "running",
+      "begin_at": "2026-12-27T13:05:37Z",
+      "scheduled_at": "2026-12-27T13:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "players": [
+            {
+              "id": 37182,
+              "name": "Shigetsu",
+              "image_url": null,
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 51355,
+              "name": "Rain",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            }
+          ]
+        },
+        {
+          "id": 139671,
+          "name": "RISE",
+          "acronym": "RISE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
+          "players": [
+            {
+              "id": 9379,
+              "name": "Tims",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9379/ezgif_7346952ac5fe0778.png",
+              "nationality": "PH",
+              "role": "4"
+            },
+            {
+              "id": 9381,
+              "name": "Raven",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9381/68b0b966c0097543de19f55efba90d08050711cb.png",
+              "nationality": "PH",
+              "role": "3"
+            },
+            {
+              "id": 9385,
+              "name": "MidOne",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9385/29e04fc76e5806c2cad3abef66a2354f9fb2868e.png",
+              "nationality": "MY",
+              "role": "2"
+            },
+            {
+              "id": 9831,
+              "name": "xNova",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9831/32503839_876856075840540_7203690848758792192_n_removebg_preview.png",
+              "nationality": "MY",
+              "role": "5"
+            },
+            {
+              "id": 25974,
+              "name": "Ghost",
+              "image_url": null,
+              "nationality": "MY",
+              "role": "1"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 0
+        },
+        {
+          "team_id": 139671,
+          "score": 0
+        }
+      ],
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epldota_en2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1884279,
+      "game": "CS2",
+      "name": "Lower bracket final: LUN vs NEM",
+      "status": "running",
+      "begin_at": "2026-12-27T13:09:18Z",
+      "scheduled_at": "2026-12-27T13:10:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "players": [
+            {
+              "id": 28433,
+              "name": "SynyX",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 59652,
+              "name": "SquEzxc",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62185,
+              "name": "tw1sterzaza",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62187,
+              "name": "pleynnn",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64142,
+              "name": "DAN9ARMATURA",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 137289,
+          "name": "Team Nemesis",
+          "acronym": "NEM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "players": [
+            {
+              "id": 25467,
+              "name": "SELLTER",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 34992,
+              "name": "r3salt",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 37697,
+              "name": "Sdaim",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 46687,
+              "name": "tex1y",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 53409,
+              "name": "mag1k3Y",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139594,
+          "score": 0
+        },
+        {
+          "team_id": 137289,
+          "score": 0
+        }
+      ],
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/epl_pro"
         }
       ],
       "url": null
