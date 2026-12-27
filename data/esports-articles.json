@@ -1,7 +1,39 @@
 {
-  "updated_at": "2026-12-27T00:46:58.302539+00:00",
-  "count": 22,
+  "updated_at": "2026-12-27T01:51:54.365105+00:00",
+  "count": 24,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1d6S1FVazhBSVJvRUJZRC1HR3ZyTWpzT3dTMU00RUdqWkx5RlJPSmRWVWQzQWVKMHQtR01sSmNtbjhhdkl1MUVMZkVDcWxaQXJqd1NRYUN2QnhSc25RWm5WTGdNNTU5VnB1eVBBZU9GQ2VMSWk4LVk4dTdkdjZSZ3V2ZlNiZUJ2U1B4R1J3VkhBZFlhS083ay1FZTVuWF84dG9tSUJYQzByVEk2ZGZHQWVxMDJxZHRhamNjdEFuOA?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "PUBG: BATTLEGROUNDS: preço e uso do cartão de renomear - games.gg",
+      "excerpt": "PUBG: BATTLEGROUNDS: preço e uso do cartão de renomear games.gg",
+      "body": "PUBG: BATTLEGROUNDS: preço e uso do cartão de renomear games.gg\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1d6S1FVazhBSVJvRUJZRC1HR3ZyTWpzT3dTMU00RUdqWkx5RlJPSmRWVWQzQWVKMHQtR01sSmNtbjhhdkl1MUVMZkVDcWxaQXJqd1NRYUN2QnhSc25RWm5WTGdNNTU5VnB1eVBBZU9GQ2VMSWk4LVk4dTdkdjZSZ3V2ZlNiZUJ2U1B4R1J3VkhBZFlhS083ay1FZTVuWF84dG9tSUJYQzByVEk2ZGZHQWVxMDJxZHRhamNjdEFuOA?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/pubg-battlegrounds/guides/pubg-battlegrounds-pre%C3%A7o-do-cart%C3%A3o-de-renomear-e-passo-a-passo/",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-26T16:45:08+00:00",
+      "generated_at": "2026-12-27T01:51:54.264560+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=pubg-battlegrounds-pre%C3%A7o-do-cart%C3%A3o-de-renomear-e-passo-a-passo&lang=pt-BR&u=tqnw0a&v=3",
+      "image_credit": "games.gg"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3IwOWV0SzhDTmtHaUJob1lsdjZ6R09oc1Y2VnhKaVN4a1pRV2JrQ2JsYmxLdUpqXzRUQjZoUHZOWm9LN29SRTFGSzY4T2NWeEdQa3QyLVlTb0V2b3ZxYm9xOUI4RlVuSlliYTZGQ2x3TmZYRFprVlc0VWM2S3hvcDR2RG52bTVXZFJGcWVQOFFyN0Q2TU1hS1dkdGtsM3VnWXhBSktiajVhaDUwWGlj?oc=5",
+      "game": "PUBG: Battlegrounds",
+      "title": "PUBG: BATTLEGROUNDS: evento Golden Egg 2026, ovos e recompensas - games.gg",
+      "excerpt": "PUBG: BATTLEGROUNDS: evento Golden Egg 2026, ovos e recompensas games.gg",
+      "body": "PUBG: BATTLEGROUNDS: evento Golden Egg 2026, ovos e recompensas games.gg\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3IwOWV0SzhDTmtHaUJob1lsdjZ6R09oc1Y2VnhKaVN4a1pRV2JrQ2JsYmxLdUpqXzRUQjZoUHZOWm9LN29SRTFGSzY4T2NWeEdQa3QyLVlTb0V2b3ZxYm9xOUI4RlVuSlliYTZGQ2x3TmZYRFprVlc0VWM2S3hvcDR2RG52bTVXZFJGcWVQOFFyN0Q2TU1hS1dkdGtsM3VnWXhBSktiajVhaDUwWGlj?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/pubg-battlegrounds/guides/pubg-battlegrounds-evento-golden-egg-2026-ovos-e-recompensas/",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-26T16:51:07+00:00",
+      "generated_at": "2026-12-27T01:51:53.209992+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=pubg-battlegrounds-evento-golden-egg-2026-ovos-e-recompensas&lang=pt-BR&u=tqnwb6&v=3",
+      "image_credit": "games.gg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0pEUjlkTUdSWk1iNGpFTU9fQW84azFJeDlVQ3VpTnpmZUZtY0gzemtlVXY4bWozeTJnN1hFc1p0QkttRnVEeDVPcEpYN0cwd1czR0FoUEVNVnpiV1RRVEhkNEpJbU5KZ01sSzVSZHd6d3FycHVJdEViQ0l5MUdERVBrWjRBa0g0MnlKNkQwSTdlSm1CSU1jV204OE9kRVZZanI0UlFDd09ySmFUWXJhS3NnQQ?oc=5",
       "game": "PUBG: Battlegrounds",
