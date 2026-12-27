@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-27T03:45:33.622167+00:00",
-  "count": 26,
+  "updated_at": "2026-12-27T04:45:46.299042+00:00",
+  "count": 27,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUldQVkFtM2xYRUFsaTlzUTNacnlsN2RVdDlvTENCOFg1blhnT1VYREJPa3MxZ3QyaFNNVVM4MUlYOHlRUUVTOWd0RnRJMjA4QWtDSHlqS2sxVVQwOFBlMVZoZGhIMVhoQ0dGX1JiUzRMaWp6WTJDSTZ1LWYzMmIwWHNTSjBHTGVOel93VW1ZeC1rME9qLUY1a3ZFVlFzUQ?oc=5",
+      "game": "League of Legends",
+      "title": "Vietnam.vn destaca trajetória de 12 anos ligada à GAM Esports",
+      "excerpt": "Título celebra uma trajetória de 12 anos na GAM Esports e sua contribuição ao cenário vietnamita de esports.",
+      "body": "O Vietnam.vn destaca 12 anos de atuação ligados à GAM Esports e ao desenvolvimento do cenário de esports vietnamita. O título não informa a quem se refere essa trajetória.",
+      "source": "Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUldQVkFtM2xYRUFsaTlzUTNacnlsN2RVdDlvTENCOFg1blhnT1VYREJPa3MxZ3QyaFNNVVM4MUlYOHlRUUVTOWd0RnRJMjA4QWtDSHlqS2sxVVQwOFBlMVZoZGhIMVhoQ0dGX1JiUzRMaWp6WTJDSTZ1LWYzMmIwWHNTSjBHTGVOel93VW1ZeC1rME9qLUY1a3ZFVlFzUQ?oc=5",
+      "publisher_url": "https://www.vietnam.vn/pt/12-nam-giu-lua-cua-gam-esports-va-cu-hich-cho-the-thao-dien-tu-viet-nam",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-27T00:33:03+00:00",
+      "generated_at": "2026-12-27T04:45:46.298720+00:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798328655005_1798270266392-5933793106291234129-g7295703687613563959-af91c434f2f471a18a5df51454d80cdb-5740-jpg.webp",
+      "image_credit": "Vietnam.vn"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHN5cFBGU25iNlhIY3VobkdlT0V4YXZ4YlRhcktoemJRQWZ4NGNfdWJfMkc1WGFnRVZHWHZObjVFUzM5Rm5VdUhPVHpna1pIN3ZXTm13R2Y3OHY5UktoMGFNYW14cXBTcTAxNXZKYnRjRFZtSzZ0RVBMTEVfNElmNWln?oc=5",
       "game": "League of Legends",
