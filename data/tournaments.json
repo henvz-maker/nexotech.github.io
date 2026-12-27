@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T19:56:32.175026+00:00",
+  "updated_at": "2026-12-27T20:22:00.818683+00:00",
   "provider": "PandaScore",
-  "count": 13,
+  "count": 15,
   "tournaments": [
     {
       "id": 22709,
@@ -636,6 +636,34 @@
       "description": null
     },
     {
+      "id": 22732,
+      "name": "Playoffs",
+      "slug": "cs-go-asian-champions-league-challenger-1-2027-playoffs",
+      "game": "CS2",
+      "status": "upcoming",
+      "begin_at": "2027-01-02T05:00:00Z",
+      "end_at": "2027-01-04T10:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Asian Champions League",
+      "serie": "Challenger season 1 2027",
+      "location": null,
+      "venue": null,
+      "team_count": null,
+      "teams": [],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5393/487px-hero_esports_asian_champions_league_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5393/487px-hero_esports_asian_champions_league_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
       "id": 22730,
       "name": "Playoffs",
       "slug": "cs-go-res-showdown-fall-europe-5-2027-playoffs",
@@ -713,6 +741,99 @@
           "acronym": null,
           "image_url": null,
           "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22731,
+      "name": "Playoffs",
+      "slug": "cs-go-res-showdown-fall-south-america-5-2027-playoffs",
+      "game": "CS2",
+      "status": "upcoming",
+      "begin_at": "2027-01-02T15:00:00Z",
+      "end_at": "2027-01-04T21:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "RES Showdown",
+      "serie": "South America season 5 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 125751,
+          "name": "paiN",
+          "acronym": "paiN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/125751/800px_pai_n_gaming_2023_lightmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 126377,
+          "name": "Imperial",
+          "acronym": "IMP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126377/711px_imperial_esports_2025_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 135468,
+          "name": "ShindeN",
+          "acronym": "SHIN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135468/241px_shinde_n_lightmode.png",
+          "location": "AR",
+          "players": []
+        },
+        {
+          "id": 138620,
+          "name": "Turma do Pagode",
+          "acronym": "TdP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138620/274px_turma_do_pagode_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 138988,
+          "name": "DENDELE CS",
+          "acronym": "DEN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138988/454px_dendele_cs_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 139495,
+          "name": "tao toma",
+          "acronym": "tt",
+          "image_url": null,
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 139841,
+          "name": "FAKEDOI",
+          "acronym": null,
+          "image_url": null,
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 139842,
+          "name": "Telas",
+          "acronym": null,
+          "image_url": null,
+          "location": "BR",
           "players": []
         }
       ],
