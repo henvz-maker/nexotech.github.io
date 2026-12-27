@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T20:22:00.818683+00:00",
+  "updated_at": "2026-12-27T20:57:59.672545+00:00",
   "provider": "PandaScore",
-  "count": 15,
+  "count": 16,
   "tournaments": [
     {
       "id": 22709,
@@ -164,7 +164,7 @@
       "has_bracket": true,
       "live_supported": false,
       "url": null,
-      "winner_id": null,
+      "winner_id": 137747,
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
@@ -649,8 +649,41 @@
       "serie": "Challenger season 1 2027",
       "location": null,
       "venue": null,
-      "team_count": null,
-      "teams": [],
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 3248,
+          "name": "TYLOO",
+          "acronym": "TYLOO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 134264,
+          "name": "Chinggis Warriors",
+          "acronym": "CW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 138151,
+          "name": "NEXVOID",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138151/593px_nexvoid_2026_allmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "location": "MN",
+          "players": []
+        }
+      ],
       "has_bracket": true,
       "live_supported": false,
       "url": null,
@@ -837,6 +870,34 @@
           "players": []
         }
       ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22733,
+      "name": "Playoffs",
+      "slug": "cs-go-blast-bounty-north-american-qualifier-1-2027-playoffs",
+      "game": "CS2",
+      "status": "upcoming",
+      "begin_at": "2027-01-02T17:00:00Z",
+      "end_at": "2027-01-05T04:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "BLAST Bounty",
+      "serie": "North American Qualifier season 1 2027",
+      "location": null,
+      "venue": null,
+      "team_count": null,
+      "teams": [],
       "has_bracket": true,
       "live_supported": false,
       "url": null,
@@ -1644,7 +1705,7 @@
       "has_bracket": false,
       "live_supported": false,
       "url": null,
-      "winner_id": null,
+      "winner_id": 139810,
       "winner_type": "Team",
       "image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
       "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
@@ -1652,7 +1713,17 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 7
+      "runner_up": {
+        "id": 138719,
+        "name": "Daxak Club",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+      },
+      "champion": {
+        "id": 139810,
+        "name": "GPK Club",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+      },
+      "match_count": 8
     },
     {
       "id": 22631,
@@ -7644,6 +7715,44 @@
         ],
         "winner_id": 138719,
         "winner_name": "Daxak Club",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1894335,
+        "name": "Grand Final: GPK Club vs Daxak Club",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-27T16:02:10Z",
+        "end_at": "2026-12-27T20:38:25Z",
+        "league": "Winline Star Series",
+        "serie": "Season 5 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22720,
+        "opponents": [
+          {
+            "id": 139810,
+            "name": "GPK Club",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+          },
+          {
+            "id": 138719,
+            "name": "Daxak Club",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139810,
+            "score": 3
+          },
+          {
+            "team_id": 138719,
+            "score": 1
+          }
+        ],
+        "winner_id": 139810,
+        "winner_name": "GPK Club",
         "winner_type": "Team",
         "forfeit": false
       }

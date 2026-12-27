@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T20:22:00.818683+00:00",
+  "updated_at": "2026-12-27T20:57:59.672545+00:00",
   "provider": "PandaScore",
-  "count": 129,
+  "count": 130,
   "matches": [
     {
       "id": 1868368,
@@ -380,6 +380,44 @@
       ],
       "winner_id": 138719,
       "winner_name": "Daxak Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894335,
+      "name": "Grand Final: GPK Club vs Daxak Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T16:02:10Z",
+      "end_at": "2026-12-27T20:38:25Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        },
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139810,
+          "score": 3
+        },
+        {
+          "team_id": 138719,
+          "score": 1
+        }
+      ],
+      "winner_id": 139810,
+      "winner_name": "GPK Club",
       "winner_type": "Team",
       "forfeit": false
     },
