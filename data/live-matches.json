@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T15:59:06.486413+00:00",
+  "updated_at": "2026-12-27T16:37:19.312761+00:00",
   "provider": "PandaScore",
-  "count": 3,
+  "count": 4,
   "matches": [
     {
       "id": 1882385,
@@ -43,11 +43,6 @@
       "tournament": "Playoffs",
       "videogame": "Counter-Strike",
       "streams": [
-        {
-          "language": "ru",
-          "main": false,
-          "url": "https://www.youtube.com/@betboomesports/live"
-        },
         {
           "language": "ru",
           "main": true,
@@ -105,52 +100,45 @@
       "url": null
     },
     {
-      "id": 1896213,
+      "id": 1894335,
       "game": "Dota 2",
-      "name": "Pandilo Brothers vs Troll Division",
+      "name": "Grand Final: GPK Club vs Daxak Club",
       "status": "running",
-      "begin_at": "2026-12-27T15:14:58Z",
-      "scheduled_at": "2026-12-27T15:15:00Z",
+      "begin_at": "2026-12-27T16:02:10Z",
+      "scheduled_at": "2026-12-27T16:00:00Z",
       "match_type": "best_of",
-      "number_of_games": 3,
+      "number_of_games": 5,
       "opponents": [
         {
-          "id": 139809,
-          "name": "Pandilo Brothers",
+          "id": 139810,
+          "name": "GPK Club",
           "acronym": null,
-          "image_url": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png",
           "players": []
         },
         {
-          "id": 139663,
-          "name": "Troll Division",
+          "id": 138719,
+          "name": "Daxak Club",
           "acronym": null,
-          "image_url": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
           "players": [
             {
-              "id": 33880,
-              "name": "Dinozavrik",
+              "id": 66167,
+              "name": "Eccobladee2k",
               "image_url": null,
               "nationality": "RU",
               "role": "1"
             },
             {
-              "id": 40298,
-              "name": "Dominic",
+              "id": 66168,
+              "name": "MISOLO3",
               "image_url": null,
               "nationality": "RU",
-              "role": "3"
+              "role": null
             },
             {
-              "id": 69142,
-              "name": "mikio`sora",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            },
-            {
-              "id": 69144,
-              "name": "smertin",
+              "id": 67837,
+              "name": "R4DOM1R",
               "image_url": null,
               "nationality": "RU",
               "role": "5"
@@ -160,28 +148,122 @@
       ],
       "results": [
         {
-          "team_id": 139809,
+          "team_id": 139810,
           "score": 0
         },
         {
-          "team_id": 139663,
+          "team_id": 138719,
           "score": 0
         }
       ],
-      "league": "Esports Pro Circuit ",
+      "league": "Winline Star Series",
       "serie": "Season 5 2026",
-      "tournament": "Decider Stage B",
+      "tournament": "Playoffs",
       "videogame": "Dota 2",
       "streams": [
         {
           "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/epc_ru"
+          "main": true,
+          "url": "https://www.twitch.tv/winlinestarseries"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1876615,
+      "game": "Dota 2",
+      "name": "Lower Bracket Final : LEGION vs YeS",
+      "status": "running",
+      "begin_at": "2026-12-27T16:05:08Z",
+      "scheduled_at": "2026-12-27T16:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139340,
+          "name": "LEGION",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
+          "players": [
+            {
+              "id": 9993,
+              "name": "Zayac",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/9993/pic_20170508_380x460_3264852468.png",
+              "nationality": "KG",
+              "role": "4"
+            },
+            {
+              "id": 24495,
+              "name": "Malik",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": "3"
+            },
+            {
+              "id": 28042,
+              "name": "Copy",
+              "image_url": null,
+              "nationality": "DE",
+              "role": "2"
+            },
+            {
+              "id": 37208,
+              "name": "Xakoda",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            },
+            {
+              "id": 38393,
+              "name": "DarkLord^",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/38393/darklord__2024_9_pandas.png",
+              "nationality": "UA",
+              "role": "1"
+            }
+          ]
         },
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "players": [
+            {
+              "id": 37182,
+              "name": "Shigetsu",
+              "image_url": null,
+              "nationality": "UA",
+              "role": "1"
+            },
+            {
+              "id": 51355,
+              "name": "Rain",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139340,
+          "score": 0
+        },
+        {
+          "team_id": 1931,
+          "score": 0
+        }
+      ],
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
         {
           "language": "en",
           "main": true,
-          "url": "https://kick.com/epc_en"
+          "url": "https://kick.com/epldota_en2"
         }
       ],
       "url": null
