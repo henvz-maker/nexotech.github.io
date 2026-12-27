@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:18:30.271616+00:00",
+  "updated_at": "2026-12-27T19:08:34.791027+00:00",
   "provider": "PandaScore",
   "count": 6,
   "matches": [
@@ -35,7 +35,7 @@
         },
         {
           "team_id": 137747,
-          "score": 1
+          "score": 2
         }
       ],
       "league": "BetBoom Streamers Battle",
@@ -101,7 +101,7 @@
       "results": [
         {
           "team_id": 139810,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 138719,
@@ -324,7 +324,7 @@
         },
         {
           "team_id": 139594,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CyberClash",
@@ -466,7 +466,7 @@
         },
         {
           "team_id": 139808,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "CIS Battle",
