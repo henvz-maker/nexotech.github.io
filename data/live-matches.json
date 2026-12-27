@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:37:19.312761+00:00",
+  "updated_at": "2026-12-27T17:13:15.734651+00:00",
   "provider": "PandaScore",
   "count": 4,
   "matches": [
@@ -35,7 +35,7 @@
         },
         {
           "team_id": 137747,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "BetBoom Streamers Battle",
@@ -47,54 +47,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/betboom_sb_cs"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1872371,
-      "game": "Dota 2",
-      "name": "Lower bracket round 1 match 1: Mnsp vs 4P",
-      "status": "running",
-      "begin_at": "2026-12-27T14:35:58Z",
-      "scheduled_at": "2026-12-27T14:35:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 129880,
-          "name": "Monaspa",
-          "acronym": "Mnsp",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
-          "players": []
-        },
-        {
-          "id": 135855,
-          "name": "4Pirates",
-          "acronym": "4P",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 129880,
-          "score": 1
-        },
-        {
-          "team_id": 135855,
-          "score": 0
-        }
-      ],
-      "league": "CIS Battle",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/cisdota2"
         }
       ],
       "url": null
@@ -153,7 +105,7 @@
         },
         {
           "team_id": 138719,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Winline Star Series",
@@ -248,7 +200,7 @@
       "results": [
         {
           "team_id": 139340,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 1931,
@@ -264,6 +216,141 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/epldota_en2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1884280,
+      "game": "CS2",
+      "name": "Grand final: Y27 vs LUN",
+      "status": "running",
+      "begin_at": "2026-12-27T16:48:46Z",
+      "scheduled_at": "2026-12-27T16:50:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "players": [
+            {
+              "id": 51153,
+              "name": "Aliot",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 61760,
+              "name": "seberya",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67883,
+              "name": "desway",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67884,
+              "name": "Larlo",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 67885,
+              "name": "mero",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "players": [
+            {
+              "id": 28433,
+              "name": "SynyX",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 59652,
+              "name": "SquEzxc",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62185,
+              "name": "tw1sterzaza",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            },
+            {
+              "id": 62187,
+              "name": "pleynnn",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 64142,
+              "name": "DAN9ARMATURA",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139245,
+          "score": 0
+        },
+        {
+          "team_id": 139594,
+          "score": 0
+        }
+      ],
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "es",
+          "main": false,
+          "url": "https://kick.com/sv_theunknown"
+        },
+        {
+          "language": "en",
+          "main": false,
+          "url": "https://www.twitch.tv/vanfantv"
+        },
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/watchfulTVb"
+        },
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/epl_pro"
         }
       ],
       "url": null
