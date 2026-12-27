@@ -1,333 +1,8 @@
 {
-  "updated_at": "2026-12-27T14:51:24.595081+00:00",
+  "updated_at": "2026-12-27T15:23:17.764109+00:00",
   "provider": "PandaScore",
-  "count": 6,
+  "count": 4,
   "matches": [
-    {
-      "id": 1874464,
-      "game": "Valorant",
-      "name": "Grand Final: FUT vs EF",
-      "status": "running",
-      "begin_at": "2026-12-27T12:02:16Z",
-      "scheduled_at": "2026-12-27T12:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 5,
-      "opponents": [
-        {
-          "id": 128578,
-          "name": "FUT Esports",
-          "acronym": "FUT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png",
-          "players": [
-            {
-              "id": 33612,
-              "name": "aspas",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/33612/ezgif_6_aaaa6f426b.png",
-              "nationality": "BR",
-              "role": null
-            },
-            {
-              "id": 38554,
-              "name": "Wo0t",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/38554/ezgif_7_b9d790635c.png",
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 40643,
-              "name": "yetujey",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/40643/600px_fire_flux_esports_yetujey.png",
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 54254,
-              "name": "BatuJnAX",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 61384,
-              "name": "hezacoil",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 129662,
-          "name": "Eternal Fire",
-          "acronym": "EF",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png",
-          "players": [
-            {
-              "id": 33257,
-              "name": "sociablee",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/33257/600px_fire_flux_esports_sociabl_ee.png",
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 43782,
-              "name": "KROSTALY",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 58549,
-              "name": "s0pp",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 59521,
-              "name": "echo",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 60634,
-              "name": "Favian",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 62856,
-              "name": "BadreX",
-              "image_url": null,
-              "nationality": "TR",
-              "role": null
-            },
-            {
-              "id": 68525,
-              "name": "EF dragon",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 128578,
-          "score": 2
-        },
-        {
-          "team_id": 129662,
-          "score": 0
-        }
-      ],
-      "league": "TESFED Turkish Cup",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "videogame": "Valorant",
-      "streams": [
-        {
-          "language": "tr",
-          "main": true,
-          "url": "https://www.twitch.tv/tesfed"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1894334,
-      "game": "Dota 2",
-      "name": "Lower Bracket Final : Daxak Club vs NS Club",
-      "status": "running",
-      "begin_at": "2026-12-27T13:02:12Z",
-      "scheduled_at": "2026-12-27T13:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 138719,
-          "name": "Daxak Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png",
-          "players": [
-            {
-              "id": 66167,
-              "name": "Eccobladee2k",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "1"
-            },
-            {
-              "id": 66168,
-              "name": "MISOLO3",
-              "image_url": null,
-              "nationality": "RU",
-              "role": null
-            },
-            {
-              "id": 67837,
-              "name": "R4DOM1R",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            }
-          ]
-        },
-        {
-          "id": 138725,
-          "name": "NS Club",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png",
-          "players": [
-            {
-              "id": 69604,
-              "name": "ihuntnoobs",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            },
-            {
-              "id": 69607,
-              "name": "ГОРОХ",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            },
-            {
-              "id": 69631,
-              "name": "Balabama",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138719,
-          "score": 1
-        },
-        {
-          "team_id": 138725,
-          "score": 0
-        }
-      ],
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/winlinestarseries"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1876613,
-      "game": "Dota 2",
-      "name": "Lower Bracket Semifinal : YeS vs RISE",
-      "status": "running",
-      "begin_at": "2026-12-27T13:05:37Z",
-      "scheduled_at": "2026-12-27T13:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 1931,
-          "name": "Yellow Submarine",
-          "acronym": "YeS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-          "players": [
-            {
-              "id": 37182,
-              "name": "Shigetsu",
-              "image_url": null,
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 51355,
-              "name": "Rain",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            }
-          ]
-        },
-        {
-          "id": 139671,
-          "name": "RISE",
-          "acronym": "RISE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
-          "players": [
-            {
-              "id": 9379,
-              "name": "Tims",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9379/ezgif_7346952ac5fe0778.png",
-              "nationality": "PH",
-              "role": "4"
-            },
-            {
-              "id": 9381,
-              "name": "Raven",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9381/68b0b966c0097543de19f55efba90d08050711cb.png",
-              "nationality": "PH",
-              "role": "3"
-            },
-            {
-              "id": 9385,
-              "name": "MidOne",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9385/29e04fc76e5806c2cad3abef66a2354f9fb2868e.png",
-              "nationality": "MY",
-              "role": "2"
-            },
-            {
-              "id": 9831,
-              "name": "xNova",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9831/32503839_876856075840540_7203690848758792192_n_removebg_preview.png",
-              "nationality": "MY",
-              "role": "5"
-            },
-            {
-              "id": 25974,
-              "name": "Ghost",
-              "image_url": null,
-              "nationality": "MY",
-              "role": "1"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 1931,
-          "score": 1
-        },
-        {
-          "team_id": 139671,
-          "score": 0
-        }
-      ],
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epldota_en2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1884279,
       "game": "CS2",
@@ -476,7 +151,7 @@
       "results": [
         {
           "team_id": 138880,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 137747,
@@ -545,6 +220,88 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896213,
+      "game": "Dota 2",
+      "name": "Pandilo Brothers vs Troll Division",
+      "status": "running",
+      "begin_at": "2026-12-27T15:14:58Z",
+      "scheduled_at": "2026-12-27T15:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139809,
+          "name": "Pandilo Brothers",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 139663,
+          "name": "Troll Division",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 33880,
+              "name": "Dinozavrik",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 40298,
+              "name": "Dominic",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 69142,
+              "name": "mikio`sora",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 69144,
+              "name": "smertin",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139809,
+          "score": 0
+        },
+        {
+          "team_id": 139663,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider Stage B",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
         }
       ],
       "url": null
