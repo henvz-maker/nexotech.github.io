@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T07:32:12.551003+00:00",
+  "updated_at": "2026-12-27T08:30:51.514563+00:00",
   "provider": "PandaScore",
-  "count": 18,
+  "count": 16,
   "tournaments": [
     {
       "id": 22656,
@@ -412,128 +412,6 @@
       "live_supported": false,
       "url": null,
       "winner_id": null,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
-      "id": 22630,
-      "name": "Group A",
-      "slug": "cs-go-void-masters-2026-group-a",
-      "game": "CS2",
-      "status": "running",
-      "begin_at": "2026-12-25T02:00:00Z",
-      "end_at": "2026-12-27T14:00:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "VOID Masters",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 126439,
-          "name": "Lynn Vision",
-          "acronym": "LVG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 137155,
-          "name": "Kaleido Gaming",
-          "acronym": "KG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 137523,
-          "name": "DQZS",
-          "acronym": "DQZS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 137763,
-          "name": "Morningstar",
-          "acronym": "MSTAR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
-          "location": "CN",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 126439,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
-      "id": 22631,
-      "name": "Group B",
-      "slug": "cs-go-void-masters-2026-group-b",
-      "game": "CS2",
-      "status": "running",
-      "begin_at": "2026-12-25T03:00:00Z",
-      "end_at": "2026-12-30T22:00:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "VOID Masters",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 133900,
-          "name": "The Huns Esports",
-          "acronym": "THE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png",
-          "location": "MN",
-          "players": []
-        },
-        {
-          "id": 138284,
-          "name": "5star",
-          "acronym": "5S",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
-          "location": "MN",
-          "players": []
-        },
-        {
-          "id": 139430,
-          "name": "Wept Xyloid Melancholy",
-          "acronym": "WXM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 139737,
-          "name": "Beast Gaming",
-          "acronym": "BG",
-          "image_url": null,
-          "location": "CN",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 138284,
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
@@ -1501,7 +1379,7 @@
       "description": null
     }
   ],
-  "finished_count": 81,
+  "finished_count": 80,
   "finished_tournaments": [
     {
       "id": 22723,
@@ -1510,7 +1388,7 @@
       "game": "CS2",
       "status": "finished",
       "begin_at": "2026-12-26T08:00:00Z",
-      "end_at": "2026-12-26T21:00:00Z",
+      "end_at": "2026-12-26T20:54:00Z",
       "prizepool": "300000 Russian Ruble",
       "tier": "d",
       "league": "GLuck Community RAVE",
@@ -1672,6 +1550,140 @@
       "match_count": 16
     },
     {
+      "id": 22631,
+      "name": "Group B",
+      "slug": "cs-go-void-masters-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-25T03:00:00Z",
+      "end_at": "2026-12-27T07:44:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "VOID Masters",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 133900,
+          "name": "The Huns Esports",
+          "acronym": "THE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 139737,
+          "name": "Beast Gaming",
+          "acronym": "BG",
+          "image_url": null,
+          "location": "CN",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 138284,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "champion": {
+        "id": 138284,
+        "name": "5star",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+      },
+      "match_count": 3
+    },
+    {
+      "id": 22630,
+      "name": "Group A",
+      "slug": "cs-go-void-masters-2026-group-a",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-25T02:00:00Z",
+      "end_at": "2026-12-27T05:14:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "VOID Masters",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 137155,
+          "name": "Kaleido Gaming",
+          "acronym": "KG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 137523,
+          "name": "DQZS",
+          "acronym": "DQZS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "location": "CN",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 126439,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "champion": {
+        "id": 126439,
+        "name": "Lynn Vision",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+      },
+      "match_count": 5
+    },
+    {
       "id": 22712,
       "name": "Playoffs",
       "slug": "cs-go-lg-ultragear-1000hz-cup-2026-playoffs",
@@ -1803,12 +1815,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "champion": {
-        "id": 139245,
-        "name": "Young27",
-        "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
-      },
-      "match_count": 5
+      "match_count": 0
     },
     {
       "id": 22710,
@@ -1870,12 +1877,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "champion": {
-        "id": 139594,
-        "name": "LUNTIKI",
-        "image_url": null
-      },
-      "match_count": 5
+      "match_count": 0
     },
     {
       "id": 22715,
@@ -2294,7 +2296,7 @@
       "game": "Dota 2",
       "status": "finished",
       "begin_at": "2026-12-20T09:00:00Z",
-      "end_at": "2026-12-25T22:00:00Z",
+      "end_at": "2026-12-24T20:34:00Z",
       "prizepool": null,
       "tier": "d",
       "league": "Esports Pro Circuit ",
@@ -2364,7 +2366,7 @@
       "game": "Dota 2",
       "status": "finished",
       "begin_at": "2026-12-20T09:00:00Z",
-      "end_at": "2026-12-25T22:00:00Z",
+      "end_at": "2026-12-25T14:58:00Z",
       "prizepool": null,
       "tier": "d",
       "league": "Esports Pro Circuit ",
@@ -6448,7 +6450,7 @@
       "game": "Dota 2",
       "status": "finished",
       "begin_at": "2026-12-14T08:00:00Z",
-      "end_at": "2026-12-25T22:00:00Z",
+      "end_at": "2026-12-25T21:07:00Z",
       "prizepool": null,
       "tier": "c",
       "league": "CIS Battle",
@@ -7322,323 +7324,317 @@
       "format": null,
       "description": null,
       "match_count": 0
-    },
-    {
-      "id": 22582,
-      "name": "Playoffs",
-      "slug": "valorant-valorant-radiant-international-invitational-2026-playoffs",
-      "game": "Valorant",
-      "status": "finished",
-      "begin_at": "2026-12-10T09:00:00Z",
-      "end_at": "2026-12-12T13:38:00Z",
-      "prizepool": null,
-      "tier": "c",
-      "league": "VALORANT Radiant International Invitational",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 128796,
-          "name": "Team Vitality",
-          "acronym": "VIT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128796/600px_team_vitality_2023_darkmode.png",
-          "location": "FR",
-          "players": []
-        },
-        {
-          "id": 128974,
-          "name": "All Gamers",
-          "acronym": "AG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128974/all_gamers_full_allmode.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 128990,
-          "name": "Leviatán Esports",
-          "acronym": "LEV",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128990/600px_leviatan_full_allmode.png",
-          "location": "AR",
-          "players": []
-        },
-        {
-          "id": 133380,
-          "name": "Trace Esports",
-          "acronym": "TE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133380/trace_esports_2023_allmode.png",
-          "location": "CN",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 128990,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5465/900px-valorant_radiant_international_invitational_2025_lightmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5465/900px-valorant_radiant_international_invitational_2025_lightmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
-    },
-    {
-      "id": 22531,
-      "name": "Playoffs",
-      "slug": "cs-go-cct-europe-series-16-2026-playoffs",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-10T09:00:00Z",
-      "end_at": "2026-12-13T21:14:00Z",
-      "prizepool": "25000 United States Dollar",
-      "tier": "c",
-      "league": "CCT Europe",
-      "serie": "Series #16 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 16,
-      "teams": [
-        {
-          "id": 3222,
-          "name": "Envy",
-          "acronym": "ENVY",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
-          "location": "US",
-          "players": []
-        },
-        {
-          "id": 127976,
-          "name": "Infinite",
-          "acronym": "INF",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127976/t70715.png",
-          "location": "RO",
-          "players": []
-        },
-        {
-          "id": 128519,
-          "name": "GenOne",
-          "acronym": "G1",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128519/genone_csgo.png",
-          "location": "FR",
-          "players": []
-        },
-        {
-          "id": 129440,
-          "name": "Metizport",
-          "acronym": "MZP",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png",
-          "location": "NO",
-          "players": []
-        },
-        {
-          "id": 133063,
-          "name": "UNiTY esports",
-          "acronym": "UNiTY",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133063/190px_u_ni_ty_esports_allmode.png",
-          "location": "SK",
-          "players": []
-        },
-        {
-          "id": 134188,
-          "name": "Johnny Speeds",
-          "acronym": "JS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
-          "location": "SE",
-          "players": []
-        },
-        {
-          "id": 135381,
-          "name": "Apogee Esports",
-          "acronym": "APG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135381/635px_betclic_apogee_esports_lightmode.png",
-          "location": "PL",
-          "players": []
-        },
-        {
-          "id": 135673,
-          "name": "Nuclear TigeRES",
-          "acronym": "NTR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135673/285px_nuclear_tige_res_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 135981,
-          "name": "Donstu Esports",
-          "acronym": "DNT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135981/800px_donstu_esports_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 136560,
-          "name": "Phantom",
-          "acronym": "PHA",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136560/124px_phantom_esports_lightmode.png",
-          "location": "PL",
-          "players": []
-        },
-        {
-          "id": 137546,
-          "name": "Acend",
-          "acronym": "ACE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137546/800px_acend_allmode.png",
-          "location": "BG",
-          "players": []
-        },
-        {
-          "id": 138974,
-          "name": "ex-RUSTEC",
-          "acronym": null,
-          "image_url": null,
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 138975,
-          "name": "Butterfly",
-          "acronym": "BTF",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138975/butterfly_ru_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139200,
-          "name": "Nice Try",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png",
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 139603,
-          "name": "Hype Tech",
-          "acronym": "HT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139603/600px_hype_tech_lightmode.png",
-          "location": "RS",
-          "players": []
-        },
-        {
-          "id": 139692,
-          "name": "ex-ASTRAL",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 135673,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
-    },
-    {
-      "id": 22476,
-      "name": "Playoffs",
-      "slug": "cs-go-pgl-major-singapore-2026-playoffs",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-10T09:00:00Z",
-      "end_at": "2026-12-13T14:48:00Z",
-      "prizepool": "1250000 United States Dollar",
-      "tier": "s",
-      "league": "PGL Major",
-      "serie": "Singapore 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 8,
-      "teams": [
-        {
-          "id": 3210,
-          "name": "G2",
-          "acronym": "G2",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
-          "location": "DE",
-          "players": []
-        },
-        {
-          "id": 3216,
-          "name": "Natus Vincere",
-          "acronym": "NAVI",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 3218,
-          "name": "NIP",
-          "acronym": "NIP",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/3218/600px_ninjas_in_pyjamas_2021_lightmode.png",
-          "location": "SE",
-          "players": []
-        },
-        {
-          "id": 3455,
-          "name": "Vitality",
-          "acronym": "VIT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/3455/team_vitalitylogo_square.png",
-          "location": "FR",
-          "players": []
-        },
-        {
-          "id": 124523,
-          "name": "Spirit",
-          "acronym": "TS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/124523/153px_team_spirit_2022_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 124530,
-          "name": "FURIA",
-          "acronym": "FURIA",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/124530/8297.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 136955,
-          "name": "FUT Esports",
-          "acronym": "FUT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136955/fut_esportslogo_square.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 139563,
-          "name": "THE ONE",
-          "acronym": "ONE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139563/456px_the_one_lightmode.png",
-          "location": "RU",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": true,
-      "url": null,
-      "winner_id": 124530,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/4163/800px-pgl_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4163/800px-pgl_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
     }
   ],
   "tournament_matches": {
+    "22631": [
+      {
+        "id": 1865913,
+        "name": "5S vs BG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T05:18:29Z",
+        "end_at": "2026-12-25T07:04:58Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group B",
+        "tournament_id": 22631,
+        "opponents": [
+          {
+            "id": 138284,
+            "name": "5star",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+          },
+          {
+            "id": 139737,
+            "name": "Beast Gaming",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138284,
+            "score": 2
+          },
+          {
+            "team_id": 139737,
+            "score": 0
+          }
+        ],
+        "winner_id": 138284,
+        "winner_name": "5star",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865915,
+        "name": "Winners match: 5S vs WXM",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T05:33:54Z",
+        "end_at": "2026-12-26T07:21:04Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group B",
+        "tournament_id": 22631,
+        "opponents": [
+          {
+            "id": 138284,
+            "name": "5star",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+          },
+          {
+            "id": 139430,
+            "name": "Wept Xyloid Melancholy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138284,
+            "score": 2
+          },
+          {
+            "team_id": 139430,
+            "score": 0
+          }
+        ],
+        "winner_id": 138284,
+        "winner_name": "5star",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865917,
+        "name": "Decider match: WXM vs BG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-27T05:53:09Z",
+        "end_at": "2026-12-27T07:44:39Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group B",
+        "tournament_id": 22631,
+        "opponents": [
+          {
+            "id": 139430,
+            "name": "Wept Xyloid Melancholy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+          },
+          {
+            "id": 139737,
+            "name": "Beast Gaming",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139430,
+            "score": 2
+          },
+          {
+            "team_id": 139737,
+            "score": 0
+          }
+        ],
+        "winner_id": 139430,
+        "winner_name": "Wept Xyloid Melancholy",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
+    "22630": [
+      {
+        "id": 1865905,
+        "name": "LVG vs DQZS",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T03:05:33Z",
+        "end_at": "2026-12-25T04:34:50Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group A",
+        "tournament_id": 22630,
+        "opponents": [
+          {
+            "id": 126439,
+            "name": "Lynn Vision",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+          },
+          {
+            "id": 137523,
+            "name": "DQZS",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 126439,
+            "score": 2
+          },
+          {
+            "team_id": 137523,
+            "score": 0
+          }
+        ],
+        "winner_id": 126439,
+        "winner_name": "Lynn Vision",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865906,
+        "name": "KG vs MSTAR",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T07:49:12Z",
+        "end_at": "2026-12-25T10:47:51Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group A",
+        "tournament_id": 22630,
+        "opponents": [
+          {
+            "id": 137155,
+            "name": "Kaleido Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
+          },
+          {
+            "id": 137763,
+            "name": "Morningstar",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137155,
+            "score": 1
+          },
+          {
+            "team_id": 137763,
+            "score": 2
+          }
+        ],
+        "winner_id": 137763,
+        "winner_name": "Morningstar",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865907,
+        "name": "Winners match: LVG vs MSTAR",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T03:02:55Z",
+        "end_at": "2026-12-26T04:59:41Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group A",
+        "tournament_id": 22630,
+        "opponents": [
+          {
+            "id": 126439,
+            "name": "Lynn Vision",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+          },
+          {
+            "id": 137763,
+            "name": "Morningstar",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 126439,
+            "score": 2
+          },
+          {
+            "team_id": 137763,
+            "score": 0
+          }
+        ],
+        "winner_id": 126439,
+        "winner_name": "Lynn Vision",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865908,
+        "name": "Elimination match: DQZS vs KG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T08:03:20Z",
+        "end_at": "2026-12-26T09:14:44Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group A",
+        "tournament_id": 22630,
+        "opponents": [
+          {
+            "id": 137523,
+            "name": "DQZS",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png"
+          },
+          {
+            "id": 137155,
+            "name": "Kaleido Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137523,
+            "score": 0
+          },
+          {
+            "team_id": 137155,
+            "score": 2
+          }
+        ],
+        "winner_id": 137155,
+        "winner_name": "Kaleido Gaming",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865909,
+        "name": "Decider match: MSTAR vs KG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-27T03:26:07Z",
+        "end_at": "2026-12-27T05:14:57Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Group A",
+        "tournament_id": 22630,
+        "opponents": [
+          {
+            "id": 137763,
+            "name": "Morningstar",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
+          },
+          {
+            "id": 137155,
+            "name": "Kaleido Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137763,
+            "score": 2
+          },
+          {
+            "team_id": 137155,
+            "score": 0
+          }
+        ],
+        "winner_id": 137763,
+        "winner_name": "Morningstar",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22723": [
       {
         "id": 1896945,
@@ -8245,504 +8241,6 @@
         ],
         "winner_id": 139491,
         "winner_name": "Lunacy Team",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22704": [
-      {
-        "id": 1885044,
-        "name": "Troll Division vs P-",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T09:05:08Z",
-        "end_at": "2026-12-20T12:39:38Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          },
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139663,
-            "score": 2
-          },
-          {
-            "team_id": 129222,
-            "score": 1
-          }
-        ],
-        "winner_id": 139663,
-        "winner_name": "Troll Division",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885046,
-        "name": "Z10 vs ECP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T12:06:59Z",
-        "end_at": "2026-12-21T13:58:41Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 139814,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885047,
-        "name": "Troll Division vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T15:19:28Z",
-        "end_at": "2026-12-21T18:38:05Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139663,
-            "score": 1
-          },
-          {
-            "team_id": 139662,
-            "score": 2
-          }
-        ],
-        "winner_id": 139662,
-        "winner_name": "V",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885048,
-        "name": "ECP vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T12:12:58Z",
-        "end_at": "2026-12-22T15:45:51Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139814,
-            "score": 1
-          },
-          {
-            "team_id": 139662,
-            "score": 2
-          }
-        ],
-        "winner_id": 139662,
-        "winner_name": "V",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885049,
-        "name": "P- vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T16:02:49Z",
-        "end_at": "2026-12-22T18:49:29Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 129222,
-            "score": 2
-          },
-          {
-            "team_id": 139662,
-            "score": 1
-          }
-        ],
-        "winner_id": 129222,
-        "winner_name": "potn9ki",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885050,
-        "name": "Z10 vs Troll Division",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T09:12:23Z",
-        "end_at": "2026-12-23T10:43:24Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 139663,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885051,
-        "name": "ECP vs P-",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T15:04:26Z",
-        "end_at": "2026-12-23T18:13:33Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          },
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139814,
-            "score": 1
-          },
-          {
-            "team_id": 129222,
-            "score": 2
-          }
-        ],
-        "winner_id": 129222,
-        "winner_name": "potn9ki",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885052,
-        "name": "Z10 vs P-",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T09:32:35Z",
-        "end_at": "2026-12-24T12:03:19Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 129222,
-            "score": 1
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885053,
-        "name": "ECP vs Troll Division",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T18:09:01Z",
-        "end_at": "2026-12-24T20:34:31Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          },
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139814,
-            "score": 2
-          },
-          {
-            "team_id": 139663,
-            "score": 0
-          }
-        ],
-        "winner_id": 139814,
-        "winner_name": "Eclipse",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22703": [
-      {
-        "id": 1885033,
-        "name": "TS.A vs Pandilo Brothers",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T18:49:05Z",
-        "end_at": "2026-12-22T20:51:22Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group A",
-        "tournament_id": 22703,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 139809,
-            "name": "Pandilo Brothers",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 2
-          },
-          {
-            "team_id": 139809,
-            "score": 0
-          }
-        ],
-        "winner_id": 137540,
-        "winner_name": "Spirit Academy",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885040,
-        "name": "LYNX vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T12:13:32Z",
-        "end_at": "2026-12-23T14:32:30Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group A",
-        "tournament_id": 22703,
-        "opponents": [
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136531,
-            "score": 2
-          },
-          {
-            "team_id": 139664,
-            "score": 0
-          }
-        ],
-        "winner_id": 136531,
-        "winner_name": "Team Lynx",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885035,
-        "name": "LYNX vs TS.A",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T12:20:27Z",
-        "end_at": "2026-12-24T15:25:55Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group A",
-        "tournament_id": 22703,
-        "opponents": [
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          },
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136531,
-            "score": 1
-          },
-          {
-            "team_id": 137540,
-            "score": 2
-          }
-        ],
-        "winner_id": 137540,
-        "winner_name": "Spirit Academy",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885037,
-        "name": "TS.A vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-25T12:12:49Z",
-        "end_at": "2026-12-25T14:58:16Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group A",
-        "tournament_id": 22703,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 0
-          },
-          {
-            "team_id": 139664,
-            "score": 2
-          }
-        ],
-        "winner_id": 139664,
-        "winner_name": "Legends Gaming",
         "winner_type": "Team",
         "forfeit": false
       }
@@ -10345,6 +9843,160 @@
         "forfeit": false
       }
     ],
+    "22703": [
+      {
+        "id": 1885033,
+        "name": "TS.A vs Pandilo Brothers",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-22T18:49:05Z",
+        "end_at": "2026-12-22T20:51:22Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group A",
+        "tournament_id": 22703,
+        "opponents": [
+          {
+            "id": 137540,
+            "name": "Spirit Academy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+          },
+          {
+            "id": 139809,
+            "name": "Pandilo Brothers",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137540,
+            "score": 2
+          },
+          {
+            "team_id": 139809,
+            "score": 0
+          }
+        ],
+        "winner_id": 137540,
+        "winner_name": "Spirit Academy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885040,
+        "name": "LYNX vs Legends Gaming",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-23T12:13:32Z",
+        "end_at": "2026-12-23T14:32:30Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group A",
+        "tournament_id": 22703,
+        "opponents": [
+          {
+            "id": 136531,
+            "name": "Team Lynx",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+          },
+          {
+            "id": 139664,
+            "name": "Legends Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 136531,
+            "score": 2
+          },
+          {
+            "team_id": 139664,
+            "score": 0
+          }
+        ],
+        "winner_id": 136531,
+        "winner_name": "Team Lynx",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885035,
+        "name": "LYNX vs TS.A",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T12:20:27Z",
+        "end_at": "2026-12-24T15:25:55Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group A",
+        "tournament_id": 22703,
+        "opponents": [
+          {
+            "id": 136531,
+            "name": "Team Lynx",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
+          },
+          {
+            "id": 137540,
+            "name": "Spirit Academy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 136531,
+            "score": 1
+          },
+          {
+            "team_id": 137540,
+            "score": 2
+          }
+        ],
+        "winner_id": 137540,
+        "winner_name": "Spirit Academy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885037,
+        "name": "TS.A vs Legends Gaming",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-25T12:12:49Z",
+        "end_at": "2026-12-25T14:58:16Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group A",
+        "tournament_id": 22703,
+        "opponents": [
+          {
+            "id": 137540,
+            "name": "Spirit Academy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+          },
+          {
+            "id": 139664,
+            "name": "Legends Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137540,
+            "score": 0
+          },
+          {
+            "team_id": 139664,
+            "score": 2
+          }
+        ],
+        "winner_id": 139664,
+        "winner_name": "Legends Gaming",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22707": [
       {
         "id": 1885160,
@@ -10723,6 +10375,350 @@
         ],
         "winner_id": 138722,
         "winner_name": "Stray Club",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
+    "22704": [
+      {
+        "id": 1885044,
+        "name": "Troll Division vs P-",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-20T09:05:08Z",
+        "end_at": "2026-12-20T12:39:38Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          },
+          {
+            "id": 129222,
+            "name": "potn9ki",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139663,
+            "score": 2
+          },
+          {
+            "team_id": 129222,
+            "score": 1
+          }
+        ],
+        "winner_id": 139663,
+        "winner_name": "Troll Division",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885046,
+        "name": "Z10 vs ECP",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-21T12:06:59Z",
+        "end_at": "2026-12-21T13:58:41Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 135854,
+            "name": "Zero Tenacity",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+          },
+          {
+            "id": 139814,
+            "name": "Eclipse",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 135854,
+            "score": 2
+          },
+          {
+            "team_id": 139814,
+            "score": 0
+          }
+        ],
+        "winner_id": 135854,
+        "winner_name": "Zero Tenacity",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885047,
+        "name": "Troll Division vs V",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-21T15:19:28Z",
+        "end_at": "2026-12-21T18:38:05Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          },
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139663,
+            "score": 1
+          },
+          {
+            "team_id": 139662,
+            "score": 2
+          }
+        ],
+        "winner_id": 139662,
+        "winner_name": "V",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885048,
+        "name": "ECP vs V",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-22T12:12:58Z",
+        "end_at": "2026-12-22T15:45:51Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 139814,
+            "name": "Eclipse",
+            "image_url": null
+          },
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139814,
+            "score": 1
+          },
+          {
+            "team_id": 139662,
+            "score": 2
+          }
+        ],
+        "winner_id": 139662,
+        "winner_name": "V",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885049,
+        "name": "P- vs V",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-22T16:02:49Z",
+        "end_at": "2026-12-22T18:49:29Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 129222,
+            "name": "potn9ki",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+          },
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 129222,
+            "score": 2
+          },
+          {
+            "team_id": 139662,
+            "score": 1
+          }
+        ],
+        "winner_id": 129222,
+        "winner_name": "potn9ki",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885050,
+        "name": "Z10 vs Troll Division",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-23T09:12:23Z",
+        "end_at": "2026-12-23T10:43:24Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 135854,
+            "name": "Zero Tenacity",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+          },
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 135854,
+            "score": 2
+          },
+          {
+            "team_id": 139663,
+            "score": 0
+          }
+        ],
+        "winner_id": 135854,
+        "winner_name": "Zero Tenacity",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885051,
+        "name": "ECP vs P-",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-23T15:04:26Z",
+        "end_at": "2026-12-23T18:13:33Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 139814,
+            "name": "Eclipse",
+            "image_url": null
+          },
+          {
+            "id": 129222,
+            "name": "potn9ki",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139814,
+            "score": 1
+          },
+          {
+            "team_id": 129222,
+            "score": 2
+          }
+        ],
+        "winner_id": 129222,
+        "winner_name": "potn9ki",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885052,
+        "name": "Z10 vs P-",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T09:32:35Z",
+        "end_at": "2026-12-24T12:03:19Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 135854,
+            "name": "Zero Tenacity",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+          },
+          {
+            "id": 129222,
+            "name": "potn9ki",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 135854,
+            "score": 2
+          },
+          {
+            "team_id": 129222,
+            "score": 1
+          }
+        ],
+        "winner_id": 135854,
+        "winner_name": "Zero Tenacity",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885053,
+        "name": "ECP vs Troll Division",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T18:09:01Z",
+        "end_at": "2026-12-24T20:34:31Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Seed Stage Group B",
+        "tournament_id": 22704,
+        "opponents": [
+          {
+            "id": 139814,
+            "name": "Eclipse",
+            "image_url": null
+          },
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139814,
+            "score": 2
+          },
+          {
+            "team_id": 139663,
+            "score": 0
+          }
+        ],
+        "winner_id": 139814,
+        "winner_name": "Eclipse",
         "winner_type": "Team",
         "forfeit": false
       }
@@ -12785,390 +12781,6 @@
         ],
         "winner_id": 135474,
         "winner_name": "Fire Flux Esports",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22711": [
-      {
-        "id": 1885398,
-        "name": "DEPO vs CE",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T06:30:45Z",
-        "end_at": "2026-12-23T07:01:55Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group B",
-        "tournament_id": 22711,
-        "opponents": [
-          {
-            "id": 135915,
-            "name": "DEPO",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png"
-          },
-          {
-            "id": 139119,
-            "name": "Chaos Enforcers",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139119/chaos_enforcers_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135915,
-            "score": 1
-          },
-          {
-            "team_id": 139119,
-            "score": 0
-          }
-        ],
-        "winner_id": 135915,
-        "winner_name": "DEPO",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885399,
-        "name": "WW vs Y27",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T06:50:46Z",
-        "end_at": "2026-12-23T08:00:23Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group B",
-        "tournament_id": 22711,
-        "opponents": [
-          {
-            "id": 135497,
-            "name": "WW Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
-          },
-          {
-            "id": 139245,
-            "name": "Young27",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135497,
-            "score": 0
-          },
-          {
-            "team_id": 139245,
-            "score": 1
-          }
-        ],
-        "winner_id": 139245,
-        "winner_name": "Young27",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885400,
-        "name": "Winners' Match: DEPO vs Y27",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T08:49:03Z",
-        "end_at": "2026-12-23T11:01:03Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group B",
-        "tournament_id": 22711,
-        "opponents": [
-          {
-            "id": 135915,
-            "name": "DEPO",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png"
-          },
-          {
-            "id": 139245,
-            "name": "Young27",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135915,
-            "score": 0
-          },
-          {
-            "team_id": 139245,
-            "score": 2
-          }
-        ],
-        "winner_id": 139245,
-        "winner_name": "Young27",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885401,
-        "name": "Elimination Match: CE vs WW",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T08:52:17Z",
-        "end_at": "2026-12-23T11:50:29Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group B",
-        "tournament_id": 22711,
-        "opponents": [
-          {
-            "id": 139119,
-            "name": "Chaos Enforcers",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139119/chaos_enforcers_lightmode.png"
-          },
-          {
-            "id": 135497,
-            "name": "WW Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139119,
-            "score": 1
-          },
-          {
-            "team_id": 135497,
-            "score": 2
-          }
-        ],
-        "winner_id": 135497,
-        "winner_name": "WW Team",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885402,
-        "name": "Decider Match: DEPO vs WW",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T12:21:22Z",
-        "end_at": "2026-12-23T14:22:21Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group B",
-        "tournament_id": 22711,
-        "opponents": [
-          {
-            "id": 135915,
-            "name": "DEPO",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135915/563px_depo_2025_lightmode.png"
-          },
-          {
-            "id": 135497,
-            "name": "WW Team",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135915,
-            "score": 0
-          },
-          {
-            "team_id": 135497,
-            "score": 2
-          }
-        ],
-        "winner_id": 135497,
-        "winner_name": "WW Team",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22710": [
-      {
-        "id": 1885393,
-        "name": "LUN vs ELI",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T06:30:02Z",
-        "end_at": "2026-12-23T07:10:16Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22710,
-        "opponents": [
-          {
-            "id": 139594,
-            "name": "LUNTIKI",
-            "image_url": null
-          },
-          {
-            "id": 139812,
-            "name": "Elimai Esports",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139594,
-            "score": 1
-          },
-          {
-            "team_id": 139812,
-            "score": 0
-          }
-        ],
-        "winner_id": 139594,
-        "winner_name": "LUNTIKI",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885394,
-        "name": "AA vs DNK",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T06:34:10Z",
-        "end_at": "2026-12-23T07:07:53Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22710,
-        "opponents": [
-          {
-            "id": 139813,
-            "name": " alienn academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139813/alienn_academy_lightmode.png"
-          },
-          {
-            "id": 138729,
-            "name": "DNK",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139813,
-            "score": 0
-          },
-          {
-            "team_id": 138729,
-            "score": 1
-          }
-        ],
-        "winner_id": 138729,
-        "winner_name": "DNK",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885396,
-        "name": "Elimination Match: ELI vs AA",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T08:20:17Z",
-        "end_at": "2026-12-23T09:44:02Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22710,
-        "opponents": [
-          {
-            "id": 139812,
-            "name": "Elimai Esports",
-            "image_url": null
-          },
-          {
-            "id": 139813,
-            "name": " alienn academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139813/alienn_academy_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139812,
-            "score": 2
-          },
-          {
-            "team_id": 139813,
-            "score": 0
-          }
-        ],
-        "winner_id": 139812,
-        "winner_name": "Elimai Esports",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885395,
-        "name": "Winners' Match: DNK vs LUN",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T08:31:19Z",
-        "end_at": "2026-12-23T10:12:24Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22710,
-        "opponents": [
-          {
-            "id": 138729,
-            "name": "DNK",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
-          },
-          {
-            "id": 139594,
-            "name": "LUNTIKI",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138729,
-            "score": 0
-          },
-          {
-            "team_id": 139594,
-            "score": 2
-          }
-        ],
-        "winner_id": 139594,
-        "winner_name": "LUNTIKI",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885397,
-        "name": "Decider Match: DNK vs ELI",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-23T10:46:22Z",
-        "end_at": "2026-12-23T13:22:25Z",
-        "league": "LG UltraGear Cup",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22710,
-        "opponents": [
-          {
-            "id": 138729,
-            "name": "DNK",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png"
-          },
-          {
-            "id": 139812,
-            "name": "Elimai Esports",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138729,
-            "score": 1
-          },
-          {
-            "team_id": 139812,
-            "score": 2
-          }
-        ],
-        "winner_id": 139812,
-        "winner_name": "Elimai Esports",
         "winner_type": "Team",
         "forfeit": false
       }
