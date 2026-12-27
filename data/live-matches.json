@@ -1,128 +1,8 @@
 {
-  "updated_at": "2026-12-27T13:30:07.962616+00:00",
+  "updated_at": "2026-12-27T14:12:51.281865+00:00",
   "provider": "PandaScore",
-  "count": 7,
+  "count": 5,
   "matches": [
-    {
-      "id": 1872193,
-      "game": "Dota 2",
-      "name": "Grand Final: Xtreme vs TT",
-      "status": "running",
-      "begin_at": "2026-12-27T09:02:15Z",
-      "scheduled_at": "2026-12-27T09:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 5,
-      "opponents": [
-        {
-          "id": 128329,
-          "name": "Xtreme Gaming",
-          "acronym": "Xtreme",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128329/t72899.png",
-          "players": [
-            {
-              "id": 9416,
-              "name": "BoBoKa",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9416/4_xw1nv_z.png",
-              "nationality": "CN",
-              "role": "5"
-            },
-            {
-              "id": 9530,
-              "name": "XinQ",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9530/600px_xin_q_serenity.png",
-              "nationality": "CN",
-              "role": "4"
-            },
-            {
-              "id": 9916,
-              "name": "Ame",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9916/ame_lgd_removebg_preview.png",
-              "nationality": "CN",
-              "role": "1"
-            },
-            {
-              "id": 10081,
-              "name": "Xm",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/10081/600px_xm_dream_league_s11.png",
-              "nationality": "CN",
-              "role": "2"
-            },
-            {
-              "id": 36301,
-              "name": "Zeal",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/36301/zeal.png",
-              "nationality": "MY",
-              "role": "3"
-            }
-          ]
-        },
-        {
-          "id": 136140,
-          "name": "Team Tidebound",
-          "acronym": "TT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136140/1121px_team_tidebound_allmode.png",
-          "players": [
-            {
-              "id": 9481,
-              "name": "Yang",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9481/675px_yang_2022_vici_gaming.png",
-              "nationality": "CN",
-              "role": "3"
-            },
-            {
-              "id": 9537,
-              "name": "y`",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9537/t_tg_u_ezg.png",
-              "nationality": "CN",
-              "role": "5"
-            },
-            {
-              "id": 15535,
-              "name": "NothingToSay",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/15535/obf_lkqk.png",
-              "nationality": "MY",
-              "role": "2"
-            },
-            {
-              "id": 18436,
-              "name": "planet",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/18436/900px_pl_anet_2021_phoenix_gaming.png",
-              "nationality": "CN",
-              "role": "4"
-            },
-            {
-              "id": 27153,
-              "name": "shiro",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/27153/600px_shiro_2021_phoenix_gaming.png",
-              "nationality": "CN",
-              "role": "1"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 128329,
-          "score": 2
-        },
-        {
-          "team_id": 136140,
-          "score": 1
-        }
-      ],
-      "league": "ESL Challenger China",
-      "serie": "Season 4 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://www.twitch.tv/bkop"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1872374,
       "game": "Dota 2",
@@ -321,7 +201,7 @@
       "results": [
         {
           "team_id": 128578,
-          "score": 1
+          "score": 2
         },
         {
           "team_id": 129662,
@@ -337,88 +217,6 @@
           "language": "tr",
           "main": true,
           "url": "https://www.twitch.tv/tesfed"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1896207,
-      "game": "Dota 2",
-      "name": "P- vs TS",
-      "status": "running",
-      "begin_at": "2026-12-27T12:18:21Z",
-      "scheduled_at": "2026-12-27T12:15:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 129222,
-          "name": "potn9ki",
-          "acronym": "P-",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
-          "players": []
-        },
-        {
-          "id": 139124,
-          "name": "Team Synapse",
-          "acronym": "TS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-          "players": [
-            {
-              "id": 41089,
-              "name": " emptiness死",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": "3"
-            },
-            {
-              "id": 44185,
-              "name": "Mikey ",
-              "image_url": null,
-              "nationality": "IR",
-              "role": "2"
-            },
-            {
-              "id": 44811,
-              "name": "Jeezy",
-              "image_url": null,
-              "nationality": "TR",
-              "role": "4"
-            },
-            {
-              "id": 46359,
-              "name": "Stoic",
-              "image_url": null,
-              "nationality": "TR",
-              "role": "5"
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 129222,
-          "score": 0
-        },
-        {
-          "team_id": 139124,
-          "score": 1
-        }
-      ],
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "tournament": "Decider stage A",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/epc_ru"
-        },
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/epc_en"
         }
       ],
       "url": null
@@ -495,7 +293,7 @@
       "results": [
         {
           "team_id": 138719,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 138725,
@@ -594,7 +392,7 @@
       "results": [
         {
           "team_id": 1931,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139671,
