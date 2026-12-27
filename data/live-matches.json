@@ -1,55 +1,62 @@
 {
-  "updated_at": "2026-12-27T05:13:19.233850+00:00",
+  "updated_at": "2026-12-27T05:57:52.621127+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1865909,
+      "id": 1865917,
       "game": "CS2",
-      "name": "Decider match: MSTAR vs KG",
+      "name": "Decider match: WXM vs BG",
       "status": "running",
-      "begin_at": "2026-12-27T03:26:07Z",
-      "scheduled_at": "2026-12-27T03:20:00Z",
+      "begin_at": "2026-12-27T05:53:09Z",
+      "scheduled_at": "2026-12-27T05:50:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 137763,
-          "name": "Morningstar",
-          "acronym": "MSTAR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
           "players": [
             {
-              "id": 17795,
-              "name": "buster",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/17795/600px_buster___iem_cologne_2021.png",
-              "nationality": "KZ",
-              "role": null
-            },
-            {
-              "id": 17812,
-              "name": "Freeman",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/17812/freeman_epl_s10.png",
-              "nationality": "HK",
-              "role": null
-            },
-            {
-              "id": 55740,
-              "name": "kenz1",
+              "id": 68472,
+              "name": "Genxiu",
               "image_url": null,
-              "nationality": "KG",
+              "nationality": "CN",
               "role": null
             },
             {
-              "id": 67143,
-              "name": "Apraki",
+              "id": 68473,
+              "name": "1romma",
               "image_url": null,
-              "nationality": "HK",
+              "nationality": "CN",
               "role": null
             },
             {
-              "id": 67145,
-              "name": "RyverS",
+              "id": 68474,
+              "name": "outccc",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68475,
+              "name": "Kinatie",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68476,
+              "name": "Currant",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 69239,
+              "name": "Liesr",
               "image_url": null,
               "nationality": "CN",
               "role": null
@@ -57,42 +64,42 @@
           ]
         },
         {
-          "id": 137155,
-          "name": "Kaleido Gaming",
-          "acronym": "KG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png",
+          "id": 139737,
+          "name": "Beast Gaming",
+          "acronym": "BG",
+          "image_url": null,
           "players": [
             {
-              "id": 33208,
-              "name": "rage",
+              "id": 37266,
+              "name": "Miami",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 41932,
-              "name": "chuzhongT",
+              "id": 47252,
+              "name": "jiejie",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 44235,
-              "name": "SPine",
+              "id": 53173,
+              "name": "3gl",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 50006,
-              "name": "expSasiKi",
+              "id": 54909,
+              "name": "Siyi",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 58140,
-              "name": "suki",
+              "id": 54910,
+              "name": "Zy88",
               "image_url": null,
               "nationality": "CN",
               "role": null
@@ -102,17 +109,17 @@
       ],
       "results": [
         {
-          "team_id": 137763,
-          "score": 1
+          "team_id": 139430,
+          "score": 0
         },
         {
-          "team_id": 137155,
+          "team_id": 139737,
           "score": 0
         }
       ],
       "league": "VOID Masters",
       "serie": "2026",
-      "tournament": "Group A",
+      "tournament": "Group B",
       "videogame": "Counter-Strike",
       "streams": [
         {
