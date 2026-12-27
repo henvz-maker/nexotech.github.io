@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-27T01:51:54.365105+00:00",
-  "count": 24,
+  "updated_at": "2026-12-27T02:43:54.308723+00:00",
+  "count": 25,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2FLZ1NsQzBVUjFwZ1h2R0F3Q1N6SDZBbWR0UzdDZmluX01QRHdEd19rYkZNY2VPZmtWYzNLUlNublNza0tzcG80TU94YnRjUlVQNUNudm5fc2VRUHlWWU02T2tMTVdTTHM5dzlabUViSDJjTU0wRUJFdXlRbTYwVzZRdzlFUnhxTUJEWmZYX2pNaXpNOC1QRndHNWgzMEZJ?oc=5",
+      "game": "League of Legends",
+      "title": "GAM Esports reformula equipe com foco em 2027",
+      "excerpt": "Título do Vietnam.vn aponta mudanças na equipe da GAM Esports com objetivo de buscar espaço no cenário internacional em 2027.",
+      "body": "A GAM Esports reformula sua equipe com o objetivo de conquistar o cenário internacional em 2027, segundo o título publicado pelo Vietnam.vn. O trecho disponível não detalha as mudanças.",
+      "source": "Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV2FLZ1NsQzBVUjFwZ1h2R0F3Q1N6SDZBbWR0UzdDZmluX01QRHdEd19rYkZNY2VPZmtWYzNLUlNublNza0tzcG80TU94YnRjUlVQNUNudm5fc2VRUHlWWU02T2tMTVdTTHM5dzlabUViSDJjTU0wRUJFdXlRbTYwVzZRdzlFUnhxTUJEWmZYX2pNaXpNOC1QRndHNWgzMEZJ?oc=5",
+      "publisher_url": "https://www.vietnam.vn/pt/gam-esports-lam-moi-doi-hinh-huong-toi-chinh-phuc-dau-truong-quoc-te-2027",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-27T01:24:09+00:00",
+      "generated_at": "2026-12-27T02:43:52.544581+00:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/27/1798331619461_anh-man-hinh-2026-12-26-luc-215259-png.webp",
+      "image_credit": "Vietnam.vn"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1d6S1FVazhBSVJvRUJZRC1HR3ZyTWpzT3dTMU00RUdqWkx5RlJPSmRWVWQzQWVKMHQtR01sSmNtbjhhdkl1MUVMZkVDcWxaQXJqd1NRYUN2QnhSc25RWm5WTGdNNTU5VnB1eVBBZU9GQ2VMSWk4LVk4dTdkdjZSZ3V2ZlNiZUJ2U1B4R1J3VkhBZFlhS083ay1FZTVuWF84dG9tSUJYQzByVEk2ZGZHQWVxMDJxZHRhamNjdEFuOA?oc=5",
       "game": "PUBG: Battlegrounds",
@@ -191,8 +207,13 @@
       "brief_status": "complete",
       "published_at": "2026-12-25T21:15:36+00:00",
       "generated_at": "2026-12-26T01:55:20.962691+00:00",
-      "image_fallback_checked_at": "2026-12-26T01:55:21.325137+00:00",
-      "image_fallback_version": 2
+      "image_fallback_checked_at": "2026-12-27T02:43:54.308495+00:00",
+      "image_fallback_version": 2,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Counter-Strike_Global_Offensive.svg/1280px-Counter-Strike_Global_Offensive.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "by GeMet, with help from Sertion. — Public domain",
+      "image_origin": "Wikimedia Commons",
+      "image_license": "Public domain",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike_Global_Offensive.svg"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPR0VaMVdORWJUcVluUGRWSDgwTzdncmxuZGVzbnRVOUkzdGpFSVptRTZQdXA1XzF4ZzlnSUhEcG5QLVBEUy1nOUVhSUlsa0tYSXZJS3hkYmlsTDNwRVhTUlQ3YzBvNXo0Umk0R09qRlRYWVhJanFZbkJfcW1NUzcxUjc2Tm00MjJ2dDFLQi1RZHQwRnFNTm8ya0tmR3RFNzI5ZzJtQ1RFNzAzbXJ2emc2Sk5sTXdGLW1hSEU4a293dUpJQ1JNVURwdnlPcDRJZTA1dXQxMXAyQmpfaHRic090a0NjRHhtZw?oc=5",
