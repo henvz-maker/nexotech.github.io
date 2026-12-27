@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T18:25:20.384286+00:00",
+  "updated_at": "2026-12-27T19:12:00.056949+00:00",
   "provider": "PandaScore",
-  "count": 131,
+  "count": 128,
   "matches": [
     {
       "id": 1868368,
@@ -114,6 +114,272 @@
       ],
       "winner_id": 139571,
       "winner_name": "GODX",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894326,
+      "name": "Upper Bracket Semifinals 1: Stariy Bog Club vs Daxak Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-25T13:04:29Z",
+      "end_at": "2026-12-25T15:09:22Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        },
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138727,
+          "score": 0
+        },
+        {
+          "team_id": 138719,
+          "score": 2
+        }
+      ],
+      "winner_id": 138719,
+      "winner_name": "Daxak Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894327,
+      "name": "Upper Bracket Semifinals 2: NS Club vs GPK Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-25T13:04:30Z",
+      "end_at": "2026-12-25T15:27:21Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        },
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 0
+        },
+        {
+          "team_id": 139810,
+          "score": 2
+        }
+      ],
+      "winner_id": 139810,
+      "winner_name": "GPK Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894331,
+      "name": "Lower Bracket Quarterfinals 2: Rostik999 Club vs NS Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-25T16:10:01Z",
+      "end_at": "2026-12-25T18:33:20Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138720,
+          "name": "Rostik999 Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
+        },
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138720,
+          "score": 0
+        },
+        {
+          "team_id": 138725,
+          "score": 2
+        }
+      ],
+      "winner_id": 138725,
+      "winner_name": "NS Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894328,
+      "name": "Lower Bracket Quarterfinals 1: Rostikfacekid Club vs Stariy Bog Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-25T19:12:21Z",
+      "end_at": "2026-12-25T22:19:08Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138721,
+          "name": "Rostikfacekid Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
+        },
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138721,
+          "score": 1
+        },
+        {
+          "team_id": 138727,
+          "score": 2
+        }
+      ],
+      "winner_id": 138727,
+      "winner_name": "Stariy Bog Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894333,
+      "name": "Lower Bracket Semifinal: NS Club vs Stariy Bog Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T14:03:45Z",
+      "end_at": "2026-12-26T14:59:48Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        },
+        {
+          "id": 138727,
+          "name": "Stariy Bog Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138725,
+          "score": 2
+        },
+        {
+          "team_id": 138727,
+          "score": 0
+        }
+      ],
+      "winner_id": 138725,
+      "winner_name": "NS Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894332,
+      "name": "Upper Bracket Final: Daxak Club vs GPK Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T16:02:29Z",
+      "end_at": "2026-12-26T19:38:58Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        },
+        {
+          "id": 139810,
+          "name": "GPK Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138719,
+          "score": 1
+        },
+        {
+          "team_id": 139810,
+          "score": 2
+        }
+      ],
+      "winner_id": 139810,
+      "winner_name": "GPK Club",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1894334,
+      "name": "Lower Bracket Final : Daxak Club vs NS Club",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T13:02:12Z",
+      "end_at": "2026-12-27T15:00:15Z",
+      "league": "Winline Star Series",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22720,
+      "opponents": [
+        {
+          "id": 138719,
+          "name": "Daxak Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
+        },
+        {
+          "id": 138725,
+          "name": "NS Club",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138719,
+          "score": 2
+        },
+        {
+          "team_id": 138725,
+          "score": 0
+        }
+      ],
+      "winner_id": 138719,
+      "winner_name": "Daxak Club",
       "winner_type": "Team",
       "forfeit": false
     },
@@ -4598,386 +4864,6 @@
       ],
       "winner_id": 139594,
       "winner_name": "LUNTIKI",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885170,
-      "name": "Daxak Club vs KC",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-20T16:00:12Z",
-      "end_at": "2026-12-20T19:45:17Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 138719,
-          "name": "Daxak Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
-        },
-        {
-          "id": 139811,
-          "name": "Koma Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138719,
-          "score": 2
-        },
-        {
-          "team_id": 139811,
-          "score": 1
-        }
-      ],
-      "winner_id": 138719,
-      "winner_name": "Daxak Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885171,
-      "name": "KC vs Rostik999 Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-20T20:05:30Z",
-      "end_at": "2026-12-20T22:22:41Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 139811,
-          "name": "Koma Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
-        },
-        {
-          "id": 138720,
-          "name": "Rostik999 Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139811,
-          "score": 0
-        },
-        {
-          "team_id": 138720,
-          "score": 2
-        }
-      ],
-      "winner_id": 138720,
-      "winner_name": "Rostik999 Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885173,
-      "name": "Cooman Club vs Daxak Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-21T13:12:21Z",
-      "end_at": "2026-12-21T16:06:34Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 139233,
-          "name": "Cooman Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        },
-        {
-          "id": 138719,
-          "name": "Daxak Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139233,
-          "score": 2
-        },
-        {
-          "team_id": 138719,
-          "score": 0
-        }
-      ],
-      "winner_id": 139233,
-      "winner_name": "Cooman Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885172,
-      "name": "Daxak Club vs Rostik999 Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-21T16:25:14Z",
-      "end_at": "2026-12-21T19:57:14Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 138719,
-          "name": "Daxak Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
-        },
-        {
-          "id": 138720,
-          "name": "Rostik999 Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138719,
-          "score": 2
-        },
-        {
-          "team_id": 138720,
-          "score": 1
-        }
-      ],
-      "winner_id": 138719,
-      "winner_name": "Daxak Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885174,
-      "name": "NS Club vs KC",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-22T13:05:03Z",
-      "end_at": "2026-12-22T15:07:32Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 138725,
-          "name": "NS Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
-        },
-        {
-          "id": 139811,
-          "name": "Koma Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138725,
-          "score": 2
-        },
-        {
-          "team_id": 139811,
-          "score": 0
-        }
-      ],
-      "winner_id": 138725,
-      "winner_name": "NS Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885175,
-      "name": "NS Club vs Rostik999 Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-22T16:06:39Z",
-      "end_at": "2026-12-22T19:33:13Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 138725,
-          "name": "NS Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
-        },
-        {
-          "id": 138720,
-          "name": "Rostik999 Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138725,
-          "score": 2
-        },
-        {
-          "team_id": 138720,
-          "score": 1
-        }
-      ],
-      "winner_id": 138725,
-      "winner_name": "NS Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885177,
-      "name": "NS Club vs Daxak Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-23T10:18:53Z",
-      "end_at": "2026-12-23T12:29:05Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 138725,
-          "name": "NS Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
-        },
-        {
-          "id": 138719,
-          "name": "Daxak Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138719/554px_daxak_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138725,
-          "score": 2
-        },
-        {
-          "team_id": 138719,
-          "score": 0
-        }
-      ],
-      "winner_id": 138725,
-      "winner_name": "NS Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885178,
-      "name": "Cooman Club vs Rostik999 Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-23T19:44:16Z",
-      "end_at": "2026-12-23T21:55:44Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 139233,
-          "name": "Cooman Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        },
-        {
-          "id": 138720,
-          "name": "Rostik999 Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138720/554px_rostik999_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139233,
-          "score": 0
-        },
-        {
-          "team_id": 138720,
-          "score": 2
-        }
-      ],
-      "winner_id": 138720,
-      "winner_name": "Rostik999 Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885176,
-      "name": "KC vs Cooman Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-24T13:04:28Z",
-      "end_at": "2026-12-24T15:43:16Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 139811,
-          "name": "Koma Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139811/koma_club_allmode.png"
-        },
-        {
-          "id": 139233,
-          "name": "Cooman Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139811,
-          "score": 0
-        },
-        {
-          "team_id": 139233,
-          "score": 2
-        }
-      ],
-      "winner_id": 139233,
-      "winner_name": "Cooman Club",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1888397,
-      "name": "Cooman Club vs NS Club",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-24T16:11:16Z",
-      "end_at": "2026-12-24T20:13:57Z",
-      "league": "Winline Star Series",
-      "serie": "Season 5 2026",
-      "tournament": "Group B",
-      "tournament_id": 22708,
-      "opponents": [
-        {
-          "id": 139233,
-          "name": "Cooman Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139233/cooman_club.png"
-        },
-        {
-          "id": 138725,
-          "name": "NS Club",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138725/554px_ns_club_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139233,
-          "score": 1
-        },
-        {
-          "team_id": 138725,
-          "score": 2
-        }
-      ],
-      "winner_id": 138725,
-      "winner_name": "NS Club",
       "winner_type": "Team",
       "forfeit": false
     }
