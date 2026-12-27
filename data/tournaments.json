@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T17:56:02.129569+00:00",
+  "updated_at": "2026-12-27T18:25:20.384286+00:00",
   "provider": "PandaScore",
-  "count": 14,
+  "count": 13,
   "tournaments": [
     {
       "id": 22709,
@@ -431,67 +431,6 @@
       "winner_type": "Team",
       "image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
       "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5490/ezgif-14ae0bfbd6aa26b6-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
-      "id": 22701,
-      "name": "Playoffs",
-      "slug": "cs-go-cis-esports-cyberclash-3-2026-playoffs",
-      "game": "CS2",
-      "status": "running",
-      "begin_at": "2026-12-25T12:00:00Z",
-      "end_at": "2026-12-27T18:00:00Z",
-      "prizepool": "2000000 Russian Ruble",
-      "tier": "d",
-      "league": "CyberClash",
-      "serie": "Season 3 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 135497,
-          "name": "WW Team",
-          "acronym": "WW",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 137289,
-          "name": "Team Nemesis",
-          "acronym": "NEM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139245,
-          "name": "Young27",
-          "acronym": "Y27",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139594,
-          "name": "LUNTIKI",
-          "acronym": "LUN",
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": null,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5569/cyberclash_season_2_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5569/cyberclash_season_2_allmode-png",
       "serie_image_url": null,
       "game_image_url": null,
       "format": null,
@@ -1427,6 +1366,68 @@
         "image_url": null
       },
       "match_count": 16
+    },
+    {
+      "id": 22701,
+      "name": "Playoffs",
+      "slug": "cs-go-cis-esports-cyberclash-3-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-25T12:00:00Z",
+      "end_at": "2026-12-27T18:00:00Z",
+      "prizepool": "2000000 Russian Ruble",
+      "tier": "d",
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 135497,
+          "name": "WW Team",
+          "acronym": "WW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 137289,
+          "name": "Team Nemesis",
+          "acronym": "NEM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139245,
+          "name": "Young27",
+          "acronym": "Y27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5569/cyberclash_season_2_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5569/cyberclash_season_2_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "match_count": 5
     },
     {
       "id": 22631,
@@ -4768,7 +4769,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 13
+      "match_count": 0
     },
     {
       "id": 22676,
@@ -7229,79 +7230,201 @@
       "format": null,
       "description": null,
       "match_count": 0
-    },
-    {
-      "id": 22611,
-      "name": "Group Sage",
-      "slug": "valorant-red-bull-home-ground-2026-group-sage",
-      "game": "Valorant",
-      "status": "finished",
-      "begin_at": "2026-12-10T18:00:00Z",
-      "end_at": "2026-12-12T03:56:00Z",
-      "prizepool": null,
-      "tier": "b",
-      "league": "Red Bull Home Ground",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 5,
-      "teams": [
-        {
-          "id": 128472,
-          "name": "Sentinels",
-          "acronym": "SEN",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128472/600px_sentinels_logo.png",
-          "location": "US",
-          "players": []
-        },
-        {
-          "id": 128605,
-          "name": "100 Thieves",
-          "acronym": "100T",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128605/764px_100_thieves_lightmode.png",
-          "location": "US",
-          "players": []
-        },
-        {
-          "id": 129326,
-          "name": "ZETA DIVISION",
-          "acronym": "ZETA",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129326/600px_zeta_division_lightmode.png",
-          "location": "JP",
-          "players": []
-        },
-        {
-          "id": 130338,
-          "name": "LOUD",
-          "acronym": "LOUD",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/130338/900px_loud_allmode.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 131255,
-          "name": "Shopify Rebellion Black",
-          "acronym": "SRB",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/131255/405px_shopify_rebellion_black_lightmode.png",
-          "location": "US",
-          "players": []
-        }
-      ],
-      "has_bracket": false,
-      "live_supported": false,
-      "url": null,
-      "winner_id": null,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
     }
   ],
   "tournament_matches": {
+    "22701": [
+      {
+        "id": 1884275,
+        "name": "Upper bracket semifinal 1: WW vs LUN",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T12:10:38Z",
+        "end_at": "2026-12-25T15:46:31Z",
+        "league": "CyberClash",
+        "serie": "Season 3 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22701,
+        "opponents": [
+          {
+            "id": 135497,
+            "name": "WW Team",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+          },
+          {
+            "id": 139594,
+            "name": "LUNTIKI",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 135497,
+            "score": 0
+          },
+          {
+            "team_id": 139594,
+            "score": 2
+          }
+        ],
+        "winner_id": 139594,
+        "winner_name": "LUNTIKI",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1884276,
+        "name": "Upper bracket semifinal 2: NEM vs Y27",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T17:04:00Z",
+        "end_at": "2026-12-25T19:07:45Z",
+        "league": "CyberClash",
+        "serie": "Season 3 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22701,
+        "opponents": [
+          {
+            "id": 137289,
+            "name": "Team Nemesis",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png"
+          },
+          {
+            "id": 139245,
+            "name": "Young27",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137289,
+            "score": 0
+          },
+          {
+            "team_id": 139245,
+            "score": 2
+          }
+        ],
+        "winner_id": 139245,
+        "winner_name": "Young27",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1884277,
+        "name": "Upper bracket final: LUN vs Y27",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T12:07:33Z",
+        "end_at": "2026-12-26T14:04:54Z",
+        "league": "CyberClash",
+        "serie": "Season 3 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22701,
+        "opponents": [
+          {
+            "id": 139594,
+            "name": "LUNTIKI",
+            "image_url": null
+          },
+          {
+            "id": 139245,
+            "name": "Young27",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139594,
+            "score": 0
+          },
+          {
+            "team_id": 139245,
+            "score": 2
+          }
+        ],
+        "winner_id": 139245,
+        "winner_name": "Young27",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1884278,
+        "name": "Lower bracket semifinal: WW vs NEM",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T16:01:03Z",
+        "end_at": "2026-12-26T18:06:24Z",
+        "league": "CyberClash",
+        "serie": "Season 3 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22701,
+        "opponents": [
+          {
+            "id": 135497,
+            "name": "WW Team",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/135497/ww_team__russian_team__2024_allmode.png"
+          },
+          {
+            "id": 137289,
+            "name": "Team Nemesis",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 135497,
+            "score": 0
+          },
+          {
+            "team_id": 137289,
+            "score": 2
+          }
+        ],
+        "winner_id": 137289,
+        "winner_name": "Team Nemesis",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1884279,
+        "name": "Lower bracket final: LUN vs NEM",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-27T13:09:18Z",
+        "end_at": "2026-12-27T15:32:16Z",
+        "league": "CyberClash",
+        "serie": "Season 3 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22701,
+        "opponents": [
+          {
+            "id": 139594,
+            "name": "LUNTIKI",
+            "image_url": null
+          },
+          {
+            "id": 137289,
+            "name": "Team Nemesis",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139594,
+            "score": 2
+          },
+          {
+            "team_id": 137289,
+            "score": 0
+          }
+        ],
+        "winner_id": 139594,
+        "winner_name": "LUNTIKI",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22656": [
       {
         "id": 1874459,
@@ -11994,502 +12117,6 @@
         ],
         "winner_id": 138725,
         "winner_name": "NS Club",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22677": [
-      {
-        "id": 1876589,
-        "name": "KALMY vs ICxI",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T10:07:30Z",
-        "end_at": "2026-12-17T11:51:03Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 134208,
-            "name": "Kalmychata",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
-          },
-          {
-            "id": 137417,
-            "name": "Inner Circle x Insanity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 134208,
-            "score": 2
-          },
-          {
-            "team_id": 137417,
-            "score": 0
-          }
-        ],
-        "winner_id": 134208,
-        "winner_name": "Kalmychata",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1879510,
-        "name": "PckCp vs YeS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T19:41:06Z",
-        "end_at": "2026-12-17T21:39:38Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 128357,
-            "name": "PuckChamp",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
-          },
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 128357,
-            "score": 0
-          },
-          {
-            "team_id": 1931,
-            "score": 2
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876591,
-        "name": "ICxI vs PckCp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-18T13:07:41Z",
-        "end_at": "2026-12-18T16:50:30Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 137417,
-            "name": "Inner Circle x Insanity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
-          },
-          {
-            "id": 128357,
-            "name": "PuckChamp",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137417,
-            "score": 2
-          },
-          {
-            "team_id": 128357,
-            "score": 1
-          }
-        ],
-        "winner_id": 137417,
-        "winner_name": "Inner Circle x Insanity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876592,
-        "name": "YeS vs KALMY",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T10:04:40Z",
-        "end_at": "2026-12-19T11:56:01Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 134208,
-            "name": "Kalmychata",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 134208,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876600,
-        "name": "PckCp vs KALMY",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T13:07:28Z",
-        "end_at": "2026-12-19T14:58:25Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 128357,
-            "name": "PuckChamp",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
-          },
-          {
-            "id": 134208,
-            "name": "Kalmychata",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 128357,
-            "score": 0
-          },
-          {
-            "team_id": 134208,
-            "score": 2
-          }
-        ],
-        "winner_id": 134208,
-        "winner_name": "Kalmychata",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876593,
-        "name": "TS.A vs PckCp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T16:06:38Z",
-        "end_at": "2026-12-19T18:42:28Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 128357,
-            "name": "PuckChamp",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/128357/puck_champ__russian_team__logo.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 2
-          },
-          {
-            "team_id": 128357,
-            "score": 0
-          }
-        ],
-        "winner_id": 137540,
-        "winner_name": "Spirit Academy",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876594,
-        "name": "ICxI vs YeS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T10:04:23Z",
-        "end_at": "2026-12-20T12:22:35Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 137417,
-            "name": "Inner Circle x Insanity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
-          },
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137417,
-            "score": 2
-          },
-          {
-            "team_id": 1931,
-            "score": 0
-          }
-        ],
-        "winner_id": 137417,
-        "winner_name": "Inner Circle x Insanity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876595,
-        "name": "TS.A vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T21:28:43Z",
-        "end_at": "2026-12-20T23:56:54Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 0
-          },
-          {
-            "team_id": 138442,
-            "score": 2
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876596,
-        "name": "YeS vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T16:05:33Z",
-        "end_at": "2026-12-21T19:06:23Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 138442,
-            "score": 1
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876597,
-        "name": "TS.A vs ICxI",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T19:25:14Z",
-        "end_at": "2026-12-21T22:46:45Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 137417,
-            "name": "Inner Circle x Insanity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 1
-          },
-          {
-            "team_id": 137417,
-            "score": 2
-          }
-        ],
-        "winner_id": 137417,
-        "winner_name": "Inner Circle x Insanity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876598,
-        "name": "YeS vs TS.A",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T10:16:05Z",
-        "end_at": "2026-12-22T12:15:30Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 137540,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876599,
-        "name": "MODUS vs KALMY",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T13:11:31Z",
-        "end_at": "2026-12-22T15:45:01Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          },
-          {
-            "id": 134208,
-            "name": "Kalmychata",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138442,
-            "score": 1
-          },
-          {
-            "team_id": 134208,
-            "score": 2
-          }
-        ],
-        "winner_id": 134208,
-        "winner_name": "Kalmychata",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876602,
-        "name": "ICxI vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T13:05:24Z",
-        "end_at": "2026-12-23T16:12:48Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group B",
-        "tournament_id": 22677,
-        "opponents": [
-          {
-            "id": 137417,
-            "name": "Inner Circle x Insanity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137417/600px_inner_circle_2025_allmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137417,
-            "score": 2
-          },
-          {
-            "team_id": 138442,
-            "score": 1
-          }
-        ],
-        "winner_id": 137417,
-        "winner_name": "Inner Circle x Insanity",
         "winner_type": "Team",
         "forfeit": false
       }
