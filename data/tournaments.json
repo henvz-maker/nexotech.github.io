@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T19:12:00.056949+00:00",
+  "updated_at": "2026-12-27T19:56:32.175026+00:00",
   "provider": "PandaScore",
-  "count": 12,
+  "count": 13,
   "tournaments": [
     {
       "id": 22709,
@@ -620,6 +620,99 @@
           "acronym": "WXM",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
           "location": "CN",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22730,
+      "name": "Playoffs",
+      "slug": "cs-go-res-showdown-fall-europe-5-2027-playoffs",
+      "game": "CS2",
+      "status": "upcoming",
+      "begin_at": "2027-01-02T10:00:00Z",
+      "end_at": "2027-01-04T14:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "RES Showdown",
+      "serie": "Europe season 5 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 3217,
+          "name": "fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "location": "GB",
+          "players": []
+        },
+        {
+          "id": 3249,
+          "name": "BIG",
+          "acronym": "BIG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png",
+          "location": "DE",
+          "players": []
+        },
+        {
+          "id": 3288,
+          "name": "Virtus.pro",
+          "acronym": "VP",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3288/600px_virtus.pro_2019.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 125785,
+          "name": "Movistar KOI",
+          "acronym": "KOI",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/125785/movistar_ko_ilogo_square.png",
+          "location": "ES",
+          "players": []
+        },
+        {
+          "id": 134188,
+          "name": "Johnny Speeds",
+          "acronym": "JS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 136497,
+          "name": "Inner Circle Esports",
+          "acronym": "ICE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "acronym": "LUN",
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139840,
+          "name": "1113",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
           "players": []
         }
       ],
@@ -1342,7 +1435,7 @@
       "has_bracket": true,
       "live_supported": false,
       "url": null,
-      "winner_id": null,
+      "winner_id": 139594,
       "winner_type": "Team",
       "image_url": "https://cdn-api.pandascore.co/images/league/image/5569/cyberclash_season_2_allmode-png",
       "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5569/cyberclash_season_2_allmode-png",
@@ -1350,7 +1443,17 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 5
+      "champion": {
+        "id": 139594,
+        "name": "LUNTIKI",
+        "image_url": null
+      },
+      "runner_up": {
+        "id": 139245,
+        "name": "Young27",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+      },
+      "match_count": 6
     },
     {
       "id": 22720,
@@ -7608,6 +7711,44 @@
           {
             "team_id": 137289,
             "score": 0
+          }
+        ],
+        "winner_id": 139594,
+        "winner_name": "LUNTIKI",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1884280,
+        "name": "Grand final: Y27 vs LUN",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-27T16:48:46Z",
+        "end_at": "2026-12-27T19:39:53Z",
+        "league": "CyberClash",
+        "serie": "Season 3 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22701,
+        "opponents": [
+          {
+            "id": 139245,
+            "name": "Young27",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+          },
+          {
+            "id": 139594,
+            "name": "LUNTIKI",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139245,
+            "score": 1
+          },
+          {
+            "team_id": 139594,
+            "score": 2
           }
         ],
         "winner_id": 139594,

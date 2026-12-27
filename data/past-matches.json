@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T19:12:00.056949+00:00",
+  "updated_at": "2026-12-27T19:56:32.175026+00:00",
   "provider": "PandaScore",
-  "count": 128,
+  "count": 129,
   "matches": [
     {
       "id": 1868368,
@@ -566,6 +566,44 @@
         {
           "team_id": 137289,
           "score": 0
+        }
+      ],
+      "winner_id": 139594,
+      "winner_name": "LUNTIKI",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1884280,
+      "name": "Grand final: Y27 vs LUN",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-27T16:48:46Z",
+      "end_at": "2026-12-27T19:39:53Z",
+      "league": "CyberClash",
+      "serie": "Season 3 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22701,
+      "opponents": [
+        {
+          "id": 139245,
+          "name": "Young27",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png"
+        },
+        {
+          "id": 139594,
+          "name": "LUNTIKI",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139245,
+          "score": 1
+        },
+        {
+          "team_id": 139594,
+          "score": 2
         }
       ],
       "winner_id": 139594,
