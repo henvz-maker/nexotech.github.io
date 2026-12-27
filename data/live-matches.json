@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:14:42.007472+00:00",
+  "updated_at": "2026-12-27T11:54:03.149842+00:00",
   "provider": "PandaScore",
   "count": 3,
   "matches": [
@@ -155,7 +155,7 @@
         },
         {
           "team_id": 139800,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "BetBoom Streamers Battle",
