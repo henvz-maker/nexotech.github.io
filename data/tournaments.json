@@ -1,69 +1,8 @@
 {
-  "updated_at": "2026-12-27T15:25:04.510661+00:00",
+  "updated_at": "2026-12-27T15:57:18.906929+00:00",
   "provider": "PandaScore",
-  "count": 15,
+  "count": 14,
   "tournaments": [
-    {
-      "id": 22656,
-      "name": "Playoffs",
-      "slug": "valorant-tesfed-turkish-cup-2026-playoffs",
-      "game": "Valorant",
-      "status": "running",
-      "begin_at": "2026-12-17T14:30:00Z",
-      "end_at": "2026-12-27T21:00:00Z",
-      "prizepool": "300,000 Turkish Lira",
-      "tier": "d",
-      "league": "TESFED Turkish Cup",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 128577,
-          "name": "BBL Esports",
-          "acronym": "BBL",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 128578,
-          "name": "FUT Esports",
-          "acronym": "FUT",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 129662,
-          "name": "Eternal Fire",
-          "acronym": "EF",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 134104,
-          "name": "Pcific Esports",
-          "acronym": "PCFIC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png",
-          "location": "TR",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 128578,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
     {
       "id": 22709,
       "name": "Playoffs",
@@ -3538,6 +3477,78 @@
       "match_count": 0
     },
     {
+      "id": 22656,
+      "name": "Playoffs",
+      "slug": "valorant-tesfed-turkish-cup-2026-playoffs",
+      "game": "Valorant",
+      "status": "finished",
+      "begin_at": "2026-12-17T14:30:00Z",
+      "end_at": "2026-12-27T15:09:00Z",
+      "prizepool": "300,000 Turkish Lira",
+      "tier": "d",
+      "league": "TESFED Turkish Cup",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 128577,
+          "name": "BBL Esports",
+          "acronym": "BBL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 128578,
+          "name": "FUT Esports",
+          "acronym": "FUT",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 129662,
+          "name": "Eternal Fire",
+          "acronym": "EF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 134104,
+          "name": "Pcific Esports",
+          "acronym": "PCFIC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png",
+          "location": "TR",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 128578,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5202/ezgif-5-d3fa39e518-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "champion": {
+        "id": 128578,
+        "name": "FUT Esports",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png"
+      },
+      "runner_up": {
+        "id": 129662,
+        "name": "Eternal Fire",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png"
+      },
+      "match_count": 6
+    },
+    {
       "id": 22688,
       "name": "Group B",
       "slug": "dota-2-1win-streamers-league-4-2026-group-b",
@@ -4843,7 +4854,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 12
+      "match_count": 0
     },
     {
       "id": 22627,
@@ -7288,79 +7299,239 @@
       "format": null,
       "description": null,
       "match_count": 0
-    },
-    {
-      "id": 22610,
-      "name": "Group Brimstone",
-      "slug": "valorant-red-bull-home-ground-2026-group-brimstone",
-      "game": "Valorant",
-      "status": "finished",
-      "begin_at": "2026-12-10T18:00:00Z",
-      "end_at": "2026-12-12T03:35:00Z",
-      "prizepool": null,
-      "tier": "b",
-      "league": "Red Bull Home Ground",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 5,
-      "teams": [
-        {
-          "id": 128470,
-          "name": "Team Envy",
-          "acronym": "NV",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128470/600px_team_en_vy_us_lo_l_logo.png",
-          "location": "US",
-          "players": []
-        },
-        {
-          "id": 128537,
-          "name": "Fnatic",
-          "acronym": "FNC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128537/900px_fnatic_2020.png",
-          "location": "GB",
-          "players": []
-        },
-        {
-          "id": 128538,
-          "name": "G2 Esports",
-          "acronym": "G2",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128538/900px_g2_esports_2019.png",
-          "location": "DE",
-          "players": []
-        },
-        {
-          "id": 128647,
-          "name": "T1",
-          "acronym": "T1",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128647/600px_t1_infoboximage.png",
-          "location": "US",
-          "players": []
-        },
-        {
-          "id": 129204,
-          "name": "YFP Gaming",
-          "acronym": "YFP",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129204/600px_yfp_2025_blue_allmode.png",
-          "location": "CA",
-          "players": []
-        }
-      ],
-      "has_bracket": false,
-      "live_supported": false,
-      "url": null,
-      "winner_id": null,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4676/Red_Bull_Home_Ground_2_allmode.png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
     }
   ],
   "tournament_matches": {
+    "22656": [
+      {
+        "id": 1874459,
+        "name": "Upper Bracket Semifinal 1: FUT vs EF",
+        "game": "Valorant",
+        "status": "finished",
+        "begin_at": "2026-12-17T14:37:50Z",
+        "end_at": "2026-12-17T17:30:42Z",
+        "league": "TESFED Turkish Cup",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22656,
+        "opponents": [
+          {
+            "id": 128578,
+            "name": "FUT Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png"
+          },
+          {
+            "id": 129662,
+            "name": "Eternal Fire",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 128578,
+            "score": 2
+          },
+          {
+            "team_id": 129662,
+            "score": 1
+          }
+        ],
+        "winner_id": 128578,
+        "winner_name": "FUT Esports",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1874460,
+        "name": "Upper Bracket Semifinal 2: BBL vs PCFIC",
+        "game": "Valorant",
+        "status": "finished",
+        "begin_at": "2026-12-17T17:59:28Z",
+        "end_at": "2026-12-17T20:10:40Z",
+        "league": "TESFED Turkish Cup",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22656,
+        "opponents": [
+          {
+            "id": 128577,
+            "name": "BBL Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png"
+          },
+          {
+            "id": 134104,
+            "name": "Pcific Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 128577,
+            "score": 2
+          },
+          {
+            "team_id": 134104,
+            "score": 1
+          }
+        ],
+        "winner_id": 128577,
+        "winner_name": "BBL Esports",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1874461,
+        "name": "Upper Bracket Final: FUT vs BBL",
+        "game": "Valorant",
+        "status": "finished",
+        "begin_at": "2026-12-21T14:37:58Z",
+        "end_at": "2026-12-21T16:00:39Z",
+        "league": "TESFED Turkish Cup",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22656,
+        "opponents": [
+          {
+            "id": 128578,
+            "name": "FUT Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png"
+          },
+          {
+            "id": 128577,
+            "name": "BBL Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 128578,
+            "score": 2
+          },
+          {
+            "team_id": 128577,
+            "score": 0
+          }
+        ],
+        "winner_id": 128578,
+        "winner_name": "FUT Esports",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1874462,
+        "name": "Lower Bracket Semifinal: EF vs PCFIC",
+        "game": "Valorant",
+        "status": "finished",
+        "begin_at": "2026-12-21T16:25:21Z",
+        "end_at": "2026-12-21T18:53:42Z",
+        "league": "TESFED Turkish Cup",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22656,
+        "opponents": [
+          {
+            "id": 129662,
+            "name": "Eternal Fire",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png"
+          },
+          {
+            "id": 134104,
+            "name": "Pcific Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/134104/190px_pcific_esports_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 129662,
+            "score": 2
+          },
+          {
+            "team_id": 134104,
+            "score": 0
+          }
+        ],
+        "winner_id": 129662,
+        "winner_name": "Eternal Fire",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1874463,
+        "name": "Lower Bracket Final: BBL vs EF",
+        "game": "Valorant",
+        "status": "finished",
+        "begin_at": "2026-12-22T15:11:28Z",
+        "end_at": "2026-12-22T20:04:21Z",
+        "league": "TESFED Turkish Cup",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22656,
+        "opponents": [
+          {
+            "id": 128577,
+            "name": "BBL Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/128577/600px_bbl_esports_2022_full_lightmode.png"
+          },
+          {
+            "id": 129662,
+            "name": "Eternal Fire",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 128577,
+            "score": 2
+          },
+          {
+            "team_id": 129662,
+            "score": 3
+          }
+        ],
+        "winner_id": 129662,
+        "winner_name": "Eternal Fire",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1874464,
+        "name": "Grand Final: FUT vs EF",
+        "game": "Valorant",
+        "status": "finished",
+        "begin_at": "2026-12-27T12:02:16Z",
+        "end_at": "2026-12-27T15:09:58Z",
+        "league": "TESFED Turkish Cup",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22656,
+        "opponents": [
+          {
+            "id": 128578,
+            "name": "FUT Esports",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/128578/600px_futbolist_new_logo_2021_infobox.png"
+          },
+          {
+            "id": 129662,
+            "name": "Eternal Fire",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/129662/600px_eternal_fire_2023_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 128578,
+            "score": 3
+          },
+          {
+            "team_id": 129662,
+            "score": 0
+          }
+        ],
+        "winner_id": 128578,
+        "winner_name": "FUT Esports",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22648": [
       {
         "id": 1872181,
@@ -12319,464 +12490,6 @@
         ],
         "winner_id": 137417,
         "winner_name": "Inner Circle x Insanity",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22676": [
-      {
-        "id": 1876572,
-        "name": "TS vs CH",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-16T16:12:41Z",
-        "end_at": "2026-12-16T17:12:47Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 139124,
-            "name": "Team Synapse",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
-          },
-          {
-            "id": 139339,
-            "name": "CyberHero",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139124,
-            "score": 0
-          },
-          {
-            "team_id": 139339,
-            "score": 2
-          }
-        ],
-        "winner_id": 139339,
-        "winner_name": "CyberHero",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876581,
-        "name": "TS vs LYNX",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-16T17:46:33Z",
-        "end_at": "2026-12-16T21:53:39Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 139124,
-            "name": "Team Synapse",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
-          },
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139124,
-            "score": 1
-          },
-          {
-            "team_id": 136531,
-            "score": 2
-          }
-        ],
-        "winner_id": 136531,
-        "winner_name": "Team Lynx",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876574,
-        "name": "Z10 vs CH",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T13:06:18Z",
-        "end_at": "2026-12-17T16:31:28Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139339,
-            "name": "CyberHero",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 1
-          },
-          {
-            "team_id": 139339,
-            "score": 2
-          }
-        ],
-        "winner_id": 139339,
-        "winner_name": "CyberHero",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876575,
-        "name": "HULIGANI vs Z10",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T17:03:28Z",
-        "end_at": "2026-12-17T19:19:44Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 138842,
-            "name": "HULIGANI",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
-          },
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138842,
-            "score": 0
-          },
-          {
-            "team_id": 135854,
-            "score": 2
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876577,
-        "name": "CH vs HULIGANI",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-18T17:13:16Z",
-        "end_at": "2026-12-18T20:40:29Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 139339,
-            "name": "CyberHero",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
-          },
-          {
-            "id": 138842,
-            "name": "HULIGANI",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139339,
-            "score": 1
-          },
-          {
-            "team_id": 138842,
-            "score": 2
-          }
-        ],
-        "winner_id": 138842,
-        "winner_name": "HULIGANI",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876578,
-        "name": "LYNX vs Z10",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-18T21:02:32Z",
-        "end_at": "2026-12-19T00:15:27Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          },
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136531,
-            "score": 1
-          },
-          {
-            "team_id": 135854,
-            "score": 2
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876580,
-        "name": "LYNX vs CH",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T19:04:50Z",
-        "end_at": "2026-12-19T21:27:22Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          },
-          {
-            "id": 139339,
-            "name": "CyberHero",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136531,
-            "score": 2
-          },
-          {
-            "team_id": 139339,
-            "score": 0
-          }
-        ],
-        "winner_id": 136531,
-        "winner_name": "Team Lynx",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876573,
-        "name": "V vs LYNX",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T13:07:57Z",
-        "end_at": "2026-12-20T17:08:19Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          },
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139662,
-            "score": 1
-          },
-          {
-            "team_id": 136531,
-            "score": 2
-          }
-        ],
-        "winner_id": 136531,
-        "winner_name": "Team Lynx",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876582,
-        "name": "HULIGANI vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T17:35:26Z",
-        "end_at": "2026-12-20T21:09:34Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 138842,
-            "name": "HULIGANI",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138842,
-            "score": 1
-          },
-          {
-            "team_id": 139662,
-            "score": 2
-          }
-        ],
-        "winner_id": 139662,
-        "winner_name": "V",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876583,
-        "name": "CH vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T10:07:24Z",
-        "end_at": "2026-12-21T12:06:49Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 139339,
-            "name": "CyberHero",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139339,
-            "score": 2
-          },
-          {
-            "team_id": 139662,
-            "score": 0
-          }
-        ],
-        "winner_id": 139339,
-        "winner_name": "CyberHero",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876584,
-        "name": "LYNX vs HULIGANI",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T13:15:41Z",
-        "end_at": "2026-12-21T15:27:55Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 136531,
-            "name": "Team Lynx",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-          },
-          {
-            "id": 138842,
-            "name": "HULIGANI",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138842/800px_huligani_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 136531,
-            "score": 0
-          },
-          {
-            "team_id": 138842,
-            "score": 2
-          }
-        ],
-        "winner_id": 138842,
-        "winner_name": "HULIGANI",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1876585,
-        "name": "V vs Z10",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T19:11:04Z",
-        "end_at": "2026-12-22T21:16:12Z",
-        "league": "EPL Masters",
-        "serie": "Season 4 2026",
-        "tournament": "Group A",
-        "tournament_id": 22676,
-        "opponents": [
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          },
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139662,
-            "score": 2
-          },
-          {
-            "team_id": 135854,
-            "score": 0
-          }
-        ],
-        "winner_id": 139662,
-        "winner_name": "V",
         "winner_type": "Team",
         "forfeit": false
       }
