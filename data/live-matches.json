@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:57:06.878156+00:00",
+  "updated_at": "2026-12-27T10:33:06.910806+00:00",
   "provider": "PandaScore",
   "count": 3,
   "matches": [
@@ -103,7 +103,7 @@
       "results": [
         {
           "team_id": 128329,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 136140,
@@ -212,7 +212,7 @@
         },
         {
           "team_id": 137540,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Esports Pro Circuit ",
