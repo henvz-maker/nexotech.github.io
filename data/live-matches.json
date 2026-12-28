@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T15:06:12.496128+00:00",
+  "updated_at": "2026-12-28T15:54:36.854897+00:00",
   "provider": "PandaScore",
-  "count": 1,
+  "count": 2,
   "matches": [
     {
       "id": 1872382,
@@ -47,6 +47,124 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896215,
+      "game": "Dota 2",
+      "name": "V vs Troll Division",
+      "status": "running",
+      "begin_at": "2026-12-28T15:20:08Z",
+      "scheduled_at": "2026-12-28T15:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 10006,
+              "name": "Palantimos",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10006/pic-20170922-800x500-6370371622.png",
+              "nationality": "BY",
+              "role": "3"
+            },
+            {
+              "id": 10416,
+              "name": "Ponlo",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10416/ponlo.png",
+              "nationality": "SG",
+              "role": "4"
+            },
+            {
+              "id": 21888,
+              "name": "Mo13ei",
+              "image_url": null,
+              "nationality": "DE",
+              "role": "2"
+            },
+            {
+              "id": 37816,
+              "name": "Nande",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/37816/600px_nande_2022_monaspa.png",
+              "nationality": "GE",
+              "role": "1"
+            },
+            {
+              "id": 56181,
+              "name": "help urself",
+              "image_url": null,
+              "nationality": "PL",
+              "role": "5"
+            }
+          ]
+        },
+        {
+          "id": 139663,
+          "name": "Troll Division",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 33880,
+              "name": "Dinozavrik",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 40298,
+              "name": "Dominic",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 69142,
+              "name": "mikio`sora",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 69144,
+              "name": "smertin",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139662,
+          "score": 0
+        },
+        {
+          "team_id": 139663,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider Stage B",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
         }
       ],
       "url": null
