@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-28T22:35:54.751358+00:00",
-  "count": 31,
+  "updated_at": "2026-12-28T23:36:32.019691+00:00",
+  "count": 32,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
+      "game": "Dota 2",
+      "title": "Indonésia conquista ouro no Dota 2 do IESF WEC 2026",
+      "excerpt": "Título da fonte aponta a Indonésia como vencedora do ouro no torneio.",
+      "body": "A Indonésia conquistou o ouro na competição de Dota 2 do IESF WEC 2026, segundo o título publicado pelo games.gg. O trecho disponível não informa outros resultados.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/dota-2/guides/dota-2-iesf-wec-2026-resultados-e-ouro-da-indon%C3%A9sia/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-28T20:20:29+00:00",
+      "generated_at": "2026-12-28T23:36:32.019315+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=dota-2-iesf-wec-2026-resultados-e-ouro-da-indon%C3%A9sia&lang=pt-BR&u=tqrvg1&v=3",
+      "image_credit": "games.gg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
       "game": "CS2",
