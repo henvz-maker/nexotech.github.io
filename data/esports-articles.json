@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-28T11:45:07.573839+00:00",
-  "count": 29,
+  "updated_at": "2026-12-28T12:51:40.259671+00:00",
+  "count": 30,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
+      "game": "CS2",
+      "title": "Rush conquista a Liga Série A de CS2",
+      "excerpt": "Equipe venceu a ALKA Gaming por 2 a 0 e ficou com o título.",
+      "body": "A Rush venceu a ALKA Gaming por 2 a 0 e conquistou o título da Liga Série A de CS2.",
+      "source": "FiiBrasil",
+      "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
+      "publisher_url": "https://fiibrasil.com/mercado/rush-conquista-liga-serie-a-cs2/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-28T12:39:27+00:00",
+      "generated_at": "2026-12-28T12:51:40.259385+00:00",
+      "image_url": "https://fiibrasil.com/wp-content/uploads/2026/12/Jogador-de-CS2-no-campeonato-de-esports.jpg",
+      "image_credit": "FiiBrasil"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHBLWFRvTkg4eHBPbGhUakRHZnB2MjNGczBxWi1ETTBLcUNOZVlyRzRRSjk4RUlCSjZqdmVhRVpRV0tYMzZYdkdQUnBWZlBQVzhpMmpfQXJOT1FJRGVBUWdWN2V1STBPTXBYOU5kZjRxMzN5NmNLcWhhb3JMWVhuUXNhSV9UOVhlN3Bhc2lvdXZ3ZnV2WGp0a1RFcmZlTHhhRnpNZ3B4dWd1MkgxUHE2Q21sQ2ZGZVBrWFFZZ2k5c0xEa1dzN3c?oc=5",
       "game": "PUBG: Battlegrounds",

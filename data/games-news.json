@@ -1,8 +1,17 @@
 {
-  "updated_at": "2026-12-28T11:45:07.648564+00:00",
-  "count": 0,
-  "items": [],
-  "collection_notes": [
-    "PlayStation: HTTPError"
-  ]
+  "updated_at": "2026-12-28T12:51:40.324749+00:00",
+  "count": 1,
+  "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbHRuNjFsN1RqY2hmMnozMTZUbGRveGwtTmhwLUoxUUVEaGZtMEptWHY2dGRJUlUzbFJYZDJBVGFDNVFLbF8tLU1hM3RKWE9IcTJQakdFWGhXVHJZWU9vRUUyZ1NqV3hyUEw5M0otWVE5aGZlajNoVDE3MVcwNTdTUTNhRnNSdFZ6Wm41Uk50eGxCc0U1X0J3Qk5GTzdxSWNsaERHT0hyMllWTld1blI3VGtJaVZxS3NFaFpHRkROQUptQnVvb1dQYUVQYjBWMkFLTVJhdndRQ2FEb0NlZXFzWHptaW9sS2VpQUptU3pRWmpQVnM?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "Consoles PS5 desbloqueados agora podem rodar jogos de PS3 em disco com troféus, partidas online e renderização em 4K - Notebookcheck.info",
+      "summary": " Consoles PS5 desbloqueados agora podem rodar jogos de PS3 em disco com troféus, partidas online e renderização em 4K   Notebookcheck.info ",
+      "source": "Notebookcheck.info",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbHRuNjFsN1RqY2hmMnozMTZUbGRveGwtTmhwLUoxUUVEaGZtMEptWHY2dGRJUlUzbFJYZDJBVGFDNVFLbF8tLU1hM3RKWE9IcTJQakdFWGhXVHJZWU9vRUUyZ1NqV3hyUEw5M0otWVE5aGZlajNoVDE3MVcwNTdTUTNhRnNSdFZ6Wm41Uk50eGxCc0U1X0J3Qk5GTzdxSWNsaERHT0hyMllWTld1blI3VGtJaVZxS3NFaFpHRkROQUptQnVvb1dQYUVQYjBWMkFLTVJhdndRQ2FEb0NlZXFzWHptaW9sS2VpQUptU3pRWmpQVnM?oc=5",
+      "published_at": "2026-12-26T11:52:00+00:00"
+    }
+  ],
+  "collection_notes": []
 }
