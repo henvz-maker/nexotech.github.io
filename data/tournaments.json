@@ -1,101 +1,8 @@
 {
-  "updated_at": "2026-12-28T19:37:41.375716+00:00",
+  "updated_at": "2026-12-28T20:27:11.949466+00:00",
   "provider": "PandaScore",
-  "count": 19,
+  "count": 18,
   "tournaments": [
-    {
-      "id": 22678,
-      "name": "Playoffs",
-      "slug": "dota-2-epl-masters-4-2026-playoffs",
-      "game": "Dota 2",
-      "status": "running",
-      "begin_at": "2026-12-24T10:00:00Z",
-      "end_at": "2026-12-28T20:00:00Z",
-      "prizepool": null,
-      "tier": "c",
-      "league": "EPL Masters",
-      "serie": "Season 4 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 8,
-      "teams": [
-        {
-          "id": 1699,
-          "name": "Natus Vincere",
-          "acronym": "Na`Vi",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 1931,
-          "name": "Yellow Submarine",
-          "acronym": "YeS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 134208,
-          "name": "Kalmychata",
-          "acronym": "KALMY",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139339,
-          "name": "CyberHero",
-          "acronym": "CH",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139340,
-          "name": "LEGION",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139517,
-          "name": "Froglings",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139662,
-          "name": "V",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139671,
-          "name": "RISE",
-          "acronym": "RISE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
-          "location": "MY",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 1699,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
     {
       "id": 22716,
       "name": "Playoffs",
@@ -1430,7 +1337,7 @@
       "description": null
     }
   ],
-  "finished_count": 82,
+  "finished_count": 83,
   "finished_tournaments": [
     {
       "id": 22723,
@@ -1893,6 +1800,110 @@
         "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
       },
       "match_count": 5
+    },
+    {
+      "id": 22678,
+      "name": "Playoffs",
+      "slug": "dota-2-epl-masters-4-2026-playoffs",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-24T10:00:00Z",
+      "end_at": "2026-12-28T20:00:00Z",
+      "prizepool": null,
+      "tier": "c",
+      "league": "EPL Masters",
+      "serie": "Season 4 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 1699,
+          "name": "Natus Vincere",
+          "acronym": "Na`Vi",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "acronym": "YeS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 134208,
+          "name": "Kalmychata",
+          "acronym": "KALMY",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139339,
+          "name": "CyberHero",
+          "acronym": "CH",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png",
+          "location": "RU",
+          "players": []
+        },
+        {
+          "id": 139340,
+          "name": "LEGION",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139517,
+          "name": "Froglings",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139671,
+          "name": "RISE",
+          "acronym": "RISE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png",
+          "location": "MY",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 1699,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "runner_up": {
+        "id": 139340,
+        "name": "LEGION",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+      },
+      "champion": {
+        "id": 1699,
+        "name": "Natus Vincere",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+      },
+      "match_count": 14
     },
     {
       "id": 22712,
@@ -2602,7 +2613,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 10
+      "match_count": 0
     },
     {
       "id": 22689,
@@ -7606,6 +7617,540 @@
     }
   ],
   "tournament_matches": {
+    "22678": [
+      {
+        "id": 1876603,
+        "name": "Upper Bracket Quarterfinals 1: RISE vs V",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T10:07:51Z",
+        "end_at": "2026-12-24T12:15:45Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139671,
+            "name": "RISE",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png"
+          },
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139671,
+            "score": 2
+          },
+          {
+            "team_id": 139662,
+            "score": 0
+          }
+        ],
+        "winner_id": 139671,
+        "winner_name": "RISE",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876604,
+        "name": "Upper Bracket Quarterfinals 2: LEGION vs YeS",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T13:03:40Z",
+        "end_at": "2026-12-24T16:20:39Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139340,
+            "name": "LEGION",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+          },
+          {
+            "id": 1931,
+            "name": "Yellow Submarine",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139340,
+            "score": 2
+          },
+          {
+            "team_id": 1931,
+            "score": 1
+          }
+        ],
+        "winner_id": 139340,
+        "winner_name": "LEGION",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876605,
+        "name": "Upper Bracket Quarterfinals 3: Froglings vs KALMY",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T16:44:21Z",
+        "end_at": "2026-12-24T18:42:51Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139517,
+            "name": "Froglings",
+            "image_url": null
+          },
+          {
+            "id": 134208,
+            "name": "Kalmychata",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139517,
+            "score": 0
+          },
+          {
+            "team_id": 134208,
+            "score": 2
+          }
+        ],
+        "winner_id": 134208,
+        "winner_name": "Kalmychata",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876606,
+        "name": "Upper Bracket Quarterfinals 4: Na`Vi vs CH",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-24T19:03:48Z",
+        "end_at": "2026-12-24T20:55:57Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 1699,
+            "name": "Natus Vincere",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+          },
+          {
+            "id": 139339,
+            "name": "CyberHero",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 1699,
+            "score": 2
+          },
+          {
+            "team_id": 139339,
+            "score": 0
+          }
+        ],
+        "winner_id": 1699,
+        "winner_name": "Natus Vincere",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876607,
+        "name": "Upper Bracket Semifinals 1: RISE vs LEGION",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-25T10:06:42Z",
+        "end_at": "2026-12-25T12:41:52Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139671,
+            "name": "RISE",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png"
+          },
+          {
+            "id": 139340,
+            "name": "LEGION",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139671,
+            "score": 0
+          },
+          {
+            "team_id": 139340,
+            "score": 2
+          }
+        ],
+        "winner_id": 139340,
+        "winner_name": "LEGION",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876609,
+        "name": "Lower Bracket Round 1 Match 1: V vs YeS",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-25T13:03:12Z",
+        "end_at": "2026-12-25T14:54:03Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          },
+          {
+            "id": 1931,
+            "name": "Yellow Submarine",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139662,
+            "score": 0
+          },
+          {
+            "team_id": 1931,
+            "score": 2
+          }
+        ],
+        "winner_id": 1931,
+        "winner_name": "Yellow Submarine",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876608,
+        "name": "Upper Bracket Semifinals 2: KALMY vs Na`Vi",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-25T16:03:22Z",
+        "end_at": "2026-12-25T17:54:57Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 134208,
+            "name": "Kalmychata",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+          },
+          {
+            "id": 1699,
+            "name": "Natus Vincere",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 134208,
+            "score": 0
+          },
+          {
+            "team_id": 1699,
+            "score": 2
+          }
+        ],
+        "winner_id": 1699,
+        "winner_name": "Natus Vincere",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876610,
+        "name": "Lower Bracket Round 1 Match 2: Froglings vs CH",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-25T19:04:27Z",
+        "end_at": "2026-12-25T22:46:12Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139517,
+            "name": "Froglings",
+            "image_url": null
+          },
+          {
+            "id": 139339,
+            "name": "CyberHero",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139339/cyber_hero_2025_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139517,
+            "score": 2
+          },
+          {
+            "team_id": 139339,
+            "score": 1
+          }
+        ],
+        "winner_id": 139517,
+        "winner_name": "Froglings",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876612,
+        "name": "Lower Bracket Quarterfinals 2: RISE vs Froglings",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-26T10:00:44Z",
+        "end_at": "2026-12-26T13:38:40Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139671,
+            "name": "RISE",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png"
+          },
+          {
+            "id": 139517,
+            "name": "Froglings",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139671,
+            "score": 2
+          },
+          {
+            "team_id": 139517,
+            "score": 1
+          }
+        ],
+        "winner_id": 139671,
+        "winner_name": "RISE",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876614,
+        "name": "Upper Bracket Final: LEGION vs Na`Vi",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-26T13:57:12Z",
+        "end_at": "2026-12-26T15:48:51Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139340,
+            "name": "LEGION",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+          },
+          {
+            "id": 1699,
+            "name": "Natus Vincere",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139340,
+            "score": 0
+          },
+          {
+            "team_id": 1699,
+            "score": 2
+          }
+        ],
+        "winner_id": 1699,
+        "winner_name": "Natus Vincere",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876611,
+        "name": "Lower Bracket Quarterfinals 1: KALMY vs YeS",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-26T16:11:10Z",
+        "end_at": "2026-12-26T19:24:07Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 134208,
+            "name": "Kalmychata",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/134208/262px_kalmychata_2025_lightmode.png"
+          },
+          {
+            "id": 1931,
+            "name": "Yellow Submarine",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 134208,
+            "score": 1
+          },
+          {
+            "team_id": 1931,
+            "score": 2
+          }
+        ],
+        "winner_id": 1931,
+        "winner_name": "Yellow Submarine",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876613,
+        "name": "Lower Bracket Semifinal : YeS vs RISE",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-27T13:05:37Z",
+        "end_at": "2026-12-27T15:23:04Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 1931,
+            "name": "Yellow Submarine",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          },
+          {
+            "id": 139671,
+            "name": "RISE",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139671/rise_dota_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 1931,
+            "score": 2
+          },
+          {
+            "team_id": 139671,
+            "score": 0
+          }
+        ],
+        "winner_id": 1931,
+        "winner_name": "Yellow Submarine",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876615,
+        "name": "Lower Bracket Final : LEGION vs YeS",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-27T16:05:08Z",
+        "end_at": "2026-12-27T19:11:59Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 139340,
+            "name": "LEGION",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+          },
+          {
+            "id": 1931,
+            "name": "Yellow Submarine",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139340,
+            "score": 2
+          },
+          {
+            "team_id": 1931,
+            "score": 1
+          }
+        ],
+        "winner_id": 139340,
+        "winner_name": "LEGION",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1876616,
+        "name": "Grand Final: Na`Vi vs LEGION",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-28T16:01:29Z",
+        "end_at": "2026-12-28T19:28:42Z",
+        "league": "EPL Masters",
+        "serie": "Season 4 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22678,
+        "opponents": [
+          {
+            "id": 1699,
+            "name": "Natus Vincere",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/1699/Na_vi_logo.png"
+          },
+          {
+            "id": 139340,
+            "name": "LEGION",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139340/652px_legion_dota2_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 1699,
+            "score": 3
+          },
+          {
+            "team_id": 139340,
+            "score": 0
+          }
+        ],
+        "winner_id": 1699,
+        "winner_name": "Natus Vincere",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22709": [
       {
         "id": 1885227,
@@ -12450,388 +12995,6 @@
         ],
         "winner_id": 139664,
         "winner_name": "Legends Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22707": [
-      {
-        "id": 1885160,
-        "name": "Rostikfacekid Club vs Stariy Bog Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T10:17:40Z",
-        "end_at": "2026-12-20T13:42:30Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 138721,
-            "name": "Rostikfacekid Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
-          },
-          {
-            "id": 138727,
-            "name": "Stariy Bog Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138721,
-            "score": 2
-          },
-          {
-            "team_id": 138727,
-            "score": 1
-          }
-        ],
-        "winner_id": 138721,
-        "winner_name": "Rostikfacekid Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885161,
-        "name": "Stariy Bog Club vs Recrent Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T13:12:20Z",
-        "end_at": "2026-12-21T17:04:08Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 138727,
-            "name": "Stariy Bog Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
-          },
-          {
-            "id": 139232,
-            "name": "Recrent Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138727,
-            "score": 2
-          },
-          {
-            "team_id": 139232,
-            "score": 1
-          }
-        ],
-        "winner_id": 138727,
-        "winner_name": "Stariy Bog Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885163,
-        "name": "Stariy Bog Club vs Stray Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T20:14:34Z",
-        "end_at": "2026-12-22T22:20:38Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 138727,
-            "name": "Stariy Bog Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
-          },
-          {
-            "id": 138722,
-            "name": "Stray Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138727,
-            "score": 2
-          },
-          {
-            "team_id": 138722,
-            "score": 0
-          }
-        ],
-        "winner_id": 138727,
-        "winner_name": "Stariy Bog Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885164,
-        "name": "GPK Club vs Recrent Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T13:09:01Z",
-        "end_at": "2026-12-23T14:53:23Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 139810,
-            "name": "GPK Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
-          },
-          {
-            "id": 139232,
-            "name": "Recrent Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139810,
-            "score": 2
-          },
-          {
-            "team_id": 139232,
-            "score": 0
-          }
-        ],
-        "winner_id": 139810,
-        "winner_name": "GPK Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885162,
-        "name": "GPK Club vs Stariy Bog Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T15:59:57Z",
-        "end_at": "2026-12-23T19:06:10Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 139810,
-            "name": "GPK Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
-          },
-          {
-            "id": 138727,
-            "name": "Stariy Bog Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138727/554px_stariy_bog_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139810,
-            "score": 1
-          },
-          {
-            "team_id": 138727,
-            "score": 2
-          }
-        ],
-        "winner_id": 138727,
-        "winner_name": "Stariy Bog Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885165,
-        "name": "Recrent Club vs Rostikfacekid Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T16:08:33Z",
-        "end_at": "2026-12-23T19:28:43Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 139232,
-            "name": "Recrent Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
-          },
-          {
-            "id": 138721,
-            "name": "Rostikfacekid Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139232,
-            "score": 2
-          },
-          {
-            "team_id": 138721,
-            "score": 1
-          }
-        ],
-        "winner_id": 139232,
-        "winner_name": "Recrent Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885166,
-        "name": "Rostikfacekid Club vs Stray Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T19:54:14Z",
-        "end_at": "2026-12-23T23:30:27Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 138721,
-            "name": "Rostikfacekid Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
-          },
-          {
-            "id": 138722,
-            "name": "Stray Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138721,
-            "score": 2
-          },
-          {
-            "team_id": 138722,
-            "score": 1
-          }
-        ],
-        "winner_id": 138721,
-        "winner_name": "Rostikfacekid Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885167,
-        "name": "GPK Club vs Rostikfacekid Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T13:00:00Z",
-        "end_at": "2026-12-24T15:18:01Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 139810,
-            "name": "GPK Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
-          },
-          {
-            "id": 138721,
-            "name": "Rostikfacekid Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138721/554px_rostikfacekid_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139810,
-            "score": 2
-          },
-          {
-            "team_id": 138721,
-            "score": 0
-          }
-        ],
-        "winner_id": 139810,
-        "winner_name": "GPK Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885168,
-        "name": "GPK Club vs Stray Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T16:04:11Z",
-        "end_at": "2026-12-24T18:04:37Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 139810,
-            "name": "GPK Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139810/gpk_club_allmode.png"
-          },
-          {
-            "id": 138722,
-            "name": "Stray Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139810,
-            "score": 2
-          },
-          {
-            "team_id": 138722,
-            "score": 0
-          }
-        ],
-        "winner_id": 139810,
-        "winner_name": "GPK Club",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885169,
-        "name": "Recrent Club vs Stray Club",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T19:06:16Z",
-        "end_at": "2026-12-24T20:58:00Z",
-        "league": "Winline Star Series",
-        "serie": "Season 5 2026",
-        "tournament": "Group A",
-        "tournament_id": 22707,
-        "opponents": [
-          {
-            "id": 139232,
-            "name": "Recrent Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139232/recrent_club.png"
-          },
-          {
-            "id": 138722,
-            "name": "Stray Club",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138722/554px_stray_club_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139232,
-            "score": 0
-          },
-          {
-            "team_id": 138722,
-            "score": 2
-          }
-        ],
-        "winner_id": 138722,
-        "winner_name": "Stray Club",
         "winner_type": "Team",
         "forfeit": false
       }
