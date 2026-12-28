@@ -1,8 +1,236 @@
 {
-  "updated_at": "2026-12-28T08:12:51.565555+00:00",
+  "updated_at": "2026-12-28T09:22:59.659124+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 3,
+  "matches": [
+    {
+      "id": 1872378,
+      "game": "Dota 2",
+      "name": "Lower bracket quarterfinal 2: Legends Gaming vs GGS",
+      "status": "running",
+      "begin_at": "2026-12-28T09:05:04Z",
+      "scheduled_at": "2026-12-28T09:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "players": []
+        },
+        {
+          "id": 139808,
+          "name": "ggsel",
+          "acronym": "GGS",
+          "image_url": null,
+          "players": [
+            {
+              "id": 69563,
+              "name": "shprot",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 69564,
+              "name": "aguwa",
+              "image_url": null,
+              "nationality": "RU",
+              "role": null
+            },
+            {
+              "id": 69572,
+              "name": "papa Fezor~",
+              "image_url": null,
+              "nationality": null,
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139664,
+          "score": 0
+        },
+        {
+          "team_id": 139808,
+          "score": 0
+        }
+      ],
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/cispapa"
+        },
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1896210,
+      "game": "Dota 2",
+      "name": "P- vs ECP",
+      "status": "running",
+      "begin_at": "2026-12-28T09:09:44Z",
+      "scheduled_at": "2026-12-28T09:10:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 129222,
+          "name": "potn9ki",
+          "acronym": "P-",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png",
+          "players": []
+        },
+        {
+          "id": 139814,
+          "name": "Eclipse",
+          "acronym": "ECP",
+          "image_url": null,
+          "players": [
+            {
+              "id": 69575,
+              "name": "unknownslayer",
+              "image_url": null,
+              "nationality": "KZ",
+              "role": "1"
+            },
+            {
+              "id": 69576,
+              "name": "noragami aragotto",
+              "image_url": null,
+              "nationality": "EE",
+              "role": "3"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129222,
+          "score": 0
+        },
+        {
+          "team_id": 139814,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1885235,
+      "game": "CS2",
+      "name": "Grand Final: KOMANDA vs EAC",
+      "status": "running",
+      "begin_at": "2026-12-28T09:20:49Z",
+      "scheduled_at": "2026-12-28T09:20:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 138685,
+          "name": "Esport Academy Copenhagen",
+          "acronym": "EAC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
+          "players": [
+            {
+              "id": 41055,
+              "name": "LethJ",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 60101,
+              "name": "GA1De",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 61244,
+              "name": "ETYYY",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 64222,
+              "name": "Z1noz",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 65405,
+              "name": "Fallis",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139741,
+          "score": 0
+        },
+        {
+          "team_id": 138685,
+          "score": 0
+        }
+      ],
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/united21_en"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
