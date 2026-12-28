@@ -1,61 +1,8 @@
 {
-  "updated_at": "2026-12-28T13:04:01.656694+00:00",
+  "updated_at": "2026-12-28T14:12:46.753214+00:00",
   "provider": "PandaScore",
-  "count": 2,
+  "count": 1,
   "matches": [
-    {
-      "id": 1872376,
-      "game": "Dota 2",
-      "name": "Lower bracket quarterfinal 1: MODUS vs Mnsp",
-      "status": "running",
-      "begin_at": "2026-12-28T12:02:35Z",
-      "scheduled_at": "2026-12-28T12:00:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 138442,
-          "name": "MODUS",
-          "acronym": "MODUS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
-          "players": []
-        },
-        {
-          "id": 129880,
-          "name": "Monaspa",
-          "acronym": "Mnsp",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 138442,
-          "score": 1
-        },
-        {
-          "team_id": 129880,
-          "score": 0
-        }
-      ],
-      "league": "CIS Battle",
-      "serie": "Season 5 2026",
-      "tournament": "Playoffs",
-      "videogame": "Dota 2",
-      "streams": [
-        {
-          "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/bolt_ru"
-        },
-        {
-          "language": "ru",
-          "main": true,
-          "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
     {
       "id": 1896211,
       "game": "Dota 2",
@@ -174,7 +121,7 @@
         },
         {
           "team_id": 139124,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Esports Pro Circuit ",
