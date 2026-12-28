@@ -1,143 +1,52 @@
 {
-  "updated_at": "2026-12-28T14:12:46.753214+00:00",
+  "updated_at": "2026-12-28T15:06:12.496128+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1896211,
+      "id": 1872382,
       "game": "Dota 2",
-      "name": "TS.A vs TS",
+      "name": "Lower bracket semifinal: MODUS vs Legends Gaming",
       "status": "running",
-      "begin_at": "2026-12-28T12:13:58Z",
-      "scheduled_at": "2026-12-28T12:10:00Z",
+      "begin_at": "2026-12-28T15:02:04Z",
+      "scheduled_at": "2026-12-28T15:00:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 137540,
-          "name": "Spirit Academy",
-          "acronym": "TS.A",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png",
-          "players": [
-            {
-              "id": 9724,
-              "name": "Illidan",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/9724/800px_illidan_star_ladder_minor.png",
-              "nationality": "RU",
-              "role": "1"
-            },
-            {
-              "id": 53672,
-              "name": "Kiseki",
-              "image_url": null,
-              "nationality": "UA",
-              "role": "1"
-            },
-            {
-              "id": 55018,
-              "name": "aidar",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "4"
-            },
-            {
-              "id": 61912,
-              "name": "KAE",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "3"
-            },
-            {
-              "id": 62277,
-              "name": "kyford",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "5"
-            },
-            {
-              "id": 62278,
-              "name": "86",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "2"
-            },
-            {
-              "id": 62279,
-              "name": "SunshineRR",
-              "image_url": null,
-              "nationality": "RU",
-              "role": "3"
-            },
-            {
-              "id": 69605,
-              "name": "(savior) МОГНУЛ ВСЕХ",
-              "image_url": null,
-              "nationality": null,
-              "role": null
-            }
-          ]
+          "id": 138442,
+          "name": "MODUS",
+          "acronym": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png",
+          "players": []
         },
         {
-          "id": 139124,
-          "name": "Team Synapse",
-          "acronym": "TS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-          "players": [
-            {
-              "id": 41089,
-              "name": " emptiness死",
-              "image_url": null,
-              "nationality": "KZ",
-              "role": "3"
-            },
-            {
-              "id": 44185,
-              "name": "Mikey ",
-              "image_url": null,
-              "nationality": "IR",
-              "role": "2"
-            },
-            {
-              "id": 44811,
-              "name": "Jeezy",
-              "image_url": null,
-              "nationality": "TR",
-              "role": "4"
-            },
-            {
-              "id": 46359,
-              "name": "Stoic",
-              "image_url": null,
-              "nationality": "TR",
-              "role": "5"
-            }
-          ]
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "players": []
         }
       ],
       "results": [
         {
-          "team_id": 137540,
+          "team_id": 138442,
           "score": 0
         },
         {
-          "team_id": 139124,
-          "score": 1
+          "team_id": 139664,
+          "score": 0
         }
       ],
-      "league": "Esports Pro Circuit ",
+      "league": "CIS Battle",
       "serie": "Season 5 2026",
-      "tournament": "Decider stage A",
+      "tournament": "Playoffs",
       "videogame": "Dota 2",
       "streams": [
         {
           "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/epc_ru"
-        },
-        {
-          "language": "en",
           "main": true,
-          "url": "https://kick.com/epc_en"
+          "url": "https://www.twitch.tv/cisdota2"
         }
       ],
       "url": null
