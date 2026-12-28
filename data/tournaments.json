@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T09:31:20.181770+00:00",
+  "updated_at": "2026-12-28T10:42:00.531449+00:00",
   "provider": "PandaScore",
-  "count": 19,
+  "count": 20,
   "tournaments": [
     {
       "id": 22709,
@@ -1346,99 +1346,6 @@
       "description": null
     },
     {
-      "id": 22737,
-      "name": "Regular Season",
-      "slug": "league-of-legends-cblol-brazil-cup-2027-regular-season",
-      "game": "League of Legends",
-      "status": "upcoming",
-      "begin_at": "2027-01-22T23:00:00Z",
-      "end_at": "2027-02-19T23:00:00Z",
-      "prizepool": null,
-      "tier": "a",
-      "league": "CBLOL",
-      "serie": "Cup 2027",
-      "location": null,
-      "venue": null,
-      "team_count": 8,
-      "teams": [
-        {
-          "id": 94,
-          "name": "paiN Gaming",
-          "acronym": "PNG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 161,
-          "name": "RED Canids",
-          "acronym": "RED",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 126688,
-          "name": "FURIA Esports",
-          "acronym": "FUR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 128313,
-          "name": "LOUD",
-          "acronym": "LLL",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 132315,
-          "name": "Vivo Keyd Stars",
-          "acronym": "VKS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 133796,
-          "name": "LOS",
-          "acronym": "LOS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 136357,
-          "name": "Fluxo W7M",
-          "acronym": "FXW7",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png",
-          "location": "BR",
-          "players": []
-        },
-        {
-          "id": 136646,
-          "name": "KaBuM! Ilha das Lendas",
-          "acronym": "KBM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png",
-          "location": "BR",
-          "players": []
-        }
-      ],
-      "has_bracket": false,
-      "live_supported": true,
-      "url": null,
-      "winner_id": null,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
       "id": 22736,
       "name": "Group B",
       "slug": "league-of-legends-lcs-lock-in-2027-group-b",
@@ -1489,6 +1396,127 @@
       "winner_type": "Team",
       "image_url": "https://cdn-api.pandascore.co/images/league/image/4198/ezgif-7-4a96621112-png",
       "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4198/ezgif-7-4a96621112-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22737,
+      "name": "Regular Season",
+      "slug": "league-of-legends-cblol-brazil-cup-2027-regular-season",
+      "game": "League of Legends",
+      "status": "upcoming",
+      "begin_at": "2027-01-23T16:00:00Z",
+      "end_at": "2027-02-07T22:00:00Z",
+      "prizepool": null,
+      "tier": "a",
+      "league": "CBLOL",
+      "serie": "Cup 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 94,
+          "name": "paiN Gaming",
+          "acronym": "PNG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/94/800px_pai_n_gaming_2017_lightmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 161,
+          "name": "RED Canids",
+          "acronym": "RED",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/161/red-canids-3ci94wz2.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 126688,
+          "name": "FURIA Esports",
+          "acronym": "FUR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126688/220px_furia_uppercutlogo_square.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 128313,
+          "name": "LOUD",
+          "acronym": "LLL",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/128313/lou_dlogo_square.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 132315,
+          "name": "Keyd Stars",
+          "acronym": "VKS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132315/214px_keyd_stars_2022_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 133796,
+          "name": "LOS",
+          "acronym": "LOS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133796/1199px_los_full_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 136357,
+          "name": "Fluxo W7M",
+          "acronym": "FXW7",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136357/599px_fluxo_w7_m_dec_2025_allmode.png",
+          "location": "BR",
+          "players": []
+        },
+        {
+          "id": 136646,
+          "name": "KaBuM! Ilha das Lendas",
+          "acronym": "KBM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136646/800px_ka_bu_m__esports_2022_12_allmode.png",
+          "location": "BR",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": true,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22738,
+      "name": "Play-In",
+      "slug": "league-of-legends-cblol-brazil-cup-2027-play-in",
+      "game": "League of Legends",
+      "status": "upcoming",
+      "begin_at": "2027-02-13T16:00:00Z",
+      "end_at": "2027-02-14T19:00:00Z",
+      "prizepool": null,
+      "tier": "a",
+      "league": "CBLOL",
+      "serie": "Cup 2027",
+      "location": null,
+      "venue": null,
+      "team_count": null,
+      "teams": [],
+      "has_bracket": true,
+      "live_supported": true,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/302/CBLOL_2021_Logo.png",
       "serie_image_url": null,
       "game_image_url": null,
       "format": null,
