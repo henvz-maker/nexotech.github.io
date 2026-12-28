@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-28T18:43:44.236089+00:00",
-  "count": 30,
+  "updated_at": "2026-12-28T19:44:55.746952+00:00",
+  "count": 31,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
+      "game": "CS2",
+      "title": "games.gg anuncia ranking de FPS de pros de CS2 em LANs de 2026",
+      "excerpt": "O título da publicação indica um ranking de FPS, mas o resumo disponível não traz posições nem números.",
+      "body": "O games.gg publicou em 28 de dezembro de 2026 um conteúdo sobre um ranking de FPS de jogadores profissionais de Counter-Strike 2 em LANs de 2026. O resumo disponível não informa nomes, posições ou valores.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/counter-strike-2/guides/counter-strike-2-ranking-de-fps-dos-pros-nas-lans-de-2026/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-28T18:17:16+00:00",
+      "generated_at": "2026-12-28T19:44:55.746550+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=counter-strike-2-ranking-de-fps-dos-pros-nas-lans-de-2026&lang=pt-BR&u=tqrpkt&v=3",
+      "image_credit": "games.gg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
       "game": "CS2",

@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-28T18:43:32.585968+00:00",
-  "count": 13,
+  "updated_at": "2026-12-28T19:44:39.889958+00:00",
+  "count": 14,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
+      "game": "CS2",
+      "title": "Counter-Strike 2: ranking de FPS dos pros nas LANs de 2026 - games.gg",
+      "summary": " Counter-Strike 2: ranking de FPS dos pros nas LANs de 2026 &nbsp;&nbsp; games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
+      "published_at": "2026-12-28T18:17:16+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
       "game": "CS2",
