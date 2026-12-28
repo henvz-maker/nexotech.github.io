@@ -1,8 +1,134 @@
 {
-  "updated_at": "2026-12-28T02:36:23.910250+00:00",
+  "updated_at": "2026-12-28T03:32:51.240754+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1865899,
+      "game": "CS2",
+      "name": "Upper Bracket Semifinal 2: 5S vs MSTAR",
+      "status": "running",
+      "begin_at": "2026-12-28T03:04:53Z",
+      "scheduled_at": "2026-12-28T03:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "players": [
+            {
+              "id": 24513,
+              "name": "neuz",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 26684,
+              "name": "rate",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 26740,
+              "name": "clouden",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 39181,
+              "name": "ariucle",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 51801,
+              "name": "hoolig4n",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "players": [
+            {
+              "id": 17795,
+              "name": "buster",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17795/600px_buster___iem_cologne_2021.png",
+              "nationality": "KZ",
+              "role": null
+            },
+            {
+              "id": 17812,
+              "name": "Freeman",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17812/freeman_epl_s10.png",
+              "nationality": "HK",
+              "role": null
+            },
+            {
+              "id": 55740,
+              "name": "kenz1",
+              "image_url": null,
+              "nationality": "KG",
+              "role": null
+            },
+            {
+              "id": 67143,
+              "name": "Apraki",
+              "image_url": null,
+              "nationality": "HK",
+              "role": null
+            },
+            {
+              "id": 67145,
+              "name": "RyverS",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138284,
+          "score": 0
+        },
+        {
+          "team_id": 137763,
+          "score": 0
+        }
+      ],
+      "league": "VOID Masters",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/lamm1k"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://www.twitch.tv/Trottah"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
