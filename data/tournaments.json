@@ -1,101 +1,8 @@
 {
-  "updated_at": "2026-12-28T12:38:50.086117+00:00",
+  "updated_at": "2026-12-28T13:52:26.183546+00:00",
   "provider": "PandaScore",
-  "count": 20,
+  "count": 19,
   "tournaments": [
-    {
-      "id": 22709,
-      "name": "Playoffs",
-      "slug": "cs-go-united21-60-2026-playoffs",
-      "game": "CS2",
-      "status": "running",
-      "begin_at": "2026-12-21T09:00:00Z",
-      "end_at": "2026-12-28T13:00:00Z",
-      "prizepool": "10000 United States Dollar",
-      "tier": "d",
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 8,
-      "teams": [
-        {
-          "id": 131552,
-          "name": "The Chosen Few",
-          "acronym": "TCF",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/131552/571px_the_chosen_few_lightmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 137951,
-          "name": "Invicta",
-          "acronym": "Invicta",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 137953,
-          "name": "Fortress",
-          "acronym": "FOR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 138281,
-          "name": "Passion Academy",
-          "acronym": "PSN.A",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 138685,
-          "name": "Esport Academy Copenhagen",
-          "acronym": "EAC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 139500,
-          "name": "Bad Beavers",
-          "acronym": "BBV",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 139739,
-          "name": "VOIT",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139741,
-          "name": "KOMANDA",
-          "acronym": null,
-          "image_url": null,
-          "location": "NO",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 139741,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
     {
       "id": 22678,
       "name": "Playoffs",
@@ -2400,6 +2307,110 @@
       "match_count": 0
     },
     {
+      "id": 22709,
+      "name": "Playoffs",
+      "slug": "cs-go-united21-60-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-21T09:00:00Z",
+      "end_at": "2026-12-28T13:00:00Z",
+      "prizepool": "10000 United States Dollar",
+      "tier": "d",
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 8,
+      "teams": [
+        {
+          "id": 131552,
+          "name": "The Chosen Few",
+          "acronym": "TCF",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/131552/571px_the_chosen_few_lightmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 137951,
+          "name": "Invicta",
+          "acronym": "Invicta",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "acronym": "PSN.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 138685,
+          "name": "Esport Academy Copenhagen",
+          "acronym": "EAC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "acronym": "BBV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139739,
+          "name": "VOIT",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "NO",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 139741,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "runner_up": {
+        "id": 138685,
+        "name": "Esport Academy Copenhagen",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
+      },
+      "champion": {
+        "id": 139741,
+        "name": "KOMANDA",
+        "image_url": null
+      },
+      "match_count": 13
+    },
+    {
       "id": 22686,
       "name": "Playoffs",
       "slug": "valorant-sen-city-classic-2026-playoffs",
@@ -2739,7 +2750,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 9
+      "match_count": 0
     },
     {
       "id": 22703,
@@ -7592,71 +7603,505 @@
       "format": null,
       "description": null,
       "match_count": 0
-    },
-    {
-      "id": 22634,
-      "name": "Group A",
-      "slug": "cs-go-united21-60-2026-group-a",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-11T14:00:00Z",
-      "end_at": "2026-12-19T12:00:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 138685,
-          "name": "Esport Academy Copenhagen",
-          "acronym": "EAC",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 139314,
-          "name": "TheChampionGG",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png",
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 139500,
-          "name": "Bad Beavers",
-          "acronym": "BBV",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 139736,
-          "name": "NEXT",
-          "acronym": "NXT",
-          "image_url": null,
-          "location": "SE",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 139500,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
     }
   ],
   "tournament_matches": {
+    "22709": [
+      {
+        "id": 1885227,
+        "name": "Upper Bracket Round 1 match 1: BBV vs TCF",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-21T09:15:16Z",
+        "end_at": "2026-12-21T12:19:30Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139500,
+            "name": "Bad Beavers",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png"
+          },
+          {
+            "id": 131552,
+            "name": "The Chosen Few",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/131552/571px_the_chosen_few_lightmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139500,
+            "score": 2
+          },
+          {
+            "team_id": 131552,
+            "score": 1
+          }
+        ],
+        "winner_id": 139500,
+        "winner_name": "Bad Beavers",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885228,
+        "name": "Upper Bracket Round 1 match 2: FOR vs KOMANDA",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-21T12:32:19Z",
+        "end_at": "2026-12-21T14:05:48Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 137953,
+            "name": "Fortress",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+          },
+          {
+            "id": 139741,
+            "name": "KOMANDA",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137953,
+            "score": 0
+          },
+          {
+            "team_id": 139741,
+            "score": 2
+          }
+        ],
+        "winner_id": 139741,
+        "winner_name": "KOMANDA",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885229,
+        "name": "Upper Bracket Round 1 match 3: VOIT vs PSN.A",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-22T09:07:44Z",
+        "end_at": "2026-12-22T10:52:21Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139739,
+            "name": "VOIT",
+            "image_url": null
+          },
+          {
+            "id": 138281,
+            "name": "Passion Academy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139739,
+            "score": 0
+          },
+          {
+            "team_id": 138281,
+            "score": 2
+          }
+        ],
+        "winner_id": 138281,
+        "winner_name": "Passion Academy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885230,
+        "name": "Upper Bracket Round 1 match 4: Invicta vs EAC",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-22T11:42:47Z",
+        "end_at": "2026-12-22T13:19:47Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 137951,
+            "name": "Invicta",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png"
+          },
+          {
+            "id": 138685,
+            "name": "Esport Academy Copenhagen",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137951,
+            "score": 0
+          },
+          {
+            "team_id": 138685,
+            "score": 2
+          }
+        ],
+        "winner_id": 138685,
+        "winner_name": "Esport Academy Copenhagen",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885240,
+        "name": "Lower Bracket Round 1 Match 1: TCF vs FOR",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-23T09:09:34Z",
+        "end_at": "2026-12-23T11:57:32Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 131552,
+            "name": "The Chosen Few",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/131552/571px_the_chosen_few_lightmode.png"
+          },
+          {
+            "id": 137953,
+            "name": "Fortress",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 131552,
+            "score": 1
+          },
+          {
+            "team_id": 137953,
+            "score": 2
+          }
+        ],
+        "winner_id": 137953,
+        "winner_name": "Fortress",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885241,
+        "name": "Lower Bracket Round 1 Match 2: VOIT vs Invicta",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-23T12:27:57Z",
+        "end_at": "2026-12-23T15:03:15Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139739,
+            "name": "VOIT",
+            "image_url": null
+          },
+          {
+            "id": 137951,
+            "name": "Invicta",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139739,
+            "score": 1
+          },
+          {
+            "team_id": 137951,
+            "score": 2
+          }
+        ],
+        "winner_id": 137951,
+        "winner_name": "Invicta",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885232,
+        "name": "Upper Bracket Semifinal 2: PSN.A vs EAC",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-23T15:13:05Z",
+        "end_at": "2026-12-23T16:39:27Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 138281,
+            "name": "Passion Academy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png"
+          },
+          {
+            "id": 138685,
+            "name": "Esport Academy Copenhagen",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138281,
+            "score": 0
+          },
+          {
+            "team_id": 138685,
+            "score": 2
+          }
+        ],
+        "winner_id": 138685,
+        "winner_name": "Esport Academy Copenhagen",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885231,
+        "name": "Upper Bracket Semifinal 1: BBV vs KOMANDA",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-24T09:03:05Z",
+        "end_at": "2026-12-24T12:06:52Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139500,
+            "name": "Bad Beavers",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png"
+          },
+          {
+            "id": 139741,
+            "name": "KOMANDA",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139500,
+            "score": 1
+          },
+          {
+            "team_id": 139741,
+            "score": 2
+          }
+        ],
+        "winner_id": 139741,
+        "winner_name": "KOMANDA",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885238,
+        "name": "Lower Bracket Quarterfinal 1: PSN.A vs FOR",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T09:12:56Z",
+        "end_at": "2026-12-25T10:28:56Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 138281,
+            "name": "Passion Academy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png"
+          },
+          {
+            "id": 137953,
+            "name": "Fortress",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138281,
+            "score": 0
+          },
+          {
+            "team_id": 137953,
+            "score": 2
+          }
+        ],
+        "winner_id": 137953,
+        "winner_name": "Fortress",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885239,
+        "name": "Lower Bracket Quarterfinal 2: BBV vs Invicta",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-25T11:43:10Z",
+        "end_at": "2026-12-25T13:49:55Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139500,
+            "name": "Bad Beavers",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png"
+          },
+          {
+            "id": 137951,
+            "name": "Invicta",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139500,
+            "score": 0
+          },
+          {
+            "team_id": 137951,
+            "score": 2
+          }
+        ],
+        "winner_id": 137951,
+        "winner_name": "Invicta",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885233,
+        "name": "Upper Bracket Final: KOMANDA vs EAC",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T09:15:02Z",
+        "end_at": "2026-12-26T10:47:11Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139741,
+            "name": "KOMANDA",
+            "image_url": null
+          },
+          {
+            "id": 138685,
+            "name": "Esport Academy Copenhagen",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139741,
+            "score": 2
+          },
+          {
+            "team_id": 138685,
+            "score": 0
+          }
+        ],
+        "winner_id": 139741,
+        "winner_name": "KOMANDA",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885237,
+        "name": "Lower Bracket Semifinal: FOR vs Invicta",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-26T11:38:16Z",
+        "end_at": "2026-12-26T13:47:52Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 137953,
+            "name": "Fortress",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png"
+          },
+          {
+            "id": 137951,
+            "name": "Invicta",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137953,
+            "score": 1
+          },
+          {
+            "team_id": 137951,
+            "score": 2
+          }
+        ],
+        "winner_id": 137951,
+        "winner_name": "Invicta",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1885235,
+        "name": "Grand Final: KOMANDA vs EAC",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-28T09:20:49Z",
+        "end_at": "2026-12-28T11:42:58Z",
+        "league": "United21",
+        "serie": "Season 60 2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22709,
+        "opponents": [
+          {
+            "id": 139741,
+            "name": "KOMANDA",
+            "image_url": null
+          },
+          {
+            "id": 138685,
+            "name": "Esport Academy Copenhagen",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139741,
+            "score": 2
+          },
+          {
+            "team_id": 138685,
+            "score": 1
+          }
+        ],
+        "winner_id": 139741,
+        "winner_name": "KOMANDA",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22692": [
       {
         "id": 1882376,
@@ -12387,350 +12832,6 @@
         ],
         "winner_id": 138722,
         "winner_name": "Stray Club",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22704": [
-      {
-        "id": 1885044,
-        "name": "Troll Division vs P-",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T09:05:08Z",
-        "end_at": "2026-12-20T12:39:38Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          },
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139663,
-            "score": 2
-          },
-          {
-            "team_id": 129222,
-            "score": 1
-          }
-        ],
-        "winner_id": 139663,
-        "winner_name": "Troll Division",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885046,
-        "name": "Z10 vs ECP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T12:06:59Z",
-        "end_at": "2026-12-21T13:58:41Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 139814,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885047,
-        "name": "Troll Division vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T15:19:28Z",
-        "end_at": "2026-12-21T18:38:05Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139663,
-            "score": 1
-          },
-          {
-            "team_id": 139662,
-            "score": 2
-          }
-        ],
-        "winner_id": 139662,
-        "winner_name": "V",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885048,
-        "name": "ECP vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T12:12:58Z",
-        "end_at": "2026-12-22T15:45:51Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139814,
-            "score": 1
-          },
-          {
-            "team_id": 139662,
-            "score": 2
-          }
-        ],
-        "winner_id": 139662,
-        "winner_name": "V",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885049,
-        "name": "P- vs V",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T16:02:49Z",
-        "end_at": "2026-12-22T18:49:29Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          },
-          {
-            "id": 139662,
-            "name": "V",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 129222,
-            "score": 2
-          },
-          {
-            "team_id": 139662,
-            "score": 1
-          }
-        ],
-        "winner_id": 129222,
-        "winner_name": "potn9ki",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885050,
-        "name": "Z10 vs Troll Division",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T09:12:23Z",
-        "end_at": "2026-12-23T10:43:24Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 139663,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885051,
-        "name": "ECP vs P-",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T15:04:26Z",
-        "end_at": "2026-12-23T18:13:33Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          },
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139814,
-            "score": 1
-          },
-          {
-            "team_id": 129222,
-            "score": 2
-          }
-        ],
-        "winner_id": 129222,
-        "winner_name": "potn9ki",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885052,
-        "name": "Z10 vs P-",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T09:32:35Z",
-        "end_at": "2026-12-24T12:03:19Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 129222,
-            "name": "potn9ki",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 129222,
-            "score": 1
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1885053,
-        "name": "ECP vs Troll Division",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T18:09:01Z",
-        "end_at": "2026-12-24T20:34:31Z",
-        "league": "Esports Pro Circuit ",
-        "serie": "Season 5 2026",
-        "tournament": "Seed Stage Group B",
-        "tournament_id": 22704,
-        "opponents": [
-          {
-            "id": 139814,
-            "name": "Eclipse",
-            "image_url": null
-          },
-          {
-            "id": 139663,
-            "name": "Troll Division",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139814,
-            "score": 2
-          },
-          {
-            "team_id": 139663,
-            "score": 0
-          }
-        ],
-        "winner_id": 139814,
-        "winner_name": "Eclipse",
         "winner_type": "Team",
         "forfeit": false
       }
