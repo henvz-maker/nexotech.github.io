@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:36:21.600032+00:00",
+  "updated_at": "2026-12-28T12:38:50.086117+00:00",
   "provider": "PandaScore",
   "count": 20,
   "tournaments": [
@@ -87,7 +87,7 @@
       "has_bracket": true,
       "live_supported": false,
       "url": null,
-      "winner_id": null,
+      "winner_id": 139741,
       "winner_type": "Team",
       "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
       "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
