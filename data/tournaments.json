@@ -1,8 +1,252 @@
 {
-  "updated_at": "2026-12-29T09:40:57.478725+00:00",
+  "updated_at": "2026-12-29T10:40:10.494164+00:00",
   "provider": "PandaScore",
-  "count": 18,
+  "count": 23,
   "tournaments": [
+    {
+      "id": 22745,
+      "name": "Group D",
+      "slug": "cs-go-european-pro-league-regular-8-2026-group-d",
+      "game": "CS2",
+      "status": "running",
+      "begin_at": "2026-12-24T09:00:00Z",
+      "end_at": "2027-01-17T22:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "acronym": "PSN.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 138685,
+          "name": "Esport Academy Copenhagen",
+          "acronym": "EAC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139218,
+          "name": "OldMix",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139843,
+          "name": "South Park",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22744,
+      "name": "Group C",
+      "slug": "cs-go-european-pro-league-regular-8-2026-group-c",
+      "game": "CS2",
+      "status": "running",
+      "begin_at": "2026-12-24T09:00:00Z",
+      "end_at": "2027-01-17T22:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 139314,
+          "name": "TheChampionGG",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "acronym": "BBV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139738,
+          "name": "BALU TEAM",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139847,
+          "name": "Mix5",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22743,
+      "name": "Group B",
+      "slug": "cs-go-european-pro-league-regular-8-2026-group-b",
+      "game": "CS2",
+      "status": "running",
+      "begin_at": "2026-12-24T09:00:00Z",
+      "end_at": "2027-01-17T22:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126491,
+          "name": "NAVI Junior",
+          "acronym": "NAVI.J",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 137951,
+          "name": "Invicta",
+          "acronym": "Invicta",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137951/420px_invicta_cs2_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "NO",
+          "players": []
+        },
+        {
+          "id": 139846,
+          "name": "G300",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22742,
+      "name": "Group A",
+      "slug": "cs-go-european-pro-league-regular-8-2026-group-a",
+      "game": "CS2",
+      "status": "running",
+      "begin_at": "2026-12-24T09:00:00Z",
+      "end_at": "2027-01-17T22:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138660,
+          "name": "WRAITH PCIFIC",
+          "acronym": "PCIFIC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 138678,
+          "name": "Prestige Academy",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138678/get_team_logos.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139249,
+          "name": "WIMOK",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/4854/799px-european_pro_league_2023_lightmode-png",
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
     {
       "id": 22716,
       "name": "Playoffs",
@@ -306,6 +550,155 @@
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
+      "id": 22741,
+      "name": "Playoffs",
+      "slug": "cs-go-united21-christmas-cup-2-2026-playoffs",
+      "game": "CS2",
+      "status": "running",
+      "begin_at": "2026-12-29T09:00:00Z",
+      "end_at": "2027-01-05T22:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "United21",
+      "serie": "Christmas Cup season 2 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 15,
+      "teams": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "acronym": "PSN.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 138660,
+          "name": "WRAITH PCIFIC",
+          "acronym": "PCIFIC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 138678,
+          "name": "Prestige Academy",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138678/get_team_logos.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138685,
+          "name": "Esport Academy Copenhagen",
+          "acronym": "EAC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 139218,
+          "name": "OldMix",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139249,
+          "name": "WIMOK",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139314,
+          "name": "TheChampionGG",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "acronym": "BBV",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png",
+          "location": "TR",
+          "players": []
+        },
+        {
+          "id": 139736,
+          "name": "NEXT",
+          "acronym": "NXT",
+          "image_url": null,
+          "location": "SE",
+          "players": []
+        },
+        {
+          "id": 139738,
+          "name": "BALU TEAM",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139741,
+          "name": "KOMANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "NO",
+          "players": []
+        },
+        {
+          "id": 139843,
+          "name": "South Park",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139844,
+          "name": "TOOBISIE",
+          "acronym": null,
+          "image_url": null,
+          "location": "PL",
+          "players": []
+        },
+        {
+          "id": 139845,
+          "name": "HDC LAB",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
       "serie_image_url": null,
       "game_image_url": null,
       "format": null,

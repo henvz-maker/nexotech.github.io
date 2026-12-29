@@ -1,8 +1,160 @@
 {
-  "updated_at": "2026-12-29T09:40:57.478725+00:00",
+  "updated_at": "2026-12-29T10:40:10.494164+00:00",
   "provider": "PandaScore",
-  "count": 146,
+  "count": 150,
   "matches": [
+    {
+      "id": 1903156,
+      "name": "South Park vs PSN.A",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-27T09:00:00Z",
+      "end_at": null,
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "tournament": "Group D",
+      "tournament_id": 22745,
+      "opponents": [
+        {
+          "id": 139843,
+          "name": "South Park",
+          "image_url": null
+        },
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139843,
+          "score": 2
+        },
+        {
+          "team_id": 138281,
+          "score": 1
+        }
+      ],
+      "winner_id": 139843,
+      "winner_name": "South Park",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1903152,
+      "name": "Mix5 vs BALU TEAM",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-26T09:00:00Z",
+      "end_at": null,
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "tournament": "Group C",
+      "tournament_id": 22744,
+      "opponents": [
+        {
+          "id": 139847,
+          "name": "Mix5",
+          "image_url": null
+        },
+        {
+          "id": 139738,
+          "name": "BALU TEAM",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139847,
+          "score": 0
+        },
+        {
+          "team_id": 139738,
+          "score": 2
+        }
+      ],
+      "winner_id": 139738,
+      "winner_name": "BALU TEAM",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1903151,
+      "name": "TheChampionGG vs BBV",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-26T11:30:00Z",
+      "end_at": null,
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "tournament": "Group C",
+      "tournament_id": 22744,
+      "opponents": [
+        {
+          "id": 139314,
+          "name": "TheChampionGG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png"
+        },
+        {
+          "id": 139500,
+          "name": "Bad Beavers",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139500/900px_bad_beavers_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139314,
+          "score": 0
+        },
+        {
+          "team_id": 139500,
+          "score": 2
+        }
+      ],
+      "winner_id": 139500,
+      "winner_name": "Bad Beavers",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1903137,
+      "name": "WIMOK vs Prestige Academy",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-24T09:00:00Z",
+      "end_at": null,
+      "league": "European Pro League",
+      "serie": "Regular season 8 2026",
+      "tournament": "Group A",
+      "tournament_id": 22742,
+      "opponents": [
+        {
+          "id": 139249,
+          "name": "WIMOK",
+          "image_url": null
+        },
+        {
+          "id": 138678,
+          "name": "Prestige Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138678/get_team_logos.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139249,
+          "score": 2
+        },
+        {
+          "team_id": 138678,
+          "score": 0
+        }
+      ],
+      "winner_id": 139249,
+      "winner_name": "WIMOK",
+      "winner_type": "Team",
+      "forfeit": false
+    },
     {
       "id": 1868368,
       "name": "TheChampionGG vs BBV",
