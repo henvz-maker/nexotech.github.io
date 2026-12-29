@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T13:42:44.281186+00:00",
+  "updated_at": "2026-12-29T14:30:34.222360+00:00",
   "provider": "PandaScore",
-  "count": 1,
+  "count": 2,
   "matches": [
     {
       "id": 1872383,
@@ -67,7 +67,7 @@
       "results": [
         {
           "team_id": 135854,
-          "score": 0
+          "score": 1
         },
         {
           "team_id": 139664,
@@ -88,6 +88,90 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1903120,
+      "game": "CS2",
+      "name": "Round 1 match 3: NXT vs EAC",
+      "status": "running",
+      "begin_at": "2026-12-29T14:10:48Z",
+      "scheduled_at": "2026-12-29T14:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139736,
+          "name": "NEXT",
+          "acronym": "NXT",
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 138685,
+          "name": "Esport Academy Copenhagen",
+          "acronym": "EAC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138685/esport_academy_copenhagen_allmode.png",
+          "players": [
+            {
+              "id": 41055,
+              "name": "LethJ",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 60101,
+              "name": "GA1De",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 61244,
+              "name": "ETYYY",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 64222,
+              "name": "Z1noz",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 65405,
+              "name": "Fallis",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139736,
+          "score": 0
+        },
+        {
+          "team_id": 138685,
+          "score": 1
+        }
+      ],
+      "league": "United21",
+      "serie": "Christmas Cup season 2 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/united21_en"
         }
       ],
       "url": null
