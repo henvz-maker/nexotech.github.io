@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T17:14:12.853612+00:00",
+  "updated_at": "2026-12-29T17:59:41.486954+00:00",
   "provider": "PandaScore",
-  "count": 2,
+  "count": 1,
   "matches": [
     {
       "id": 1872384,
@@ -98,90 +98,6 @@
           "language": "ru",
           "main": true,
           "url": "https://www.twitch.tv/cisdota2"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1903122,
-      "game": "CS2",
-      "name": "Round 1 match 4: KOMANDA vs FOR",
-      "status": "running",
-      "begin_at": "2026-12-29T16:33:17Z",
-      "scheduled_at": "2026-12-29T16:30:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 139741,
-          "name": "KOMANDA",
-          "acronym": null,
-          "image_url": null,
-          "players": []
-        },
-        {
-          "id": 137953,
-          "name": "Fortress",
-          "acronym": "FOR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
-          "players": [
-            {
-              "id": 63667,
-              "name": "BqreBedre",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63697,
-              "name": "GrEnNiE",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63698,
-              "name": "K1ngShield",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63699,
-              "name": "Brand",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 63700,
-              "name": "As_K",
-              "image_url": null,
-              "nationality": "DK",
-              "role": null
-            }
-          ]
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139741,
-          "score": 1
-        },
-        {
-          "team_id": 137953,
-          "score": 0
-        }
-      ],
-      "league": "United21",
-      "serie": "Christmas Cup season 2 2026",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://kick.com/united21_en"
         }
       ],
       "url": null
