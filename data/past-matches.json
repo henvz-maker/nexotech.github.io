@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T06:46:23.529375+00:00",
+  "updated_at": "2026-12-29T07:59:50.593398+00:00",
   "provider": "PandaScore",
-  "count": 144,
+  "count": 146,
   "matches": [
     {
       "id": 1868368,
@@ -646,6 +646,234 @@
       ],
       "winner_id": 1699,
       "winner_name": "Natus Vincere",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1896203,
+      "name": "TS.A vs ECP",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T09:21:41Z",
+      "end_at": "2026-12-26T11:44:52Z",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "tournament_id": 22721,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "id": 139814,
+          "name": "Eclipse",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 2
+        },
+        {
+          "team_id": 139814,
+          "score": 0
+        }
+      ],
+      "winner_id": 137540,
+      "winner_name": "Spirit Academy",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1896204,
+      "name": "ECP vs TS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T12:25:37Z",
+      "end_at": "2026-12-26T14:27:45Z",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "tournament_id": 22721,
+      "opponents": [
+        {
+          "id": 139814,
+          "name": "Eclipse",
+          "image_url": null
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139814,
+          "score": 0
+        },
+        {
+          "team_id": 139124,
+          "score": 2
+        }
+      ],
+      "winner_id": 139124,
+      "winner_name": "Team Synapse",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1896205,
+      "name": "P- vs TS.A",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T09:06:25Z",
+      "end_at": "2026-12-27T10:55:59Z",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "tournament_id": 22721,
+      "opponents": [
+        {
+          "id": 129222,
+          "name": "potn9ki",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        },
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129222,
+          "score": 0
+        },
+        {
+          "team_id": 137540,
+          "score": 2
+        }
+      ],
+      "winner_id": 137540,
+      "winner_name": "Spirit Academy",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1896207,
+      "name": "P- vs TS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T12:18:21Z",
+      "end_at": "2026-12-27T14:02:29Z",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "tournament_id": 22721,
+      "opponents": [
+        {
+          "id": 129222,
+          "name": "potn9ki",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129222,
+          "score": 0
+        },
+        {
+          "team_id": 139124,
+          "score": 2
+        }
+      ],
+      "winner_id": 139124,
+      "winner_name": "Team Synapse",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1896210,
+      "name": "P- vs ECP",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-28T09:09:44Z",
+      "end_at": "2026-12-28T11:12:58Z",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "tournament_id": 22721,
+      "opponents": [
+        {
+          "id": 129222,
+          "name": "potn9ki",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129222/potn9ki_lightmode.png"
+        },
+        {
+          "id": 139814,
+          "name": "Eclipse",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129222,
+          "score": 2
+        },
+        {
+          "team_id": 139814,
+          "score": 0
+        }
+      ],
+      "winner_id": 129222,
+      "winner_name": "potn9ki",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1896211,
+      "name": "TS.A vs TS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-28T12:13:58Z",
+      "end_at": "2026-12-28T15:03:40Z",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider stage A",
+      "tournament_id": 22721,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "id": 139124,
+          "name": "Team Synapse",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 0
+        },
+        {
+          "team_id": 139124,
+          "score": 2
+        }
+      ],
+      "winner_id": 139124,
+      "winner_name": "Team Synapse",
       "winner_type": "Team",
       "forfeit": false
     },
@@ -5320,158 +5548,6 @@
       ],
       "winner_id": 135854,
       "winner_name": "Zero Tenacity",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885033,
-      "name": "TS.A vs Pandilo Brothers",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-22T18:49:05Z",
-      "end_at": "2026-12-22T20:51:22Z",
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "tournament": "Seed Stage Group A",
-      "tournament_id": 22703,
-      "opponents": [
-        {
-          "id": 137540,
-          "name": "Spirit Academy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-        },
-        {
-          "id": 139809,
-          "name": "Pandilo Brothers",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137540,
-          "score": 2
-        },
-        {
-          "team_id": 139809,
-          "score": 0
-        }
-      ],
-      "winner_id": 137540,
-      "winner_name": "Spirit Academy",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885040,
-      "name": "LYNX vs Legends Gaming",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-23T12:13:32Z",
-      "end_at": "2026-12-23T14:32:30Z",
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "tournament": "Seed Stage Group A",
-      "tournament_id": 22703,
-      "opponents": [
-        {
-          "id": 136531,
-          "name": "Team Lynx",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-        },
-        {
-          "id": 139664,
-          "name": "Legends Gaming",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136531,
-          "score": 2
-        },
-        {
-          "team_id": 139664,
-          "score": 0
-        }
-      ],
-      "winner_id": 136531,
-      "winner_name": "Team Lynx",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885035,
-      "name": "LYNX vs TS.A",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-24T12:20:27Z",
-      "end_at": "2026-12-24T15:25:55Z",
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "tournament": "Seed Stage Group A",
-      "tournament_id": 22703,
-      "opponents": [
-        {
-          "id": 136531,
-          "name": "Team Lynx",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136531/109px_team_lynx_lightmode.png"
-        },
-        {
-          "id": 137540,
-          "name": "Spirit Academy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136531,
-          "score": 1
-        },
-        {
-          "team_id": 137540,
-          "score": 2
-        }
-      ],
-      "winner_id": 137540,
-      "winner_name": "Spirit Academy",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1885037,
-      "name": "TS.A vs Legends Gaming",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-25T12:12:49Z",
-      "end_at": "2026-12-25T14:58:16Z",
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "tournament": "Seed Stage Group A",
-      "tournament_id": 22703,
-      "opponents": [
-        {
-          "id": 137540,
-          "name": "Spirit Academy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-        },
-        {
-          "id": 139664,
-          "name": "Legends Gaming",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137540,
-          "score": 0
-        },
-        {
-          "team_id": 139664,
-          "score": 2
-        }
-      ],
-      "winner_id": 139664,
-      "winner_name": "Legends Gaming",
       "winner_type": "Team",
       "forfeit": false
     }
