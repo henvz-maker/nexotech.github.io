@@ -1,8 +1,91 @@
 {
-  "updated_at": "2026-12-29T08:15:29.388043+00:00",
+  "updated_at": "2026-12-29T09:14:52.451236+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1896217,
+      "game": "Dota 2",
+      "name": "Legends Gaming vs Troll Division",
+      "status": "running",
+      "begin_at": "2026-12-29T09:11:29Z",
+      "scheduled_at": "2026-12-29T09:10:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "players": []
+        },
+        {
+          "id": 139663,
+          "name": "Troll Division",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 33880,
+              "name": "Dinozavrik",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "1"
+            },
+            {
+              "id": 40298,
+              "name": "Dominic",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "3"
+            },
+            {
+              "id": 69142,
+              "name": "mikio`sora",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 69144,
+              "name": "smertin",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "5"
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139664,
+          "score": 0
+        },
+        {
+          "team_id": 139663,
+          "score": 0
+        }
+      ],
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "tournament": "Decider Stage B",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/epc_ru"
+        },
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/epc_en"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
