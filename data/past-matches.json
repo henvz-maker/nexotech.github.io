@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T21:28:21.997844+00:00",
+  "updated_at": "2026-12-29T22:04:54.279364+00:00",
   "provider": "PandaScore",
-  "count": 107,
+  "count": 108,
   "matches": [
     {
       "id": 1903137,
@@ -646,6 +646,44 @@
       ],
       "winner_id": 135854,
       "winner_name": "Zero Tenacity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872384,
+      "name": "Grand final: YeS vs Z10",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-29T16:02:00Z",
+      "end_at": "2026-12-29T22:04:50Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 3
+        },
+        {
+          "team_id": 135854,
+          "score": 2
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
       "winner_type": "Team",
       "forfeit": false
     },
