@@ -1,17 +1,8 @@
 {
-  "updated_at": "2026-12-29T09:23:58.844320+00:00",
-  "count": 1,
-  "items": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaVl0SGxUUFZrQXJVNW9rZXZEV3RpckxQR3daekFWQjE5QnpmcXR6MEVCeVpSWVdLdTEzQTF2NzFiUmppY0pReFNoM0M3a3pMSVBfWkFCRjVaajdrb0RyZFM3M0gxdDlrVzRFX2NrdHI5U0I3QmdiSURWeUtRbWMxakJSSTQxZ3k2OU13eWc0bG12RVRYVkstQmRWeXlLNUVEU3RlN2ttN3VDcE5nalVTY0VGVVBTTlhoLXE0TzE3eGlYZUxOeC1IWUcxOHNkaDdqd2ZSSFNUaHY1UGxSbEFj?oc=5",
-      "platform": "PlayStation",
-      "game": "PlayStation",
-      "title": "Jailbreak do PS5 chega ao firmware mais recente da Sony, o 14.42, com suporte completo no nexHEN v1.50 - Notebookcheck.info",
-      "summary": " Jailbreak do PS5 chega ao firmware mais recente da Sony, o 14.42, com suporte completo no nexHEN v1.50   Notebookcheck.info ",
-      "source": "Notebookcheck.info",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaVl0SGxUUFZrQXJVNW9rZXZEV3RpckxQR3daekFWQjE5QnpmcXR6MEVCeVpSWVdLdTEzQTF2NzFiUmppY0pReFNoM0M3a3pMSVBfWkFCRjVaajdrb0RyZFM3M0gxdDlrVzRFX2NrdHI5U0I3QmdiSURWeUtRbWMxakJSSTQxZ3k2OU13eWc0bG12RVRYVkstQmRWeXlLNUVEU3RlN2ttN3VDcE5nalVTY0VGVVBTTlhoLXE0TzE3eGlYZUxOeC1IWUcxOHNkaDdqd2ZSSFNUaHY1UGxSbEFj?oc=5",
-      "published_at": "2026-12-28T23:16:00+00:00"
-    }
-  ],
-  "collection_notes": []
+  "updated_at": "2026-12-29T10:22:14.776253+00:00",
+  "count": 0,
+  "items": [],
+  "collection_notes": [
+    "PlayStation: HTTPError"
+  ]
 }
