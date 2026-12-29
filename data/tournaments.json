@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T16:37:22.321543+00:00",
+  "updated_at": "2026-12-29T17:33:32.827369+00:00",
   "provider": "PandaScore",
-  "count": 24,
+  "count": 23,
   "tournaments": [
     {
       "id": 22745,
@@ -422,67 +422,6 @@
         }
       ],
       "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": null,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
-      "id": 22722,
-      "name": "Decider Stage B",
-      "slug": "dota-2-esports-pro-circuit-5-2026-decider-stage-b",
-      "game": "Dota 2",
-      "status": "running",
-      "begin_at": "2026-12-26T12:00:00Z",
-      "end_at": "2026-12-29T17:00:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 5 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 139662,
-          "name": "V",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139663,
-          "name": "Troll Division",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139664,
-          "name": "Legends Gaming",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139809,
-          "name": "Pandilo Brothers",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": false,
       "live_supported": false,
       "url": null,
       "winner_id": null,
@@ -1865,6 +1804,68 @@
   ],
   "finished_count": 84,
   "finished_tournaments": [
+    {
+      "id": 22722,
+      "name": "Decider Stage B",
+      "slug": "dota-2-esports-pro-circuit-5-2026-decider-stage-b",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T12:00:00Z",
+      "end_at": "2026-12-29T17:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "Esports Pro Circuit ",
+      "serie": "Season 5 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 139662,
+          "name": "V",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139663,
+          "name": "Troll Division",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139809,
+          "name": "Pandilo Brothers",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": false,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "match_count": 5
+    },
     {
       "id": 22723,
       "name": "Playoffs",
@@ -7717,7 +7718,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "match_count": 42
+      "match_count": 0
     },
     {
       "id": 22646,
@@ -8140,71 +8141,201 @@
       "format": null,
       "description": null,
       "match_count": 0
-    },
-    {
-      "id": 22635,
-      "name": "Group B",
-      "slug": "cs-go-united21-60-2026-group-b",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-12T09:00:00Z",
-      "end_at": "2026-12-19T14:20:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 137953,
-          "name": "Fortress",
-          "acronym": "FOR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 138281,
-          "name": "Passion Academy",
-          "acronym": "PSN.A",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 139218,
-          "name": "OldMix",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139740,
-          "name": "XPANDA",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 139740,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
     }
   ],
   "tournament_matches": {
+    "22722": [
+      {
+        "id": 1896212,
+        "name": "V vs Pandilo Brothers",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-26T15:29:59Z",
+        "end_at": "2026-12-26T17:05:04Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Decider Stage B",
+        "tournament_id": 22722,
+        "opponents": [
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          },
+          {
+            "id": 139809,
+            "name": "Pandilo Brothers",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139662,
+            "score": 2
+          },
+          {
+            "team_id": 139809,
+            "score": 0
+          }
+        ],
+        "winner_id": 139662,
+        "winner_name": "V",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896213,
+        "name": "Pandilo Brothers vs Troll Division",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-27T15:14:58Z",
+        "end_at": "2026-12-27T16:35:51Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Decider Stage B",
+        "tournament_id": 22722,
+        "opponents": [
+          {
+            "id": 139809,
+            "name": "Pandilo Brothers",
+            "image_url": null
+          },
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139809,
+            "score": 0
+          },
+          {
+            "team_id": 139663,
+            "score": 2
+          }
+        ],
+        "winner_id": 139663,
+        "winner_name": "Troll Division",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896214,
+        "name": "Legends Gaming vs V",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-27T18:04:44Z",
+        "end_at": "2026-12-27T20:25:32Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Decider Stage B",
+        "tournament_id": 22722,
+        "opponents": [
+          {
+            "id": 139664,
+            "name": "Legends Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+          },
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139664,
+            "score": 2
+          },
+          {
+            "team_id": 139662,
+            "score": 0
+          }
+        ],
+        "winner_id": 139664,
+        "winner_name": "Legends Gaming",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896215,
+        "name": "V vs Troll Division",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-28T15:20:08Z",
+        "end_at": "2026-12-28T17:03:40Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Decider Stage B",
+        "tournament_id": 22722,
+        "opponents": [
+          {
+            "id": 139662,
+            "name": "V",
+            "image_url": null
+          },
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139662,
+            "score": 2
+          },
+          {
+            "team_id": 139663,
+            "score": 0
+          }
+        ],
+        "winner_id": 139662,
+        "winner_name": "V",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1896217,
+        "name": "Legends Gaming vs Troll Division",
+        "game": "Dota 2",
+        "status": "finished",
+        "begin_at": "2026-12-29T09:11:29Z",
+        "end_at": "2026-12-29T11:15:11Z",
+        "league": "Esports Pro Circuit ",
+        "serie": "Season 5 2026",
+        "tournament": "Decider Stage B",
+        "tournament_id": 22722,
+        "opponents": [
+          {
+            "id": 139664,
+            "name": "Legends Gaming",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+          },
+          {
+            "id": 139663,
+            "name": "Troll Division",
+            "image_url": null
+          }
+        ],
+        "results": [
+          {
+            "team_id": 139664,
+            "score": 2
+          },
+          {
+            "team_id": 139663,
+            "score": 0
+          }
+        ],
+        "winner_id": 139664,
+        "winner_name": "Legends Gaming",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22678": [
       {
         "id": 1876603,
@@ -12061,1604 +12192,6 @@
         ],
         "winner_id": 139491,
         "winner_name": "Lunacy Team",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22650": [
-      {
-        "id": 1872318,
-        "name": "TS vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-14T08:25:34Z",
-        "end_at": "2026-12-14T11:33:28Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139124,
-            "name": "Team Synapse",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139124,
-            "score": 1
-          },
-          {
-            "team_id": 135855,
-            "score": 2
-          }
-        ],
-        "winner_id": 135855,
-        "winner_name": "4Pirates",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872319,
-        "name": "LVLUP vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-14T11:57:18Z",
-        "end_at": "2026-12-14T14:01:57Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1948,
-            "score": 0
-          },
-          {
-            "team_id": 135855,
-            "score": 2
-          }
-        ],
-        "winner_id": 135855,
-        "winner_name": "4Pirates",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872320,
-        "name": "TS.A vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-14T14:18:30Z",
-        "end_at": "2026-12-14T16:17:17Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 0
-          },
-          {
-            "team_id": 138442,
-            "score": 2
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872321,
-        "name": "7Hope eSports vs LVLUP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-14T17:08:16Z",
-        "end_at": "2026-12-14T18:55:15Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 2
-          },
-          {
-            "team_id": 1948,
-            "score": 0
-          }
-        ],
-        "winner_id": 139755,
-        "winner_name": "7Hope eSports",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872323,
-        "name": "7Hope eSports vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-15T08:15:25Z",
-        "end_at": "2026-12-15T11:36:09Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 1
-          },
-          {
-            "team_id": 139664,
-            "score": 2
-          }
-        ],
-        "winner_id": 139664,
-        "winner_name": "Legends Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872322,
-        "name": "MODUS vs LVLUP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-15T11:49:42Z",
-        "end_at": "2026-12-15T13:41:53Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          },
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138442,
-            "score": 2
-          },
-          {
-            "team_id": 1948,
-            "score": 0
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872324,
-        "name": "MODUS vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-15T14:11:26Z",
-        "end_at": "2026-12-15T15:59:06Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138442,
-            "score": 2
-          },
-          {
-            "team_id": 135855,
-            "score": 0
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872325,
-        "name": "TS.A vs LVLUP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-15T17:02:52Z",
-        "end_at": "2026-12-15T19:22:04Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 2
-          },
-          {
-            "team_id": 1948,
-            "score": 0
-          }
-        ],
-        "winner_id": 137540,
-        "winner_name": "Spirit Academy",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872326,
-        "name": "TS.A vs Mnsp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-16T08:14:58Z",
-        "end_at": "2026-12-16T10:38:53Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 0
-          },
-          {
-            "team_id": 129880,
-            "score": 2
-          }
-        ],
-        "winner_id": 129880,
-        "winner_name": "Monaspa",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872327,
-        "name": "7Hope eSports vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-16T11:11:17Z",
-        "end_at": "2026-12-16T13:07:18Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 0
-          },
-          {
-            "team_id": 138442,
-            "score": 2
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872329,
-        "name": "7Hope eSports vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-16T17:11:10Z",
-        "end_at": "2026-12-16T19:42:00Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 0
-          },
-          {
-            "team_id": 135855,
-            "score": 2
-          }
-        ],
-        "winner_id": 135855,
-        "winner_name": "4Pirates",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872330,
-        "name": "TS vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T08:20:32Z",
-        "end_at": "2026-12-17T10:26:34Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139124,
-            "name": "Team Synapse",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139124,
-            "score": 0
-          },
-          {
-            "team_id": 139664,
-            "score": 2
-          }
-        ],
-        "winner_id": 139664,
-        "winner_name": "Legends Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872331,
-        "name": "YeS vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T11:11:59Z",
-        "end_at": "2026-12-17T14:26:29Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 1
-          },
-          {
-            "team_id": 138442,
-            "score": 2
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872332,
-        "name": "7Hope eSports vs TS.A",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T14:46:44Z",
-        "end_at": "2026-12-17T15:53:01Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 0
-          },
-          {
-            "team_id": 137540,
-            "score": 2
-          }
-        ],
-        "winner_id": 137540,
-        "winner_name": "Spirit Academy",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872351,
-        "name": "MODUS vs Mnsp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-17T17:04:46Z",
-        "end_at": "2026-12-17T20:39:01Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          },
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138442,
-            "score": 2
-          },
-          {
-            "team_id": 129880,
-            "score": 1
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872334,
-        "name": "4P vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-18T08:09:31Z",
-        "end_at": "2026-12-18T09:54:13Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135855,
-            "score": 0
-          },
-          {
-            "team_id": 139664,
-            "score": 2
-          }
-        ],
-        "winner_id": 139664,
-        "winner_name": "Legends Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872335,
-        "name": "7Hope eSports vs Z10",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-18T11:09:19Z",
-        "end_at": "2026-12-18T13:25:01Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 0
-          },
-          {
-            "team_id": 135854,
-            "score": 2
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872336,
-        "name": "YeS vs Z10",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-18T14:08:11Z",
-        "end_at": "2026-12-18T16:39:23Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 135854,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872339,
-        "name": "7Hope eSports vs Mnsp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T11:16:29Z",
-        "end_at": "2026-12-19T14:55:19Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 1
-          },
-          {
-            "team_id": 129880,
-            "score": 2
-          }
-        ],
-        "winner_id": 129880,
-        "winner_name": "Monaspa",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872340,
-        "name": "YeS vs Mnsp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T15:18:12Z",
-        "end_at": "2026-12-19T16:51:54Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 129880,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1884159,
-        "name": "Z10 vs GGS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-19T17:12:39Z",
-        "end_at": "2026-12-19T19:17:12Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139808,
-            "name": "ggsel",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 139808,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872342,
-        "name": "Mnsp vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T08:14:17Z",
-        "end_at": "2026-12-20T12:02:23Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 129880,
-            "score": 1
-          },
-          {
-            "team_id": 139664,
-            "score": 2
-          }
-        ],
-        "winner_id": 139664,
-        "winner_name": "Legends Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872343,
-        "name": "7Hope eSports vs GGS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T12:13:16Z",
-        "end_at": "2026-12-20T14:19:24Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          },
-          {
-            "id": 139808,
-            "name": "ggsel",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 139755,
-            "score": 0
-          },
-          {
-            "team_id": 139808,
-            "score": 2
-          }
-        ],
-        "winner_id": 139808,
-        "winner_name": "ggsel",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872344,
-        "name": "YeS vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T14:35:26Z",
-        "end_at": "2026-12-20T16:48:51Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 139664,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872345,
-        "name": "Z10 vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-20T17:05:35Z",
-        "end_at": "2026-12-20T20:05:05Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 135855,
-            "score": 1
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872346,
-        "name": "Mnsp vs LVLUP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T08:10:58Z",
-        "end_at": "2026-12-21T09:50:15Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          },
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 129880,
-            "score": 2
-          },
-          {
-            "team_id": 1948,
-            "score": 0
-          }
-        ],
-        "winner_id": 129880,
-        "winner_name": "Monaspa",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872347,
-        "name": "MODUS vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T11:00:48Z",
-        "end_at": "2026-12-21T14:26:03Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138442,
-            "score": 2
-          },
-          {
-            "team_id": 139664,
-            "score": 1
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872348,
-        "name": "YeS vs 7Hope eSports",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T14:38:14Z",
-        "end_at": "2026-12-21T16:00:27Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 139755,
-            "name": "7Hope eSports",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139755/97px_7_hope_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 139755,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872349,
-        "name": "Z10 vs TS.A",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-21T17:03:55Z",
-        "end_at": "2026-12-21T19:06:34Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 137540,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872350,
-        "name": "Mnsp vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T08:14:15Z",
-        "end_at": "2026-12-22T10:06:14Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 129880,
-            "score": 2
-          },
-          {
-            "team_id": 135855,
-            "score": 0
-          }
-        ],
-        "winner_id": 129880,
-        "winner_name": "Monaspa",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872352,
-        "name": "YeS vs TS.A",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T13:05:43Z",
-        "end_at": "2026-12-22T15:19:58Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 137540,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872353,
-        "name": "Z10 vs LVLUP",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-22T16:05:23Z",
-        "end_at": "2026-12-22T17:29:32Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 1948,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872354,
-        "name": "TS.A vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T08:04:41Z",
-        "end_at": "2026-12-23T11:33:28Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 1
-          },
-          {
-            "team_id": 139664,
-            "score": 2
-          }
-        ],
-        "winner_id": 139664,
-        "winner_name": "Legends Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872355,
-        "name": "LVLUP vs GGS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T11:55:49Z",
-        "end_at": "2026-12-23T14:41:35Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1948,
-            "name": "Level UP",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1948/t11113.png"
-          },
-          {
-            "id": 139808,
-            "name": "ggsel",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1948,
-            "score": 1
-          },
-          {
-            "team_id": 139808,
-            "score": 2
-          }
-        ],
-        "winner_id": 139808,
-        "winner_name": "ggsel",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872356,
-        "name": "YeS vs GGS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T15:05:32Z",
-        "end_at": "2026-12-23T16:45:24Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 139808,
-            "name": "ggsel",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 139808,
-            "score": 0
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872357,
-        "name": "Z10 vs MODUS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-23T17:06:00Z",
-        "end_at": "2026-12-23T19:00:37Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 138442,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872358,
-        "name": "TS.A vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T08:03:54Z",
-        "end_at": "2026-12-24T11:52:34Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 1
-          },
-          {
-            "team_id": 135855,
-            "score": 2
-          }
-        ],
-        "winner_id": 135855,
-        "winner_name": "4Pirates",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872359,
-        "name": "MODUS vs GGS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T14:06:04Z",
-        "end_at": "2026-12-24T15:47:35Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 138442,
-            "name": "MODUS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
-          },
-          {
-            "id": 139808,
-            "name": "ggsel",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 138442,
-            "score": 2
-          },
-          {
-            "team_id": 139808,
-            "score": 0
-          }
-        ],
-        "winner_id": 138442,
-        "winner_name": "MODUS",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872361,
-        "name": "Z10 vs Legends Gaming",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-24T17:05:46Z",
-        "end_at": "2026-12-24T19:02:06Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 139664,
-            "name": "Legends Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 139664,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872362,
-        "name": "TS.A vs GGS",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-25T08:21:46Z",
-        "end_at": "2026-12-25T09:54:40Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 137540,
-            "name": "Spirit Academy",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
-          },
-          {
-            "id": 139808,
-            "name": "ggsel",
-            "image_url": null
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137540,
-            "score": 2
-          },
-          {
-            "team_id": 139808,
-            "score": 0
-          }
-        ],
-        "winner_id": 137540,
-        "winner_name": "Spirit Academy",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872360,
-        "name": "YeS vs 4P",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-25T16:02:09Z",
-        "end_at": "2026-12-25T19:32:57Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 1931,
-            "name": "Yellow Submarine",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
-          },
-          {
-            "id": 135855,
-            "name": "4Pirates",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 1931,
-            "score": 2
-          },
-          {
-            "team_id": 135855,
-            "score": 1
-          }
-        ],
-        "winner_id": 1931,
-        "winner_name": "Yellow Submarine",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1872333,
-        "name": "Z10 vs Mnsp",
-        "game": "Dota 2",
-        "status": "finished",
-        "begin_at": "2026-12-25T19:48:34Z",
-        "end_at": "2026-12-25T21:07:13Z",
-        "league": "CIS Battle",
-        "serie": "Season 5 2026",
-        "tournament": "Group Stage",
-        "tournament_id": 22650,
-        "opponents": [
-          {
-            "id": 135854,
-            "name": "Zero Tenacity",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
-          },
-          {
-            "id": 129880,
-            "name": "Monaspa",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 135854,
-            "score": 2
-          },
-          {
-            "team_id": 129880,
-            "score": 0
-          }
-        ],
-        "winner_id": 135854,
-        "winner_name": "Zero Tenacity",
         "winner_type": "Team",
         "forfeit": false
       }
