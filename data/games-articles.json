@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-29T19:46:24.824493+00:00",
-  "count": 10,
+  "updated_at": "2026-12-29T20:39:50.433117+00:00",
+  "count": 11,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkdzNHZHQ0VNUjlSelBueEVuSDhEZmlYclNSZGRjVk1YcFJxOEd1cUg0MlZma0pYSTlyYXZ0UTRqdmFaY0w3Mkd4RktncEJOT081WHMwd3pyOXg5NFBfZ1V2UWpmWXZBaHVpNXlzTUphRFB4TVJvYjlBU1FmWmQwbTR5RlFxczFtTnZiWHo4MDN4VGRfRU9QaEFySjNmYXc?oc=5",
+      "platform": "Nintendo",
+      "game": "Nintendo",
+      "title": "Fangtopia recebe atualização gratuita de inverno",
+      "excerpt": "A atualização adiciona monstros e neve ao jogo.",
+      "body": "Fangtopia ganhou uma atualização gratuita de inverno, que inclui monstros e neve, segundo o título divulgado pelo Gamerscore Brasil.",
+      "source": "Gamerscore Brasil",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkdzNHZHQ0VNUjlSelBueEVuSDhEZmlYclNSZGRjVk1YcFJxOEd1cUg0MlZma0pYSTlyYXZ0UTRqdmFaY0w3Mkd4RktncEJOT081WHMwd3pyOXg5NFBfZ1V2UWpmWXZBaHVpNXlzTUphRFB4TVJvYjlBU1FmWmQwbTR5RlFxczFtTnZiWHo4MDN4VGRfRU9QaEFySjNmYXc?oc=5",
+      "publisher_url": "https://www.gamerscore.com.br/fangtopia-ganha-atualizacao-de-inverno-gratuita-com-monstros-e-neve/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-29T20:02:42+00:00",
+      "generated_at": "2026-12-29T20:39:50.433028+00:00",
+      "image_url": "https://www.gamerscore.com.br/wp-content/uploads/2026/09/Fangtopia.jpg",
+      "image_credit": "Gamerscore Brasil",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnhYSUlXX3c5dTRGN1ZRY290Z2hiZjJLVnByZUZPRFRuemFkT3BKYkYwM3FtZ0lzckVWaXFJa2lTMlM3RFlzNWF0dVJPY3d5aVM2ak1UV2RUeHVteTJrSEhtQlJEZ2oxXzlzeE1iZUdveDNXT1BBdzJrS1ZuN1NNV2VqWVdEcEhyTUhueERYczhaMEY0d05JS3g0UzY0dDBRVjYxN0RsRjB5VUtkUnpxQzR5cjB3U3N3dk1yM0o5R0dWb1lnNW15bUV0U0FKcDRMVk51dzRlTDg?oc=5",
       "platform": "PlayStation",

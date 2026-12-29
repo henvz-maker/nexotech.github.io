@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-29T19:46:04.480561+00:00",
-  "count": 5,
+  "updated_at": "2026-12-29T20:39:27.027140+00:00",
+  "count": 6,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
+      "game": "CS2",
+      "title": "Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores - Esports Charts",
+      "summary": " Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores &nbsp;&nbsp; Esports Charts ",
+      "source": "Esports Charts",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
+      "published_at": "2026-12-29T12:53:35+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
       "game": "Dota 2",
@@ -53,7 +63,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Valorant: HTTPError"
-  ]
+  "collection_notes": []
 }

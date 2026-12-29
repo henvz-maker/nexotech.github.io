@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-29T19:46:15.339812+00:00",
-  "count": 39,
+  "updated_at": "2026-12-29T20:39:41.014687+00:00",
+  "count": 40,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
+      "game": "CS2",
+      "title": "Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores - Esports Charts",
+      "excerpt": "Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores Esports Charts",
+      "body": "Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores Esports Charts\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "Esports Charts",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
+      "publisher_url": "https://escharts.com/pt/teams/csgo/velqor",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-29T12:53:35+00:00",
+      "generated_at": "2026-12-29T20:39:41.014113+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/%22Bem-vindos_%C3%A0_Summoner%27s_Rift%22_-_apontamentos_sobre_o_processo_de_profissionaliza%C3%A7%C3%A3o_do_League_of_Legends%2C_Journal_of_Physical_Education_%2854156%29.pdf/page1-960px-%22Bem-vindos_%C3%A0_Summoner%27s_Rift%22_-_apontamentos_sobre_o_processo_de_profissionaliza%C3%A7%C3%A3o_do_League_of_Legends%2C_Journal_of_Physical_Education_%2854156%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Jéssica Barbosa Ferreira — CC BY 4.0",
+      "image_origin": "Wikimedia Commons",
+      "image_license": "CC BY 4.0",
+      "image_page": "https://commons.wikimedia.org/wiki/File:%22Bem-vindos_%C3%A0_Summoner%27s_Rift%22_-_apontamentos_sobre_o_processo_de_profissionaliza%C3%A7%C3%A3o_do_League_of_Legends,_Journal_of_Physical_Education_(54156).pdf"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVW9WaDFjTUJDazRjeFhyVzdSbkpQSUR6YWFUUlB5NlZNZFUxNk8zT0tCNm1VeVRtUEVXMnMtUklTYVhyUVFobHpDU0QxLUZjNWhKTzFoSE1fRnRVQUljTkctcEFRdHo3dkh0ejN3ZHZhWmlsc0xkSks0YUQybndKbmxjUTExVjZFcmdGWFQzb09kZkxvM2h3aVhR?oc=5",
       "game": "League of Legends",
