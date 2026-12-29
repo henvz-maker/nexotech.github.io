@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T11:36:05.218127+00:00",
+  "updated_at": "2026-12-29T12:38:38.370328+00:00",
   "provider": "PandaScore",
-  "count": 149,
+  "count": 148,
   "matches": [
     {
       "id": 1903156,
@@ -190,44 +190,6 @@
       ],
       "winner_id": 139500,
       "winner_name": "Bad Beavers",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1841667,
-      "name": "Upper Bracket Semifinal 2: XE vs MFT",
-      "game": "Valorant",
-      "status": "finished",
-      "begin_at": "2026-11-28T11:00:00Z",
-      "end_at": null,
-      "league": "VCT",
-      "serie": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
-      "tournament": "Playoffs",
-      "tournament_id": 22546,
-      "opponents": [
-        {
-          "id": 135281,
-          "name": "Xipto Esports",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135281/1029px_xipto_esports_2025_allmode.png"
-        },
-        {
-          "id": 139674,
-          "name": " MF TEAM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139674/150px_mf_team_lightmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 135281,
-          "score": 2
-        },
-        {
-          "team_id": 139674,
-          "score": 0
-        }
-      ],
-      "winner_id": 135281,
-      "winner_name": "Xipto Esports",
       "winner_type": "Team",
       "forfeit": false
     },

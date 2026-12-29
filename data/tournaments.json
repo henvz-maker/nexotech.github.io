@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:36:05.218127+00:00",
+  "updated_at": "2026-12-29T12:38:38.370328+00:00",
   "provider": "PandaScore",
   "count": 23,
   "tournaments": [
@@ -1794,7 +1794,7 @@
       "description": null
     }
   ],
-  "finished_count": 83,
+  "finished_count": 84,
   "finished_tournaments": [
     {
       "id": 22723,
@@ -8066,6 +8066,68 @@
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "match_count": 0
+    },
+    {
+      "id": 22635,
+      "name": "Group B",
+      "slug": "cs-go-united21-60-2026-group-b",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-12T09:00:00Z",
+      "end_at": "2026-12-19T14:20:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "United21",
+      "serie": "Season 60 2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 137953,
+          "name": "Fortress",
+          "acronym": "FOR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
+          "location": "DK",
+          "players": []
+        },
+        {
+          "id": 138281,
+          "name": "Passion Academy",
+          "acronym": "PSN.A",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "location": "UA",
+          "players": []
+        },
+        {
+          "id": 139218,
+          "name": "OldMix",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139740,
+          "name": "XPANDA",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 139740,
+      "winner_type": "Team",
+      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
+      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
       "serie_image_url": null,
       "game_image_url": null,
       "format": null,
