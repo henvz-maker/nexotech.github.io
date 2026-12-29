@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-29T17:40:41.418637+00:00",
-  "count": 9,
+  "updated_at": "2026-12-29T18:45:47.356281+00:00",
+  "count": 10,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnhYSUlXX3c5dTRGN1ZRY290Z2hiZjJLVnByZUZPRFRuemFkT3BKYkYwM3FtZ0lzckVWaXFJa2lTMlM3RFlzNWF0dVJPY3d5aVM2ak1UV2RUeHVteTJrSEhtQlJEZ2oxXzlzeE1iZUdveDNXT1BBdzJrS1ZuN1NNV2VqWVdEcEhyTUhueERYczhaMEY0d05JS3g0UzY0dDBRVjYxN0RsRjB5VUtkUnpxQzR5cjB3U3N3dk1yM0o5R0dWb1lnNW15bUV0U0FKcDRMVk51dzRlTDg?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "GPU Lushan pode ter o dobro de VRAM da GeForce RTX 5090",
+      "excerpt": "Título do GameGPU aponta que a GPU Moore Threads Lushan pode dobrar a memória de vídeo da RTX 5090.",
+      "body": "Segundo o título publicado pelo GameGPU, a GPU Lushan, da Moore Threads, pode ter o dobro de VRAM da GeForce RTX 5090. O trecho disponível não informa capacidade, especificações ou detalhes adicionais.",
+      "source": "GameGPU",
+      "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnhYSUlXX3c5dTRGN1ZRY290Z2hiZjJLVnByZUZPRFRuemFkT3BKYkYwM3FtZ0lzckVWaXFJa2lTMlM3RFlzNWF0dVJPY3d5aVM2ak1UV2RUeHVteTJrSEhtQlJEZ2oxXzlzeE1iZUdveDNXT1BBdzJrS1ZuN1NNV2VqWVdEcEhyTUhueERYczhaMEY0d05JS3g0UzY0dDBRVjYxN0RsRjB5VUtkUnpxQzR5cjB3U3N3dk1yM0o5R0dWb1lnNW15bUV0U0FKcDRMVk51dzRlTDg?oc=5",
+      "publisher_url": "https://en.gamegpu.com/news/zhelezo/graficheskij-protsessor-moore-threads-lushan-mozhet-udvoit-obem-videopamyati-otnositelno-geforce-rtx-5090",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-26T17:04:15+00:00",
+      "generated_at": "2026-12-29T18:45:47.356204+00:00",
+      "image_url": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/26/artgamegpu_148_gpu.webp",
+      "image_credit": "GameGPU",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXZHTFlnUHFWWGRtNTFSUU9lN1JQQzJzYURFS1YzZWhyWXRpdU9xRm5uendMSVRaS1VFNy1mOWh6ZnktZHVoYWVqQ3VVUGVtU2V0VDA2aGk0NUZFdkxqandid2pTazd6WGctVl9HbnBydnFLeS1Bc0tnbkFYOGZ1OFlNcXkxLV9PQzBwUmNHMkcxbFd3SWJaNHp4dEg0bjc1TFRWc1dkT1Z0eDlKeHRDbmpIdUIzZUVEdEJ0TXRSR2FzQjlGb1JncA?oc=5",
       "platform": "PlayStation",
