@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T19:39:29.222346+00:00",
+  "updated_at": "2026-12-29T20:30:54.040302+00:00",
   "provider": "PandaScore",
-  "count": 110,
+  "count": 107,
   "matches": [
     {
       "id": 1903137,
@@ -152,6 +152,500 @@
       ],
       "winner_id": 139571,
       "winner_name": "GODX",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872367,
+      "name": "Upper bracket quarterfinal 1: Legends Gaming vs Mnsp",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T08:05:51Z",
+      "end_at": "2026-12-26T11:40:56Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        },
+        {
+          "id": 129880,
+          "name": "Monaspa",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139664,
+          "score": 2
+        },
+        {
+          "team_id": 129880,
+          "score": 1
+        }
+      ],
+      "winner_id": 139664,
+      "winner_name": "Legends Gaming",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872368,
+      "name": "Upper bracket quarterfinal 2: YeS vs 4P",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T12:02:56Z",
+      "end_at": "2026-12-26T14:02:40Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "id": 135855,
+          "name": "4Pirates",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 2
+        },
+        {
+          "team_id": 135855,
+          "score": 0
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872369,
+      "name": "Upper bracket quarterfinal 3: Z10 vs TS.A",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T14:18:57Z",
+      "end_at": "2026-12-26T17:46:45Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135854,
+          "score": 2
+        },
+        {
+          "team_id": 137540,
+          "score": 1
+        }
+      ],
+      "winner_id": 135854,
+      "winner_name": "Zero Tenacity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872370,
+      "name": "Upper bracket quarterfinal 4: MODUS vs GGS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-26T17:58:27Z",
+      "end_at": "2026-12-26T19:35:41Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        },
+        {
+          "id": 139808,
+          "name": "ggsel",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138442,
+          "score": 2
+        },
+        {
+          "team_id": 139808,
+          "score": 0
+        }
+      ],
+      "winner_id": 138442,
+      "winner_name": "MODUS",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872373,
+      "name": "Upper bracket semifinal 1: Legends Gaming vs YeS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T08:04:07Z",
+      "end_at": "2026-12-27T09:56:59Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        },
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139664,
+          "score": 0
+        },
+        {
+          "team_id": 1931,
+          "score": 2
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872374,
+      "name": "Upper bracket semifinal 2: Z10 vs MODUS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T11:02:48Z",
+      "end_at": "2026-12-27T14:22:59Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135854,
+          "score": 2
+        },
+        {
+          "team_id": 138442,
+          "score": 1
+        }
+      ],
+      "winner_id": 135854,
+      "winner_name": "Zero Tenacity",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872371,
+      "name": "Lower bracket round 1 match 1: Mnsp vs 4P",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T14:35:58Z",
+      "end_at": "2026-12-27T17:03:35Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 129880,
+          "name": "Monaspa",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
+        },
+        {
+          "id": 135855,
+          "name": "4Pirates",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135855/222px_4_pirates_2025_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 129880,
+          "score": 2
+        },
+        {
+          "team_id": 135855,
+          "score": 0
+        }
+      ],
+      "winner_id": 129880,
+      "winner_name": "Monaspa",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872372,
+      "name": "Lower bracket round 1 match 2: TS.A vs GGS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-27T17:21:33Z",
+      "end_at": "2026-12-27T19:36:54Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 137540,
+          "name": "Spirit Academy",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137540/185px_team_spirit_academy_2021_lightmode.png"
+        },
+        {
+          "id": 139808,
+          "name": "ggsel",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 137540,
+          "score": 0
+        },
+        {
+          "team_id": 139808,
+          "score": 2
+        }
+      ],
+      "winner_id": 139808,
+      "winner_name": "ggsel",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872378,
+      "name": "Lower bracket quarterfinal 2: Legends Gaming vs GGS",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-28T09:05:04Z",
+      "end_at": "2026-12-28T11:06:51Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        },
+        {
+          "id": 139808,
+          "name": "ggsel",
+          "image_url": null
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139664,
+          "score": 2
+        },
+        {
+          "team_id": 139808,
+          "score": 0
+        }
+      ],
+      "winner_id": 139664,
+      "winner_name": "Legends Gaming",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872376,
+      "name": "Lower bracket quarterfinal 1: MODUS vs Mnsp",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-28T12:02:35Z",
+      "end_at": "2026-12-28T13:42:31Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        },
+        {
+          "id": 129880,
+          "name": "Monaspa",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/129880/119px_monaspa_2021_allmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138442,
+          "score": 2
+        },
+        {
+          "team_id": 129880,
+          "score": 0
+        }
+      ],
+      "winner_id": 138442,
+      "winner_name": "MODUS",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872382,
+      "name": "Lower bracket semifinal: MODUS vs Legends Gaming",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-28T15:02:04Z",
+      "end_at": "2026-12-28T17:03:41Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 138442,
+          "name": "MODUS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138442/glvl_fa_e_rw_ry.png"
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 138442,
+          "score": 0
+        },
+        {
+          "team_id": 139664,
+          "score": 2
+        }
+      ],
+      "winner_id": 139664,
+      "winner_name": "Legends Gaming",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872381,
+      "name": "Upper bracket final: YeS vs Z10",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-28T18:04:03Z",
+      "end_at": "2026-12-28T19:53:37Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 1931,
+          "name": "Yellow Submarine",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1931/800px_yellow_submarine_2025_allmode.png"
+        },
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 1931,
+          "score": 2
+        },
+        {
+          "team_id": 135854,
+          "score": 0
+        }
+      ],
+      "winner_id": 1931,
+      "winner_name": "Yellow Submarine",
+      "winner_type": "Team",
+      "forfeit": false
+    },
+    {
+      "id": 1872383,
+      "name": "Lower bracket final: Z10 vs Legends Gaming",
+      "game": "Dota 2",
+      "status": "finished",
+      "begin_at": "2026-12-29T12:01:59Z",
+      "end_at": "2026-12-29T15:08:58Z",
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "tournament_id": 22651,
+      "opponents": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png"
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png"
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135854,
+          "score": 2
+        },
+        {
+          "team_id": 139664,
+          "score": 1
+        }
+      ],
+      "winner_id": 135854,
+      "winner_name": "Zero Tenacity",
       "winner_type": "Team",
       "forfeit": false
     },
@@ -3572,614 +4066,6 @@
       ],
       "winner_id": 137763,
       "winner_name": "Morningstar",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896945,
-      "name": "Round of 16 Match 3: VP.P vs ne priehali",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T08:06:01Z",
-      "end_at": "2026-12-26T08:29:24Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
-        },
-        {
-          "id": 139826,
-          "name": "ne priehali",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 127899,
-          "score": 1
-        },
-        {
-          "team_id": 139826,
-          "score": 0
-        }
-      ],
-      "winner_id": 127899,
-      "winner_name": "VP.Prodigy",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896944,
-      "name": "Round of 16 Match 2: NT vs YATOROGOD",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T08:07:39Z",
-      "end_at": "2026-12-26T08:53:16Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139075,
-          "name": "NoTime",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139075/no_time_lightmode.png"
-        },
-        {
-          "id": 139824,
-          "name": "YATOROGOD",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139075,
-          "score": 0
-        },
-        {
-          "team_id": 139824,
-          "score": 1
-        }
-      ],
-      "winner_id": 139824,
-      "winner_name": "YATOROGOD",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896946,
-      "name": "Round of 16 Match 4: WC vs RBA",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T08:08:09Z",
-      "end_at": "2026-12-26T08:42:26Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 137793,
-          "name": "WeClear",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137793/127px_we_clear_lightmode.png"
-        },
-        {
-          "id": 139827,
-          "name": "RBA",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137793,
-          "score": 0
-        },
-        {
-          "team_id": 139827,
-          "score": 1
-        }
-      ],
-      "winner_id": 139827,
-      "winner_name": "RBA",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896943,
-      "name": "Round of 16 Match 1: mskLANERS vs OPGSYPQ0",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T08:08:54Z",
-      "end_at": "2026-12-26T08:51:19Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "image_url": null
-        },
-        {
-          "id": 139825,
-          "name": "OPGSYPQ0",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 1
-        },
-        {
-          "team_id": 139825,
-          "score": 0
-        }
-      ],
-      "winner_id": 136657,
-      "winner_name": "mskLANERS",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896948,
-      "name": "Round of 16 Match 6: JUMBO vs PRTZN",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T09:39:14Z",
-      "end_at": "2026-12-26T10:18:02Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 137356,
-          "name": "JUMBO TEAM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png"
-        },
-        {
-          "id": 133891,
-          "name": "PARTIZAN",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/133891/234px_partizan_allmode_2023.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 137356,
-          "score": 1
-        },
-        {
-          "team_id": 133891,
-          "score": 0
-        }
-      ],
-      "winner_id": 137356,
-      "winner_name": "JUMBO TEAM",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896947,
-      "name": "Round of 16 Match 5: APG vs STRASHLIKI",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T09:44:20Z",
-      "end_at": "2026-12-26T10:44:06Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139828,
-          "name": "APG",
-          "image_url": null
-        },
-        {
-          "id": 139829,
-          "name": "STRASHLIKI",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139828,
-          "score": 1
-        },
-        {
-          "team_id": 139829,
-          "score": 0
-        }
-      ],
-      "winner_id": 139828,
-      "winner_name": "APG",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896950,
-      "name": "Round of 16 Match 8: RCSF x crazytime vs Nightmare Esports",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T09:44:23Z",
-      "end_at": "2026-12-26T10:44:01Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139831,
-          "name": "RCSF x crazytime",
-          "image_url": null
-        },
-        {
-          "id": 139832,
-          "name": "Nightmare Esports",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139831,
-          "score": 1
-        },
-        {
-          "team_id": 139832,
-          "score": 0
-        }
-      ],
-      "winner_id": 139831,
-      "winner_name": "RCSF x crazytime",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896949,
-      "name": "Round of 16 Match 7: LT vs n9mo4ka",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T09:49:06Z",
-      "end_at": "2026-12-26T10:33:35Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
-        },
-        {
-          "id": 139830,
-          "name": "n9mo4ka",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139491,
-          "score": 1
-        },
-        {
-          "team_id": 139830,
-          "score": 0
-        }
-      ],
-      "winner_id": 139491,
-      "winner_name": "Lunacy Team",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896953,
-      "name": "Quarterfinal 3: LT vs JUMBO",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T11:14:40Z",
-      "end_at": "2026-12-26T14:19:09Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
-        },
-        {
-          "id": 137356,
-          "name": "JUMBO TEAM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137356/138px_jumbo_team_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139491,
-          "score": 2
-        },
-        {
-          "team_id": 137356,
-          "score": 1
-        }
-      ],
-      "winner_id": 139491,
-      "winner_name": "Lunacy Team",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896952,
-      "name": "Quarterfinal 1: mskLANERS vs RBA",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T11:24:03Z",
-      "end_at": "2026-12-26T13:21:00Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "image_url": null
-        },
-        {
-          "id": 139827,
-          "name": "RBA",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 2
-        },
-        {
-          "team_id": 139827,
-          "score": 1
-        }
-      ],
-      "winner_id": 136657,
-      "winner_name": "mskLANERS",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896951,
-      "name": "Quarterfinal 4: RCSF x crazytime vs APG",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T11:24:42Z",
-      "end_at": "2026-12-26T14:24:37Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139831,
-          "name": "RCSF x crazytime",
-          "image_url": null
-        },
-        {
-          "id": 139828,
-          "name": "APG",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139831,
-          "score": 0
-        },
-        {
-          "team_id": 139828,
-          "score": 2
-        }
-      ],
-      "winner_id": 139828,
-      "winner_name": "APG",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896954,
-      "name": "Quarterfinal 2: YAT vs VP.P",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T11:25:33Z",
-      "end_at": "2026-12-26T12:32:59Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139824,
-          "name": "YATOROGOD",
-          "image_url": null
-        },
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139824,
-          "score": 0
-        },
-        {
-          "team_id": 127899,
-          "score": 2
-        }
-      ],
-      "winner_id": 127899,
-      "winner_name": "VP.Prodigy",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896955,
-      "name": "Semifinal 1: mskLANERS vs VP.P",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T14:21:41Z",
-      "end_at": "2026-12-26T17:06:17Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "image_url": null
-        },
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 1
-        },
-        {
-          "team_id": 127899,
-          "score": 2
-        }
-      ],
-      "winner_id": 127899,
-      "winner_name": "VP.Prodigy",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896956,
-      "name": "Semifinal 2: LT vs APG",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T15:41:54Z",
-      "end_at": "2026-12-26T17:22:41Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
-        },
-        {
-          "id": 139828,
-          "name": "APG",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139491,
-          "score": 0
-        },
-        {
-          "team_id": 139828,
-          "score": 2
-        }
-      ],
-      "winner_id": 139828,
-      "winner_name": "APG",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896957,
-      "name": "Grand Final: VP.P vs APG",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T18:13:20Z",
-      "end_at": "2026-12-26T20:54:04Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 127899,
-          "name": "VP.Prodigy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/127899/600px_vp.prodigy_logo.png"
-        },
-        {
-          "id": 139828,
-          "name": "APG",
-          "image_url": null
-        }
-      ],
-      "results": [
-        {
-          "team_id": 127899,
-          "score": 1
-        },
-        {
-          "team_id": 139828,
-          "score": 2
-        }
-      ],
-      "winner_id": 139828,
-      "winner_name": "APG",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1896958,
-      "name": "3rd Place Match: mskLANERS vs LT",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-26T18:43:18Z",
-      "end_at": "2026-12-26T20:03:03Z",
-      "league": "GLuck Community RAVE",
-      "serie": "2026",
-      "tournament": "Playoffs",
-      "tournament_id": 22723,
-      "opponents": [
-        {
-          "id": 136657,
-          "name": "mskLANERS",
-          "image_url": null
-        },
-        {
-          "id": 139491,
-          "name": "Lunacy Team",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139491/521px_lunacy_team_allmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 136657,
-          "score": 0
-        },
-        {
-          "team_id": 139491,
-          "score": 2
-        }
-      ],
-      "winner_id": 139491,
-      "winner_name": "Lunacy Team",
       "winner_type": "Team",
       "forfeit": false
     }
