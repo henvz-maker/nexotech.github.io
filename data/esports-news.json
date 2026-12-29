@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T05:27:55.471218+00:00",
-  "count": 14,
+  "updated_at": "2026-12-29T06:51:55.442606+00:00",
+  "count": 13,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
@@ -40,16 +40,6 @@
       "source": "Drops de Jogos",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaHBLWFRvTkg4eHBPbGhUakRHZnB2MjNGczBxWi1ETTBLcUNOZVlyRzRRSjk4RUlCSjZqdmVhRVpRV0tYMzZYdkdQUnBWZlBQVzhpMmpfQXJOT1FJRGVBUWdWN2V1STBPTXBYOU5kZjRxMzN5NmNLcWhhb3JMWVhuUXNhSV9UOVhlN3Bhc2lvdXZ3ZnV2WGp0a1RFcmZlTHhhRnpNZ3B4dWd1MkgxUHE2Q21sQ2ZGZVBrWFFZZ2k5c0xEa1dzN3c?oc=5",
       "published_at": "2026-12-27T14:53:59+00:00",
-      "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHN5cFBGU25iNlhIY3VobkdlT0V4YXZ4YlRhcktoemJRQWZ4NGNfdWJfMkc1WGFnRVZHWHZObjVFUzM5Rm5VdUhPVHpna1pIN3ZXTm13R2Y3OHY5UktoMGFNYW14cXBTcTAxNXZKYnRjRFZtSzZ0RVBMTEVfNElmNWln?oc=5",
-      "game": "League of Legends",
-      "title": "LPL 2027: 369 deixa a Top Esports pela segunda vez - Mais Esports",
-      "summary": " LPL 2027: 369 deixa a Top Esports pela segunda vez &nbsp;&nbsp; Mais Esports ",
-      "source": "Mais Esports",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcHN5cFBGU25iNlhIY3VobkdlT0V4YXZ4YlRhcktoemJRQWZ4NGNfdWJfMkc1WGFnRVZHWHZObjVFUzM5Rm5VdUhPVHpna1pIN3ZXTm13R2Y3OHY5UktoMGFNYW14cXBTcTAxNXZKYnRjRFZtSzZ0RVBMTEVfNElmNWln?oc=5",
-      "published_at": "2026-12-26T20:45:59+00:00",
       "image_url": null
     },
     {
@@ -143,5 +133,9 @@
       "image_url": null
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "CS2: HTTPError",
+    "League of Legends: HTTPError",
+    "Dota 2: HTTPError"
+  ]
 }
