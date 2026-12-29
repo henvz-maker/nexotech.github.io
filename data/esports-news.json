@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T15:43:57.746460+00:00",
-  "count": 13,
+  "updated_at": "2026-12-29T16:44:45.898311+00:00",
+  "count": 10,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
@@ -101,39 +101,9 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX1d6S1FVazhBSVJvRUJZRC1HR3ZyTWpzT3dTMU00RUdqWkx5RlJPSmRWVWQzQWVKMHQtR01sSmNtbjhhdkl1MUVMZkVDcWxaQXJqd1NRYUN2QnhSc25RWm5WTGdNNTU5VnB1eVBBZU9GQ2VMSWk4LVk4dTdkdjZSZ3V2ZlNiZUJ2U1B4R1J3VkhBZFlhS083ay1FZTVuWF84dG9tSUJYQzByVEk2ZGZHQWVxMDJxZHRhamNjdEFuOA?oc=5",
       "published_at": "2026-12-26T16:45:08+00:00",
       "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGx5ODNnRWRjUTk0RWxCdDFkUFpLeThNemRTN1d5WTBLaWRuWC1xVW1ZT0l2ZHVDakVsSzU5YjFLeHh4dGg3XzVOa3RWbE10cmlTLXJfZkMzVWp6a1NQVHplX1FHdlVuQWJxaHh6cGtsd1JDeDNyanpOZkxMQzE4QUxsVlVQYXhIZ1dIeDdxci1NWTZTd2RYcW03S01XVTU0Z0tjRk1FWkNDT28xLTlIb0pydV8wekJ3MmFVQjNyVGliWnJ4TThTYw?oc=5",
-      "game": "PUBG: Battlegrounds",
-      "title": "PUBG PGC 2026: resultados, tabela e título da Twisted Minds - games.gg",
-      "summary": " PUBG PGC 2026: resultados, tabela e título da Twisted Minds &nbsp;&nbsp; games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNGx5ODNnRWRjUTk0RWxCdDFkUFpLeThNemRTN1d5WTBLaWRuWC1xVW1ZT0l2ZHVDakVsSzU5YjFLeHh4dGg3XzVOa3RWbE10cmlTLXJfZkMzVWp6a1NQVHplX1FHdlVuQWJxaHh6cGtsd1JDeDNyanpOZkxMQzE4QUxsVlVQYXhIZ1dIeDdxci1NWTZTd2RYcW03S01XVTU0Z0tjRk1FWkNDT28xLTlIb0pydV8wekJ3MmFVQjNyVGliWnJ4TThTYw?oc=5",
-      "published_at": "2026-12-26T16:44:12+00:00",
-      "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0pEUjlkTUdSWk1iNGpFTU9fQW84azFJeDlVQ3VpTnpmZUZtY0gzemtlVXY4bWozeTJnN1hFc1p0QkttRnVEeDVPcEpYN0cwd1czR0FoUEVNVnpiV1RRVEhkNEpJbU5KZ01sSzVSZHd6d3FycHVJdEViQ0l5MUdERVBrWjRBa0g0MnlKNkQwSTdlSm1CSU1jV204OE9kRVZZanI0UlFDd09ySmFUWXJhS3NnQQ?oc=5",
-      "game": "PUBG: Battlegrounds",
-      "title": "PUBG: BATTLEGROUNDS: como mudar a mira híbrida de 1x para 4x - games.gg",
-      "summary": " PUBG: BATTLEGROUNDS: como mudar a mira híbrida de 1x para 4x &nbsp;&nbsp; games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb0pEUjlkTUdSWk1iNGpFTU9fQW84azFJeDlVQ3VpTnpmZUZtY0gzemtlVXY4bWozeTJnN1hFc1p0QkttRnVEeDVPcEpYN0cwd1czR0FoUEVNVnpiV1RRVEhkNEpJbU5KZ01sSzVSZHd6d3FycHVJdEViQ0l5MUdERVBrWjRBa0g0MnlKNkQwSTdlSm1CSU1jV204OE9kRVZZanI0UlFDd09ySmFUWXJhS3NnQQ?oc=5",
-      "published_at": "2026-12-26T16:17:12+00:00",
-      "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3EyQm9BQXVYVDZYVjR3WFpPWDV2MlNVYUpzZnVKY3NHQ2pVbGZNRUNZTUdtbk9DVDVTdi1GQmczNWhITk1VYUU5Rkx2OHROeHdPYmhYVGJMck1Fckx5eElFYkFNYUd4V1kwWXpRVFF0ZmpaZzhyR19BNzZCd2E1ZHU3ejFXV0MxNkkwdEZDQ2RzWWJucHNMSFBmX3g?oc=5",
-      "game": "Dota 2",
-      "title": "Dota 2: todos os campeões dos grandes torneios de 2026 - games.gg",
-      "summary": " Dota 2: todos os campeões dos grandes torneios de 2026 &nbsp;&nbsp; games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb3EyQm9BQXVYVDZYVjR3WFpPWDV2MlNVYUpzZnVKY3NHQ2pVbGZNRUNZTUdtbk9DVDVTdi1GQmczNWhITk1VYUU5Rkx2OHROeHdPYmhYVGJMck1Fckx5eElFYkFNYUd4V1kwWXpRVFF0ZmpaZzhyR19BNzZCd2E1ZHU3ejFXV0MxNkkwdEZDQ2RzWWJucHNMSFBmX3g?oc=5",
-      "published_at": "2026-12-26T15:55:17+00:00",
-      "image_url": null
     }
   ],
   "collection_notes": [
-    "Rainbow Six Siege: HTTPError"
+    "Valorant: HTTPError"
   ]
 }
