@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T05:54:20.444746+00:00",
+  "updated_at": "2026-12-29T07:08:01.427834+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
@@ -114,7 +114,7 @@
         },
         {
           "team_id": 139430,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "VOID Masters",
