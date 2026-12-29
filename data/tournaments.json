@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:34:00.637443+00:00",
+  "updated_at": "2026-12-29T19:39:29.222346+00:00",
   "provider": "PandaScore",
   "count": 23,
   "tournaments": [
@@ -1811,7 +1811,7 @@
       "game": "Dota 2",
       "status": "finished",
       "begin_at": "2026-12-26T12:00:00Z",
-      "end_at": "2026-12-29T17:00:00Z",
+      "end_at": "2026-12-29T11:15:00Z",
       "prizepool": null,
       "tier": "d",
       "league": "Esports Pro Circuit ",
