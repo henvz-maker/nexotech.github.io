@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T10:40:10.494164+00:00",
+  "updated_at": "2026-12-29T11:36:05.218127+00:00",
   "provider": "PandaScore",
-  "count": 150,
+  "count": 149,
   "matches": [
     {
       "id": 1903156,
@@ -228,44 +228,6 @@
       ],
       "winner_id": 135281,
       "winner_name": "Xipto Esports",
-      "winner_type": "Team",
-      "forfeit": false
-    },
-    {
-      "id": 1841666,
-      "name": "Upper Bracket Semifinal 1: Fourdaboy vs GODX",
-      "game": "Valorant",
-      "status": "finished",
-      "begin_at": "2026-11-28T11:00:00Z",
-      "end_at": null,
-      "league": "VCT",
-      "serie": "Pacific Kickoff: Thailand Closed Qualifier 1 2027",
-      "tournament": "Playoffs",
-      "tournament_id": 22546,
-      "opponents": [
-        {
-          "id": 139569,
-          "name": "Fourdaboy",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139569/66px_fourdaboy.png"
-        },
-        {
-          "id": 139571,
-          "name": "GODX",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
-        }
-      ],
-      "results": [
-        {
-          "team_id": 139569,
-          "score": 0
-        },
-        {
-          "team_id": 139571,
-          "score": 2
-        }
-      ],
-      "winner_id": 139571,
-      "winner_name": "GODX",
       "winner_type": "Team",
       "forfeit": false
     },
