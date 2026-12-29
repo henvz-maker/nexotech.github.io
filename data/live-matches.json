@@ -1,8 +1,98 @@
 {
-  "updated_at": "2026-12-29T11:48:07.672795+00:00",
+  "updated_at": "2026-12-29T12:34:32.091268+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1872383,
+      "game": "Dota 2",
+      "name": "Lower bracket final: Z10 vs Legends Gaming",
+      "status": "running",
+      "begin_at": "2026-12-29T12:01:59Z",
+      "scheduled_at": "2026-12-29T12:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 135854,
+          "name": "Zero Tenacity",
+          "acronym": "Z10",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
+          "players": [
+            {
+              "id": 10724,
+              "name": "Nefrit",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/10724/nefrit_extremum_2021.png",
+              "nationality": "UA",
+              "role": "3"
+            },
+            {
+              "id": 33879,
+              "name": "Worick",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "2"
+            },
+            {
+              "id": 36283,
+              "name": "desire",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/36283/ezgif_2_4257ca9d00.png",
+              "nationality": "GR",
+              "role": "4"
+            },
+            {
+              "id": 54802,
+              "name": "dream`",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/54802/600px_dream__star_ladder_minor_s3.png",
+              "nationality": "KG",
+              "role": "1"
+            },
+            {
+              "id": 58110,
+              "name": "mrls",
+              "image_url": null,
+              "nationality": "RU",
+              "role": "4"
+            }
+          ]
+        },
+        {
+          "id": 139664,
+          "name": "Legends Gaming",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 135854,
+          "score": 0
+        },
+        {
+          "team_id": 139664,
+          "score": 0
+        }
+      ],
+      "league": "CIS Battle",
+      "serie": "Season 5 2026",
+      "tournament": "Playoffs",
+      "videogame": "Dota 2",
+      "streams": [
+        {
+          "language": "ru",
+          "main": false,
+          "url": "https://www.twitch.tv/bolt_ru"
+        },
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/cisdota2"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
