@@ -1,98 +1,105 @@
 {
-  "updated_at": "2026-12-29T04:05:40.072194+00:00",
+  "updated_at": "2026-12-29T05:54:20.444746+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1865900,
+      "id": 1865901,
       "game": "CS2",
-      "name": "Upper Bracket Final: 5S vs LVG",
+      "name": "Lower Bracket Semifinal: MSTAR vs WXM",
       "status": "running",
-      "begin_at": "2026-12-29T03:06:39Z",
-      "scheduled_at": "2026-12-29T03:00:00Z",
+      "begin_at": "2026-12-29T05:31:00Z",
+      "scheduled_at": "2026-12-29T05:25:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 138284,
-          "name": "5star",
-          "acronym": "5S",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
           "players": [
             {
-              "id": 24513,
-              "name": "neuz",
-              "image_url": null,
-              "nationality": "MN",
+              "id": 17795,
+              "name": "buster",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17795/600px_buster___iem_cologne_2021.png",
+              "nationality": "KZ",
               "role": null
             },
             {
-              "id": 26684,
-              "name": "rate",
-              "image_url": null,
-              "nationality": "MN",
+              "id": 17812,
+              "name": "Freeman",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17812/freeman_epl_s10.png",
+              "nationality": "HK",
               "role": null
             },
             {
-              "id": 26740,
-              "name": "clouden",
+              "id": 55740,
+              "name": "kenz1",
               "image_url": null,
-              "nationality": "MN",
+              "nationality": "KG",
               "role": null
             },
             {
-              "id": 39181,
-              "name": "ariucle",
+              "id": 67143,
+              "name": "Apraki",
               "image_url": null,
-              "nationality": "MN",
+              "nationality": "HK",
               "role": null
             },
             {
-              "id": 51801,
-              "name": "hoolig4n",
+              "id": 67145,
+              "name": "RyverS",
               "image_url": null,
-              "nationality": "MN",
+              "nationality": "CN",
               "role": null
             }
           ]
         },
         {
-          "id": 126439,
-          "name": "Lynn Vision",
-          "acronym": "LVG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
           "players": [
             {
-              "id": 24434,
-              "name": "z4kr",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/24434/mitsuha_in_wesg_2019_greater_china.png",
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 24435,
-              "name": "Westmelon",
+              "id": 68472,
+              "name": "Genxiu",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 26541,
-              "name": "Starry",
+              "id": 68473,
+              "name": "1romma",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 47577,
-              "name": "EmiliaQAQ",
+              "id": 68474,
+              "name": "outccc",
               "image_url": null,
               "nationality": "CN",
               "role": null
             },
             {
-              "id": 48423,
-              "name": "C4LLM3SU3",
+              "id": 68475,
+              "name": "Kinatie",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68476,
+              "name": "Currant",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 69239,
+              "name": "Liesr",
               "image_url": null,
               "nationality": "CN",
               "role": null
@@ -102,11 +109,11 @@
       ],
       "results": [
         {
-          "team_id": 138284,
-          "score": 1
+          "team_id": 137763,
+          "score": 0
         },
         {
-          "team_id": 126439,
+          "team_id": 139430,
           "score": 0
         }
       ],
@@ -116,19 +123,9 @@
       "videogame": "Counter-Strike",
       "streams": [
         {
-          "language": "zh",
-          "main": false,
-          "url": "https://live.douyin.com/401122408100"
-        },
-        {
           "language": "ru",
-          "main": false,
-          "url": "https://www.twitch.tv/lamm1k"
-        },
-        {
-          "language": "en",
           "main": true,
-          "url": "https://www.twitch.tv/Trottah"
+          "url": "https://www.twitch.tv/lamm1k"
         }
       ],
       "url": null
