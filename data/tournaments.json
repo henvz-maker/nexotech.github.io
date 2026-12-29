@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:37:25.929939+00:00",
+  "updated_at": "2026-12-29T16:37:22.321543+00:00",
   "provider": "PandaScore",
   "count": 24,
   "tournaments": [
@@ -899,14 +899,6 @@
           "players": []
         },
         {
-          "id": 138620,
-          "name": "Turma do Pagode",
-          "acronym": "TdP",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138620/274px_turma_do_pagode_allmode.png",
-          "location": "BR",
-          "players": []
-        },
-        {
           "id": 138988,
           "name": "DENDELE CS",
           "acronym": "DEN",
@@ -936,6 +928,14 @@
           "acronym": null,
           "image_url": null,
           "location": "BR",
+          "players": []
+        },
+        {
+          "id": 139848,
+          "name": "DKR",
+          "acronym": "DKR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139848/532px_dkr_esports_allmode.png",
+          "location": "PE",
           "players": []
         }
       ],
