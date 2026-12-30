@@ -1,8 +1,108 @@
 {
-  "updated_at": "2026-12-30T13:34:25.669187+00:00",
+  "updated_at": "2026-12-30T14:29:23.552619+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1903124,
+      "game": "CS2",
+      "name": "Round 1 match 7: South Park vs WIMOK",
+      "status": "running",
+      "begin_at": "2026-12-30T14:04:14Z",
+      "scheduled_at": "2026-12-30T14:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139843,
+          "name": "South Park",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 69677,
+              "name": "chigo",
+              "image_url": null,
+              "nationality": "SE",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139249,
+          "name": "WIMOK",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 42754,
+              "name": "BlocH",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 55141,
+              "name": "5tumble",
+              "image_url": null,
+              "nationality": "BE",
+              "role": null
+            },
+            {
+              "id": 65760,
+              "name": "KIRADODO",
+              "image_url": null,
+              "nationality": "FR",
+              "role": null
+            },
+            {
+              "id": 66017,
+              "name": "Olicsa",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 67950,
+              "name": "Will",
+              "image_url": null,
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 67954,
+              "name": "kaneko",
+              "image_url": null,
+              "nationality": "PL",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139843,
+          "score": 0
+        },
+        {
+          "team_id": 139249,
+          "score": 0
+        }
+      ],
+      "league": "United21",
+      "serie": "Christmas Cup season 2 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/united21_en"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
