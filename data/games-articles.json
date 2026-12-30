@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-30T16:42:18.443100+00:00",
-  "count": 12,
+  "updated_at": "2026-12-30T17:39:48.074040+00:00",
+  "count": 13,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFg4dUNTSjRUckZhakFfWlE5RVYxNElTdzJLYWl5amF1eEpac0NTdVlWaVFsVXZEcmFnbGw5NjBXVTM0aXh4NVZQTmo5anZuZnVvbmpXX2NHWVdrWi1nZnhmLVg4WTZRQ0pIbVpHQkYzVHUtLXFxTDA5X0ZFTDhfWHpvaFlXdFFlamxiTEg4YVFLUW5jNFR5WmR0ZHdCN3NoWjdiNWRlQWYwcjg?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "Dragon Quest Monsters terá atualização gratuita em janeiro",
+      "excerpt": "Jogo lançado em 2026 receberá um update grátis em janeiro.",
+      "body": "Dragon Quest Monsters, lançado em 2026 para PlayStation, ganhará uma atualização gratuita em janeiro. Não foram informados detalhes sobre o conteúdo do update.",
+      "source": "Mix Vale",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFg4dUNTSjRUckZhakFfWlE5RVYxNElTdzJLYWl5amF1eEpac0NTdVlWaVFsVXZEcmFnbGw5NjBXVTM0aXh4NVZQTmo5anZuZnVvbmpXX2NHWVdrWi1nZnhmLVg4WTZRQ0pIbVpHQkYzVHUtLXFxTDA5X0ZFTDhfWHpvaFlXdFFlamxiTEg4YVFLUW5jNFR5WmR0ZHdCN3NoWjdiNWRlQWYwcjg?oc=5",
+      "publisher_url": "https://www.mixvale.com.br/2026/12/30/dragon-quest-monsters-lancado-em-2026-ganha-update-gratis-em-janeiro/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-30T11:05:09+00:00",
+      "generated_at": "2026-12-30T17:39:48.073957+00:00",
+      "image_url": "https://live.staticflickr.com/1961/44665895785_70015c2205_b.jpg",
+      "image_credit": "PAX Melbourne 2018 009 — ardobot — Public Domain Mark 1.0 (Openverse)",
+      "image_origin": "Openverse",
+      "image_license": "Public Domain Mark 1.0",
+      "image_license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "image_page": "https://www.flickr.com/photos/71941962@N04/44665895785",
+      "image_creator_url": "https://www.flickr.com/photos/71941962@N04"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWtHWnBsTjJLWHhMYWNKa0lMWC1xVnB5RmgyV2p2U01nYUVycW9NMm5ELTlUc200RzktNnFvZGxpQXVqT3pOOWIyT0pLczFuRFFIV0w5THdWS0pmM3lNTEk4dGhjbzczdDd2cWFUdzJXamZLaWhmMmsybHhIX00yMDk3VFRqQi0yT3VGTWRfVkx5RFljdUtERVVYMHZzVUxBY3d1UkFmSU5Pa2hzSVN2LUQ1VXhSajlDdEIzRmhNb0M3QQ?oc=5",
       "platform": "Nintendo",
