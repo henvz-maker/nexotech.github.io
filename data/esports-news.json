@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T03:48:59.439588+00:00",
-  "count": 3,
+  "updated_at": "2026-12-30T04:51:35.945670+00:00",
+  "count": 5,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
@@ -10,6 +10,16 @@
       "source": "Esports Charts",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
       "published_at": "2026-12-29T12:53:35+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
+      "game": "Dota 2",
+      "title": "Dota 2 IESF WEC 2026: resultados e ouro da Indonésia - games.gg",
+      "summary": " Dota 2 IESF WEC 2026: resultados e ouro da Indonésia &nbsp;&nbsp; games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
+      "published_at": "2026-12-28T20:20:29+00:00",
       "image_url": null
     },
     {
@@ -31,10 +41,19 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
       "published_at": "2026-12-28T12:39:27+00:00",
       "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
+      "game": "Valorant",
+      "title": "VALORANT: Quais equipes já se classificaram ao Champions? - Pichau Arena",
+      "summary": " VALORANT: Quais equipes já se classificaram ao Champions? &nbsp;&nbsp; Pichau Arena ",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
+      "published_at": "2026-12-27T09:35:02+00:00",
+      "image_url": null
     }
   ],
   "collection_notes": [
-    "Dota 2: HTTPError",
-    "PUBG: Battlegrounds: HTTPError"
+    "League of Legends: HTTPError"
   ]
 }
