@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-30T10:16:28.637616+00:00",
-  "count": 42,
+  "updated_at": "2026-12-30T11:12:24.453374+00:00",
+  "count": 43,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekU5OGVabE9icEdYVnBPVF9FQ0NIdVRTRndtZTh4a1pYdXZtR3BDaTNNUnowdDVoM0FjWmE0TkZwMFVjQW9YVUdPTkJFTnRVLTQtTzJXZG1qZTB6M01jaVF2c1Jod04tOE1ZbUo2djNaWmE0aFdvYTA2THFjYVB0T0NKQ2YxaWxELWpyb0dCVzJEbk5KS1NrWQ?oc=5",
+      "game": "League of Legends",
+      "title": "Ceos teria acordo verbal para voltar à KaBuM! IDL no CBLOL 2027",
+      "excerpt": "Mais Esports relata que o jogador tem um acordo verbal para retornar à equipe.",
+      "body": "Segundo o Mais Esports, Ceos tem um acordo verbal para voltar à KaBuM! IDL no CBLOL 2027. A informação foi publicada pelo site.",
+      "source": "Mais Esports",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekU5OGVabE9icEdYVnBPVF9FQ0NIdVRTRndtZTh4a1pYdXZtR3BDaTNNUnowdDVoM0FjWmE0TkZwMFVjQW9YVUdPTkJFTnRVLTQtTzJXZG1qZTB6M01jaVF2c1Jod04tOE1ZbUo2djNaWmE0aFdvYTA2THFjYVB0T0NKQ2YxaWxELWpyb0dCVzJEbk5KS1NrWQ?oc=5",
+      "publisher_url": "https://maisesports.com.br/cblol-2027-ceos-tem-acordo-verbal-para-voltar-a-kabum-idl-diz-site",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-28T17:05:09+00:00",
+      "generated_at": "2026-12-30T11:12:24.453106+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/2015_League_of_Legends_World_Championship_group_stage_%28123772655%29.jpg/1280px-2015_League_of_Legends_World_Championship_group_stage_%28123772655%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Bruce Liu — CC BY-SA 3.0",
+      "image_origin": "Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0",
+      "image_page": "https://commons.wikimedia.org/wiki/File:2015_League_of_Legends_World_Championship_group_stage_(123772655).jpg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sWFRQUkJBQ2dHd0ZkX29hb21FdVN1enFMeDhVVnBtRzFwQWNZSk9GZVExTVJLMlREb2NyN2NpcmhzUFUtSXEzNVBzTEdyQ1ZrMmw5TkR3TUN4RUQtLXhTRG5nQzdxbGY1ZDZZYVJkSU5LcV9kX2ZxM2ZWOA?oc=5",
       "game": "CS2",

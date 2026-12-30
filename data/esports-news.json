@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T10:16:19.370128+00:00",
-  "count": 5,
+  "updated_at": "2026-12-30T11:12:08.185613+00:00",
+  "count": 6,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
@@ -33,6 +33,16 @@
       "image_url": null
     },
     {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekU5OGVabE9icEdYVnBPVF9FQ0NIdVRTRndtZTh4a1pYdXZtR3BDaTNNUnowdDVoM0FjWmE0TkZwMFVjQW9YVUdPTkJFTnRVLTQtTzJXZG1qZTB6M01jaVF2c1Jod04tOE1ZbUo2djNaWmE0aFdvYTA2THFjYVB0T0NKQ2YxaWxELWpyb0dCVzJEbk5KS1NrWQ?oc=5",
+      "game": "League of Legends",
+      "title": "CBLOL 2027: Ceos tem acordo verbal para voltar à KaBuM! IDL, diz site - Mais Esports",
+      "summary": " CBLOL 2027: Ceos tem acordo verbal para voltar à KaBuM! IDL, diz site &nbsp;&nbsp; Mais Esports ",
+      "source": "Mais Esports",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekU5OGVabE9icEdYVnBPVF9FQ0NIdVRTRndtZTh4a1pYdXZtR3BDaTNNUnowdDVoM0FjWmE0TkZwMFVjQW9YVUdPTkJFTnRVLTQtTzJXZG1qZTB6M01jaVF2c1Jod04tOE1ZbUo2djNaWmE0aFdvYTA2THFjYVB0T0NKQ2YxaWxELWpyb0dCVzJEbk5KS1NrWQ?oc=5",
+      "published_at": "2026-12-28T17:05:09+00:00",
+      "image_url": null
+    },
+    {
       "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
       "game": "CS2",
       "title": "Rush vence a ALKA Gaming por 2 a 0 e é campeã da Liga Série A de CS2 - FiiBrasil",
@@ -53,8 +63,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Rainbow Six Siege: HTTPError",
-    "PUBG: Battlegrounds: HTTPError"
-  ]
+  "collection_notes": []
 }
