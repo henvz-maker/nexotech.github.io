@@ -1,79 +1,79 @@
 {
-  "updated_at": "2026-12-30T16:15:50.929580+00:00",
+  "updated_at": "2026-12-30T17:05:10.083194+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1903124,
+      "id": 1903125,
       "game": "CS2",
-      "name": "Round 1 match 7: South Park vs WIMOK",
+      "name": "Round 1 match 8: OldMix vs TheChampionGG",
       "status": "running",
-      "begin_at": "2026-12-30T14:04:14Z",
-      "scheduled_at": "2026-12-30T14:00:00Z",
+      "begin_at": "2026-12-30T16:54:28Z",
+      "scheduled_at": "2026-12-30T17:00:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 139843,
-          "name": "South Park",
+          "id": 139218,
+          "name": "OldMix",
           "acronym": null,
           "image_url": null,
           "players": [
             {
-              "id": 69677,
-              "name": "chigo",
+              "id": 69673,
+              "name": "Richie",
               "image_url": null,
-              "nationality": "SE",
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 69674,
+              "name": "prox1s",
+              "image_url": null,
+              "nationality": "UA",
               "role": null
             }
           ]
         },
         {
-          "id": 139249,
-          "name": "WIMOK",
+          "id": 139314,
+          "name": "TheChampionGG",
           "acronym": null,
-          "image_url": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139314/488px_the_champion_gg_allmode.png",
           "players": [
             {
-              "id": 42754,
-              "name": "BlocH",
+              "id": 68136,
+              "name": "Razani",
               "image_url": null,
-              "nationality": "DK",
+              "nationality": "UA",
               "role": null
             },
             {
-              "id": 55141,
-              "name": "5tumble",
+              "id": 68137,
+              "name": "x1d",
               "image_url": null,
-              "nationality": "BE",
+              "nationality": "UA",
               "role": null
             },
             {
-              "id": 65760,
-              "name": "KIRADODO",
+              "id": 68138,
+              "name": "novik",
               "image_url": null,
-              "nationality": "FR",
+              "nationality": "UA",
               "role": null
             },
             {
-              "id": 66017,
-              "name": "Olicsa",
+              "id": 68139,
+              "name": "V1be",
               "image_url": null,
-              "nationality": "DK",
+              "nationality": "UA",
               "role": null
             },
             {
-              "id": 67950,
-              "name": "Will",
+              "id": 69118,
+              "name": "af1-",
               "image_url": null,
-              "nationality": "DK",
-              "role": null
-            },
-            {
-              "id": 67954,
-              "name": "kaneko",
-              "image_url": null,
-              "nationality": "PL",
+              "nationality": "UA",
               "role": null
             }
           ]
@@ -81,12 +81,12 @@
       ],
       "results": [
         {
-          "team_id": 139843,
-          "score": 1
+          "team_id": 139218,
+          "score": 0
         },
         {
-          "team_id": 139249,
-          "score": 1
+          "team_id": 139314,
+          "score": 0
         }
       ],
       "league": "United21",
