@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T09:17:25.471909+00:00",
-  "count": 4,
+  "updated_at": "2026-12-30T10:16:28.704386+00:00",
+  "count": 3,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkdzNHZHQ0VNUjlSelBueEVuSDhEZmlYclNSZGRjVk1YcFJxOEd1cUg0MlZma0pYSTlyYXZ0UTRqdmFaY0w3Mkd4RktncEJOT081WHMwd3pyOXg5NFBfZ1V2UWpmWXZBaHVpNXlzTUphRFB4TVJvYjlBU1FmWmQwbTR5RlFxczFtTnZiWHo4MDN4VGRfRU9QaEFySjNmYXc?oc=5",
@@ -31,17 +31,9 @@
       "source": "Notebookcheck",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXZHTFlnUHFWWGRtNTFSUU9lN1JQQzJzYURFS1YzZWhyWXRpdU9xRm5uendMSVRaS1VFNy1mOWh6ZnktZHVoYWVqQ3VVUGVtU2V0VDA2aGk0NUZFdkxqandid2pTazd6WGctVl9HbnBydnFLeS1Bc0tnbkFYOGZ1OFlNcXkxLV9PQzBwUmNHMkcxbFd3SWJaNHp4dEg0bjc1TFRWc1dkT1Z0eDlKeHRDbmpIdUIzZUVEdEJ0TXRSR2FzQjlGb1JncA?oc=5",
       "published_at": "2026-12-28T21:10:00+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnhYSUlXX3c5dTRGN1ZRY290Z2hiZjJLVnByZUZPRFRuemFkT3BKYkYwM3FtZ0lzckVWaXFJa2lTMlM3RFlzNWF0dVJPY3d5aVM2ak1UV2RUeHVteTJrSEhtQlJEZ2oxXzlzeE1iZUdveDNXT1BBdzJrS1ZuN1NNV2VqWVdEcEhyTUhueERYczhaMEY0d05JS3g0UzY0dDBRVjYxN0RsRjB5VUtkUnpxQzR5cjB3U3N3dk1yM0o5R0dWb1lnNW15bUV0U0FKcDRMVk51dzRlTDg?oc=5",
-      "platform": "PlayStation",
-      "game": "PlayStation",
-      "title": "Moore Threads Lushan GPU May Double the VRAM of the GeForce RTX 5090 - GameGPU",
-      "summary": " Moore Threads Lushan GPU May Double the VRAM of the GeForce RTX 5090   GameGPU ",
-      "source": "GameGPU",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZnhYSUlXX3c5dTRGN1ZRY290Z2hiZjJLVnByZUZPRFRuemFkT3BKYkYwM3FtZ0lzckVWaXFJa2lTMlM3RFlzNWF0dVJPY3d5aVM2ak1UV2RUeHVteTJrSEhtQlJEZ2oxXzlzeE1iZUdveDNXT1BBdzJrS1ZuN1NNV2VqWVdEcEhyTUhueERYczhaMEY0d05JS3g0UzY0dDBRVjYxN0RsRjB5VUtkUnpxQzR5cjB3U3N3dk1yM0o5R0dWb1lnNW15bUV0U0FKcDRMVk51dzRlTDg?oc=5",
-      "published_at": "2026-12-26T17:04:15+00:00"
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "Nintendo: HTTPError"
+  ]
 }

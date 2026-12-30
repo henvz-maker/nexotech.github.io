@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:17:14.259081+00:00",
+  "updated_at": "2026-12-30T10:16:19.370128+00:00",
   "count": 5,
   "items": [
     {
@@ -53,5 +53,8 @@
       "image_url": null
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "Rainbow Six Siege: HTTPError",
+    "PUBG: Battlegrounds: HTTPError"
+  ]
 }
