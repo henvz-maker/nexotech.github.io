@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T04:51:35.945670+00:00",
-  "count": 5,
+  "updated_at": "2026-12-30T05:48:52.947001+00:00",
+  "count": 4,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
@@ -41,19 +41,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
       "published_at": "2026-12-28T12:39:27+00:00",
       "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
-      "game": "Valorant",
-      "title": "VALORANT: Quais equipes já se classificaram ao Champions? - Pichau Arena",
-      "summary": " VALORANT: Quais equipes já se classificaram ao Champions? &nbsp;&nbsp; Pichau Arena ",
-      "source": "Pichau Arena",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
-      "published_at": "2026-12-27T09:35:02+00:00",
-      "image_url": null
     }
   ],
-  "collection_notes": [
-    "League of Legends: HTTPError"
-  ]
+  "collection_notes": []
 }
