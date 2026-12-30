@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:22:07.239523+00:00",
+  "updated_at": "2026-12-30T16:15:50.929580+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
@@ -86,7 +86,7 @@
         },
         {
           "team_id": 139249,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "United21",
