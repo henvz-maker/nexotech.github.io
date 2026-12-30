@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:35:46.291985+00:00",
+  "updated_at": "2026-12-30T22:36:30.614936+00:00",
   "count": 6,
   "items": [
     {
@@ -63,7 +63,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Valorant: HTTPError"
-  ]
+  "collection_notes": []
 }
