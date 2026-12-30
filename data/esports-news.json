@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T05:48:52.947001+00:00",
-  "count": 4,
+  "updated_at": "2026-12-30T06:57:09.055436+00:00",
+  "count": 5,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
@@ -40,6 +40,16 @@
       "source": "FiiBrasil",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
       "published_at": "2026-12-28T12:39:27+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sWFRQUkJBQ2dHd0ZkX29hb21FdVN1enFMeDhVVnBtRzFwQWNZSk9GZVExTVJLMlREb2NyN2NpcmhzUFUtSXEzNVBzTEdyQ1ZrMmw5TkR3TUN4RUQtLXhTRG5nQzdxbGY1ZDZZYVJkSU5LcV9kX2ZxM2ZWOA?oc=5",
+      "game": "CS2",
+      "title": "CS2: Guia completo da BLAST Open Porto 2026 - Pichau Arena",
+      "summary": " CS2: Guia completo da BLAST Open Porto 2026 &nbsp;&nbsp; Pichau Arena ",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sWFRQUkJBQ2dHd0ZkX29hb21FdVN1enFMeDhVVnBtRzFwQWNZSk9GZVExTVJLMlREb2NyN2NpcmhzUFUtSXEzNVBzTEdyQ1ZrMmw5TkR3TUN4RUQtLXhTRG5nQzdxbGY1ZDZZYVJkSU5LcV9kX2ZxM2ZWOA?oc=5",
+      "published_at": "2026-12-27T21:03:37+00:00",
       "image_url": null
     }
   ],

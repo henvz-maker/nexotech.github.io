@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T05:49:03.865523+00:00",
-  "count": 41,
+  "updated_at": "2026-12-30T06:57:23.578113+00:00",
+  "count": 42,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sWFRQUkJBQ2dHd0ZkX29hb21FdVN1enFMeDhVVnBtRzFwQWNZSk9GZVExTVJLMlREb2NyN2NpcmhzUFUtSXEzNVBzTEdyQ1ZrMmw5TkR3TUN4RUQtLXhTRG5nQzdxbGY1ZDZZYVJkSU5LcV9kX2ZxM2ZWOA?oc=5",
+      "game": "CS2",
+      "title": "CS2: Guia completo da BLAST Open Porto 2026 - Pichau Arena",
+      "excerpt": "CS2: Guia completo da BLAST Open Porto 2026 Pichau Arena",
+      "body": "CS2: Guia completo da BLAST Open Porto 2026 Pichau Arena\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "Pichau Arena",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sWFRQUkJBQ2dHd0ZkX29hb21FdVN1enFMeDhVVnBtRzFwQWNZSk9GZVExTVJLMlREb2NyN2NpcmhzUFUtSXEzNVBzTEdyQ1ZrMmw5TkR3TUN4RUQtLXhTRG5nQzdxbGY1ZDZZYVJkSU5LcV9kX2ZxM2ZWOA?oc=5",
+      "publisher_url": "https://www.pichauarena.com.br/csgo/cs2/cs2-guia-blast-open-porto-2026/",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-27T21:03:37+00:00",
+      "generated_at": "2026-12-30T06:57:23.577665+00:00",
+      "image_url": "https://www.pichauarena.com.br/wp-content/uploads/2026/07/paiN_Gaming_CS2.webp",
+      "image_credit": "Pichau Arena"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
       "game": "Valorant",
