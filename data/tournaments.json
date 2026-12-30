@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T20:11:09.588433+00:00",
+  "updated_at": "2026-12-30T21:06:45.295899+00:00",
   "provider": "PandaScore",
-  "count": 28,
+  "count": 27,
   "tournaments": [
     {
       "id": 22747,
@@ -360,67 +360,6 @@
       "live_supported": false,
       "url": null,
       "winner_id": null,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null
-    },
-    {
-      "id": 22629,
-      "name": "Playoffs",
-      "slug": "cs-go-void-masters-2026-playoffs",
-      "game": "CS2",
-      "status": "running",
-      "begin_at": "2026-12-28T03:00:00Z",
-      "end_at": "2026-12-30T22:00:00Z",
-      "prizepool": "15000 United States Dollar",
-      "tier": "d",
-      "league": "VOID Masters",
-      "serie": "2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 126439,
-          "name": "Lynn Vision",
-          "acronym": "LVG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 137763,
-          "name": "Morningstar",
-          "acronym": "MSTAR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
-          "location": "CN",
-          "players": []
-        },
-        {
-          "id": 138284,
-          "name": "5star",
-          "acronym": "5S",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
-          "location": "MN",
-          "players": []
-        },
-        {
-          "id": 139430,
-          "name": "Wept Xyloid Melancholy",
-          "acronym": "WXM",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
-          "location": "CN",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 126439,
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
@@ -2009,8 +1948,80 @@
       "description": null
     }
   ],
-  "finished_count": 85,
+  "finished_count": 83,
   "finished_tournaments": [
+    {
+      "id": 22629,
+      "name": "Playoffs",
+      "slug": "cs-go-void-masters-2026-playoffs",
+      "game": "CS2",
+      "status": "finished",
+      "begin_at": "2026-12-28T03:00:00Z",
+      "end_at": "2026-12-30T07:12:00Z",
+      "prizepool": "15000 United States Dollar",
+      "tier": "d",
+      "league": "VOID Masters",
+      "serie": "2026",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "location": "CN",
+          "players": []
+        },
+        {
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
+          "location": "CN",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": 126439,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null,
+      "runner_up": {
+        "id": 138284,
+        "name": "5star",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+      },
+      "champion": {
+        "id": 126439,
+        "name": "Lynn Vision",
+        "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+      },
+      "match_count": 6
+    },
     {
       "id": 22722,
       "name": "Decider Stage B",
@@ -2684,12 +2695,7 @@
       "game_image_url": null,
       "format": null,
       "description": null,
-      "champion": {
-        "id": 126439,
-        "name": "Lynn Vision",
-        "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-      },
-      "match_count": 5
+      "match_count": 0
     },
     {
       "id": 22678,
@@ -8120,331 +8126,239 @@
       "format": null,
       "description": null,
       "match_count": 0
-    },
-    {
-      "id": 22644,
-      "name": "Playoffs",
-      "slug": "cs-go-cct-europe-contenders-12-2026-playoffs",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-13T19:00:00Z",
-      "end_at": "2026-12-22T01:51:00Z",
-      "prizepool": "2500 United States Dollar",
-      "tier": "d",
-      "league": "CCT Europe",
-      "serie": "Contenders #12 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 16,
-      "teams": [
-        {
-          "id": 136059,
-          "name": "POOHANK",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/136059/530px_poohank_allmode.png",
-          "location": "TR",
-          "players": []
-        },
-        {
-          "id": 137360,
-          "name": "yngods",
-          "acronym": "YNG",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137360/yngods_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 137953,
-          "name": "Fortress",
-          "acronym": "FOR",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137953/507px_fortress_esports_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 138578,
-          "name": "MASQ",
-          "acronym": "MASQ",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138578/449px_masq_allmode.png",
-          "location": "DK",
-          "players": []
-        },
-        {
-          "id": 138729,
-          "name": "DNK",
-          "acronym": "DNK",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138729/761px_dnk_2026_allmode.png",
-          "location": "KZ",
-          "players": []
-        },
-        {
-          "id": 138897,
-          "name": "TrafficPills Esports",
-          "acronym": "TPE",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138897/712px_traffic_pills_esports_lightmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139245,
-          "name": "Young27",
-          "acronym": "Y27",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139245/799px_young27_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139501,
-          "name": "Y23",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139621,
-          "name": "Haze",
-          "acronym": null,
-          "image_url": null,
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139625,
-          "name": "ENCELADE",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139625/68px_encelade_allmode.png",
-          "location": "RU",
-          "players": []
-        },
-        {
-          "id": 139746,
-          "name": "TravaMonaco",
-          "acronym": null,
-          "image_url": null,
-          "location": "UA",
-          "players": []
-        },
-        {
-          "id": 139747,
-          "name": "1wing Lab",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139748,
-          "name": "jouluposti2005",
-          "acronym": null,
-          "image_url": null,
-          "location": "FI",
-          "players": []
-        },
-        {
-          "id": 139749,
-          "name": "Rise Esports",
-          "acronym": null,
-          "image_url": null,
-          "location": "AL",
-          "players": []
-        },
-        {
-          "id": 139750,
-          "name": "Borealis",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139751,
-          "name": "BoysBand",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 138729,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5232/799px-cct_2024_europe_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
-    },
-    {
-      "id": 22636,
-      "name": "Group C",
-      "slug": "cs-go-united21-60-2026-group-c",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-13T09:00:00Z",
-      "end_at": "2026-12-20T10:56:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "United21",
-      "serie": "Season 60 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 4,
-      "teams": [
-        {
-          "id": 139249,
-          "name": "WIMOK",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139738,
-          "name": "BALU TEAM",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139739,
-          "name": "VOIT",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139741,
-          "name": "KOMANDA",
-          "acronym": null,
-          "image_url": null,
-          "location": "NO",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 139739,
-      "winner_type": "Team",
-      "image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "league_image_url": "https://cdn-api.pandascore.co/images/league/image/5078/800px-united21_allmode-png",
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
-    },
-    {
-      "id": 22632,
-      "name": "Playoffs",
-      "slug": "dota-2-esports-pro-circuit-4-2026-playoffs",
-      "game": "Dota 2",
-      "status": "finished",
-      "begin_at": "2026-12-13T09:00:00Z",
-      "end_at": "2026-12-16T21:11:00Z",
-      "prizepool": "20000 United States Dollar",
-      "tier": "d",
-      "league": "Esports Pro Circuit ",
-      "serie": "Season 4 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 9,
-      "teams": [
-        {
-          "id": 135854,
-          "name": "Zero Tenacity",
-          "acronym": "Z10",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/135854/1200px_zero_tenacity_2025_lightmode.png",
-          "location": "RS",
-          "players": []
-        },
-        {
-          "id": 137685,
-          "name": "Amaru Gaming",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/137685/181px_amaru_gaming_allmode.png",
-          "location": "PE",
-          "players": []
-        },
-        {
-          "id": 138761,
-          "name": "4ikibamboni",
-          "acronym": "4iki",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/138761/706px_4ikibamboni_allmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139124,
-          "name": "Team Synapse",
-          "acronym": "TS",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139124/images_removebg_preview.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139389,
-          "name": "old blood",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139600,
-          "name": "Red John",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139662,
-          "name": "V",
-          "acronym": null,
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139664,
-          "name": "Legends Gaming",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139664/574px_legends_gaming_dota2_lightmode.png",
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139757,
-          "name": "CasinOK",
-          "acronym": "COK",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/139757/casin_ok_lightmode.png",
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": true,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 139757,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
     }
   ],
   "tournament_matches": {
+    "22629": [
+      {
+        "id": 1865899,
+        "name": "Upper Bracket Semifinal 2: 5S vs MSTAR",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-28T03:04:53Z",
+        "end_at": "2026-12-28T04:47:50Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22629,
+        "opponents": [
+          {
+            "id": 138284,
+            "name": "5star",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+          },
+          {
+            "id": 137763,
+            "name": "Morningstar",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138284,
+            "score": 2
+          },
+          {
+            "team_id": 137763,
+            "score": 0
+          }
+        ],
+        "winner_id": 138284,
+        "winner_name": "5star",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865898,
+        "name": "Upper Bracket Semifinal 1: LVG vs WXM",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-28T05:30:57Z",
+        "end_at": "2026-12-28T07:11:13Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22629,
+        "opponents": [
+          {
+            "id": 126439,
+            "name": "Lynn Vision",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+          },
+          {
+            "id": 139430,
+            "name": "Wept Xyloid Melancholy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 126439,
+            "score": 2
+          },
+          {
+            "team_id": 139430,
+            "score": 0
+          }
+        ],
+        "winner_id": 126439,
+        "winner_name": "Lynn Vision",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865900,
+        "name": "Upper Bracket Final: 5S vs LVG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-29T03:06:39Z",
+        "end_at": "2026-12-29T04:53:10Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22629,
+        "opponents": [
+          {
+            "id": 138284,
+            "name": "5star",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+          },
+          {
+            "id": 126439,
+            "name": "Lynn Vision",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138284,
+            "score": 2
+          },
+          {
+            "team_id": 126439,
+            "score": 0
+          }
+        ],
+        "winner_id": 138284,
+        "winner_name": "5star",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865901,
+        "name": "Lower Bracket Semifinal: MSTAR vs WXM",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-29T05:31:00Z",
+        "end_at": "2026-12-29T07:24:38Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22629,
+        "opponents": [
+          {
+            "id": 137763,
+            "name": "Morningstar",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
+          },
+          {
+            "id": 139430,
+            "name": "Wept Xyloid Melancholy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 137763,
+            "score": 0
+          },
+          {
+            "team_id": 139430,
+            "score": 2
+          }
+        ],
+        "winner_id": 139430,
+        "winner_name": "Wept Xyloid Melancholy",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865902,
+        "name": "Lower Bracket Final: LVG vs WXM",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-30T03:07:19Z",
+        "end_at": "2026-12-30T04:49:31Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22629,
+        "opponents": [
+          {
+            "id": 126439,
+            "name": "Lynn Vision",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+          },
+          {
+            "id": 139430,
+            "name": "Wept Xyloid Melancholy",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 126439,
+            "score": 2
+          },
+          {
+            "team_id": 139430,
+            "score": 0
+          }
+        ],
+        "winner_id": 126439,
+        "winner_name": "Lynn Vision",
+        "winner_type": "Team",
+        "forfeit": false
+      },
+      {
+        "id": 1865903,
+        "name": "Grand Final: 5S vs LVG",
+        "game": "CS2",
+        "status": "finished",
+        "begin_at": "2026-12-30T05:33:33Z",
+        "end_at": "2026-12-30T07:12:42Z",
+        "league": "VOID Masters",
+        "serie": "2026",
+        "tournament": "Playoffs",
+        "tournament_id": 22629,
+        "opponents": [
+          {
+            "id": 138284,
+            "name": "5star",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png"
+          },
+          {
+            "id": 126439,
+            "name": "Lynn Vision",
+            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
+          }
+        ],
+        "results": [
+          {
+            "team_id": 138284,
+            "score": 0
+          },
+          {
+            "team_id": 126439,
+            "score": 2
+          }
+        ],
+        "winner_id": 126439,
+        "winner_name": "Lynn Vision",
+        "winner_type": "Team",
+        "forfeit": false
+      }
+    ],
     "22651": [
       {
         "id": 1872367,
@@ -12225,198 +12139,6 @@
         ],
         "winner_id": 139430,
         "winner_name": "Wept Xyloid Melancholy",
-        "winner_type": "Team",
-        "forfeit": false
-      }
-    ],
-    "22630": [
-      {
-        "id": 1865905,
-        "name": "LVG vs DQZS",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-25T03:05:33Z",
-        "end_at": "2026-12-25T04:34:50Z",
-        "league": "VOID Masters",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22630,
-        "opponents": [
-          {
-            "id": 126439,
-            "name": "Lynn Vision",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-          },
-          {
-            "id": 137523,
-            "name": "DQZS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 126439,
-            "score": 2
-          },
-          {
-            "team_id": 137523,
-            "score": 0
-          }
-        ],
-        "winner_id": 126439,
-        "winner_name": "Lynn Vision",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1865906,
-        "name": "KG vs MSTAR",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-25T07:49:12Z",
-        "end_at": "2026-12-25T10:47:51Z",
-        "league": "VOID Masters",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22630,
-        "opponents": [
-          {
-            "id": 137155,
-            "name": "Kaleido Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
-          },
-          {
-            "id": 137763,
-            "name": "Morningstar",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137155,
-            "score": 1
-          },
-          {
-            "team_id": 137763,
-            "score": 2
-          }
-        ],
-        "winner_id": 137763,
-        "winner_name": "Morningstar",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1865907,
-        "name": "Winners match: LVG vs MSTAR",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-26T03:02:55Z",
-        "end_at": "2026-12-26T04:59:41Z",
-        "league": "VOID Masters",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22630,
-        "opponents": [
-          {
-            "id": 126439,
-            "name": "Lynn Vision",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png"
-          },
-          {
-            "id": 137763,
-            "name": "Morningstar",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 126439,
-            "score": 2
-          },
-          {
-            "team_id": 137763,
-            "score": 0
-          }
-        ],
-        "winner_id": 126439,
-        "winner_name": "Lynn Vision",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1865908,
-        "name": "Elimination match: DQZS vs KG",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-26T08:03:20Z",
-        "end_at": "2026-12-26T09:14:44Z",
-        "league": "VOID Masters",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22630,
-        "opponents": [
-          {
-            "id": 137523,
-            "name": "DQZS",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137523/167px_dqzs_allmode.png"
-          },
-          {
-            "id": 137155,
-            "name": "Kaleido Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137523,
-            "score": 0
-          },
-          {
-            "team_id": 137155,
-            "score": 2
-          }
-        ],
-        "winner_id": 137155,
-        "winner_name": "Kaleido Gaming",
-        "winner_type": "Team",
-        "forfeit": false
-      },
-      {
-        "id": 1865909,
-        "name": "Decider match: MSTAR vs KG",
-        "game": "CS2",
-        "status": "finished",
-        "begin_at": "2026-12-27T03:26:07Z",
-        "end_at": "2026-12-27T05:14:57Z",
-        "league": "VOID Masters",
-        "serie": "2026",
-        "tournament": "Group A",
-        "tournament_id": 22630,
-        "opponents": [
-          {
-            "id": 137763,
-            "name": "Morningstar",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png"
-          },
-          {
-            "id": 137155,
-            "name": "Kaleido Gaming",
-            "image_url": "https://cdn-api.pandascore.co/images/team/image/137155/kaleido_gaming_2025_allmode.png"
-          }
-        ],
-        "results": [
-          {
-            "team_id": 137763,
-            "score": 2
-          },
-          {
-            "team_id": 137155,
-            "score": 0
-          }
-        ],
-        "winner_id": 137763,
-        "winner_name": "Morningstar",
         "winner_type": "Team",
         "forfeit": false
       }
