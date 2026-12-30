@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T20:39:05.322434+00:00",
-  "count": 3,
+  "updated_at": "2026-12-30T21:35:56.814308+00:00",
+  "count": 4,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFg4dUNTSjRUckZhakFfWlE5RVYxNElTdzJLYWl5amF1eEpac0NTdVlWaVFsVXZEcmFnbGw5NjBXVTM0aXh4NVZQTmo5anZuZnVvbmpXX2NHWVdrWi1nZnhmLVg4WTZRQ0pIbVpHQkYzVHUtLXFxTDA5X0ZFTDhfWHpvaFlXdFFlamxiTEg4YVFLUW5jNFR5WmR0ZHdCN3NoWjdiNWRlQWYwcjg?oc=5",
@@ -11,6 +11,16 @@
       "source": "Mix Vale",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFg4dUNTSjRUckZhakFfWlE5RVYxNElTdzJLYWl5amF1eEpac0NTdVlWaVFsVXZEcmFnbGw5NjBXVTM0aXh4NVZQTmo5anZuZnVvbmpXX2NHWVdrWi1nZnhmLVg4WTZRQ0pIbVpHQkYzVHUtLXFxTDA5X0ZFTDhfWHpvaFlXdFFlamxiTEg4YVFLUW5jNFR5WmR0ZHdCN3NoWjdiNWRlQWYwcjg?oc=5",
       "published_at": "2026-12-30T11:05:09+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOanlvZGp6UGMzbGZRMU1LVFpFSDZTNEV4aEprMVJ4TUxWOVFTUjF2bEVSdHNyVW9fcEc0YkJVYUdiai1WRlpUemppbl9OYUMwYm9sRzlNOVhvekxDZXlheUZZRXVlZGdIT08tTFVGR1F2OUo5SGxCeXQ0Yms3Q1RBbTg2YjEtdHUzOUh6VlNWWXFxWFR5ZWE1bDdNeTZEUnJNZzhocFhGTWR1dE5PRUdJYUlZU21JTG9GRk9GbG5fMWRpSVdvODJZZTFQa3VJOVFaOGIxZzJ2RmswYVBlNEE?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "Sony's QSSR upscaling improves image quality in three more PS5 games with minimal performance impact - Notebookcheck",
+      "summary": " Sony's QSSR upscaling improves image quality in three more PS5 games with minimal performance impact   Notebookcheck ",
+      "source": "Notebookcheck",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOanlvZGp6UGMzbGZRMU1LVFpFSDZTNEV4aEprMVJ4TUxWOVFTUjF2bEVSdHNyVW9fcEc0YkJVYUdiai1WRlpUemppbl9OYUMwYm9sRzlNOVhvekxDZXlheUZZRXVlZGdIT08tTFVGR1F2OUo5SGxCeXQ0Yms3Q1RBbTg2YjEtdHUzOUh6VlNWWXFxWFR5ZWE1bDdNeTZEUnJNZzhocFhGTWR1dE5PRUdJYUlZU21JTG9GRk9GbG5fMWRpSVdvODJZZTFQa3VJOVFaOGIxZzJ2RmswYVBlNEE?oc=5",
+      "published_at": "2026-12-30T10:30:00+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkdzNHZHQ0VNUjlSelBueEVuSDhEZmlYclNSZGRjVk1YcFJxOEd1cUg0MlZma0pYSTlyYXZ0UTRqdmFaY0w3Mkd4RktncEJOT081WHMwd3pyOXg5NFBfZ1V2UWpmWXZBaHVpNXlzTUphRFB4TVJvYjlBU1FmWmQwbTR5RlFxczFtTnZiWHo4MDN4VGRfRU9QaEFySjNmYXc?oc=5",
@@ -34,6 +44,6 @@
     }
   ],
   "collection_notes": [
-    "PC: HTTPError"
+    "Xbox: HTTPError"
   ]
 }
