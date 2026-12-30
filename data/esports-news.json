@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-30T18:42:53.633883+00:00",
-  "count": 5,
+  "updated_at": "2026-12-30T19:46:08.669124+00:00",
+  "count": 2,
   "items": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
-      "game": "CS2",
-      "title": "Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores - Esports Charts",
-      "summary": " Visão geral da equipe de VELQOR CS2 e estatísticas dos espectadores &nbsp;&nbsp; Esports Charts ",
-      "source": "Esports Charts",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
-      "published_at": "2026-12-29T12:53:35+00:00",
-      "image_url": null
-    },
     {
       "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
       "game": "Dota 2",
@@ -23,16 +13,6 @@
       "image_url": null
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
-      "game": "CS2",
-      "title": "Counter-Strike 2: ranking de FPS dos pros nas LANs de 2026 - games.gg",
-      "summary": " Counter-Strike 2: ranking de FPS dos pros nas LANs de 2026 &nbsp;&nbsp; games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
-      "published_at": "2026-12-28T18:17:16+00:00",
-      "image_url": null
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekU5OGVabE9icEdYVnBPVF9FQ0NIdVRTRndtZTh4a1pYdXZtR3BDaTNNUnowdDVoM0FjWmE0TkZwMFVjQW9YVUdPTkJFTnRVLTQtTzJXZG1qZTB6M01jaVF2c1Jod04tOE1ZbUo2djNaWmE0aFdvYTA2THFjYVB0T0NKQ2YxaWxELWpyb0dCVzJEbk5KS1NrWQ?oc=5",
       "game": "League of Legends",
       "title": "CBLOL 2027: Ceos tem acordo verbal para voltar à KaBuM! IDL, diz site - Mais Esports",
@@ -41,17 +21,12 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNekU5OGVabE9icEdYVnBPVF9FQ0NIdVRTRndtZTh4a1pYdXZtR3BDaTNNUnowdDVoM0FjWmE0TkZwMFVjQW9YVUdPTkJFTnRVLTQtTzJXZG1qZTB6M01jaVF2c1Jod04tOE1ZbUo2djNaWmE0aFdvYTA2THFjYVB0T0NKQ2YxaWxELWpyb0dCVzJEbk5KS1NrWQ?oc=5",
       "published_at": "2026-12-28T17:05:09+00:00",
       "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
-      "game": "CS2",
-      "title": "Rush vence a ALKA Gaming por 2 a 0 e é campeã da Liga Série A de CS2 - FiiBrasil",
-      "summary": " Rush vence a ALKA Gaming por 2 a 0 e é campeã da Liga Série A de CS2 &nbsp;&nbsp; FiiBrasil ",
-      "source": "FiiBrasil",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UOU5Ob0tERzF3WWE1LXBoVUFOaFB3OGNuN3VZaXMwSUJ0WFkyeEdDdk1zVEI0UUwxVW1XZnIxMHNXdnJaLUJtSDY1bHFEcFdjd2o1SXhhc2pYbFY3RkZKTWFXcGdaV3FzUUNpWXdJMA?oc=5",
-      "published_at": "2026-12-28T12:39:27+00:00",
-      "image_url": null
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "CS2: HTTPError",
+    "CS2: HTTPError",
+    "Valorant: HTTPError",
+    "PUBG: Battlegrounds: HTTPError"
+  ]
 }

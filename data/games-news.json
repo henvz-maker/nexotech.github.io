@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:43:04.987889+00:00",
+  "updated_at": "2026-12-30T19:46:17.773188+00:00",
   "count": 4,
   "items": [
     {
@@ -43,5 +43,7 @@
       "published_at": "2026-12-28T21:10:00+00:00"
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "PlayStation: HTTPError"
+  ]
 }
