@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-30T00:48:46.173946+00:00",
-  "count": 11,
+  "updated_at": "2026-12-30T01:56:27.458554+00:00",
+  "count": 12,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWtHWnBsTjJLWHhMYWNKa0lMWC1xVnB5RmgyV2p2U01nYUVycW9NMm5ELTlUc200RzktNnFvZGxpQXVqT3pOOWIyT0pLczFuRFFIV0w5THdWS0pmM3lNTEk4dGhjbzczdDd2cWFUdzJXamZLaWhmMmsybHhIX00yMDk3VFRqQi0yT3VGTWRfVkx5RFljdUtERVVYMHZzVUxBY3d1UkFmSU5Pa2hzSVN2LUQ1VXhSajlDdEIzRmhNb0M3QQ?oc=5",
+      "platform": "Nintendo",
+      "game": "Nintendo",
+      "title": "Final Fantasy Tactics terá novidades reveladas em 2027",
+      "excerpt": "Diretor do jogo afirma que novo conteúdo será apresentado em 2027, sem detalhar o que vem por aí.",
+      "body": "O diretor de Final Fantasy Tactics afirmou que um novo conteúdo para o jogo será revelado em 2027. Não foram divulgados detalhes sobre o material.",
+      "source": "My Nintendo News",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWtHWnBsTjJLWHhMYWNKa0lMWC1xVnB5RmgyV2p2U01nYUVycW9NMm5ELTlUc200RzktNnFvZGxpQXVqT3pOOWIyT0pLczFuRFFIV0w5THdWS0pmM3lNTEk4dGhjbzczdDd2cWFUdzJXamZLaWhmMmsybHhIX00yMDk3VFRqQi0yT3VGTWRfVkx5RFljdUtERVVYMHZzVUxBY3d1UkFmSU5Pa2hzSVN2LUQ1VXhSajlDdEIzRmhNb0M3QQ?oc=5",
+      "publisher_url": "https://mynintendonews.com/2026/12/29/final-fantasy-tactics-director-says-they-will-reveal-new-content-for-the-game-in-2027/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-29T12:10:55+00:00",
+      "generated_at": "2026-12-30T01:56:27.458473+00:00",
+      "image_url": "https://i0.wp.com/mynintendonews.com/wp-content/uploads/2025/06/final_fantasy_tactics.png?fit=1088%2C612&ssl=1",
+      "image_credit": "My Nintendo News",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkdzNHZHQ0VNUjlSelBueEVuSDhEZmlYclNSZGRjVk1YcFJxOEd1cUg0MlZma0pYSTlyYXZ0UTRqdmFaY0w3Mkd4RktncEJOT081WHMwd3pyOXg5NFBfZ1V2UWpmWXZBaHVpNXlzTUphRFB4TVJvYjlBU1FmWmQwbTR5RlFxczFtTnZiWHo4MDN4VGRfRU9QaEFySjNmYXc?oc=5",
       "platform": "Nintendo",
