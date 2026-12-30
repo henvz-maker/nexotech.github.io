@@ -1,8 +1,136 @@
 {
-  "updated_at": "2026-12-30T02:34:49.660351+00:00",
+  "updated_at": "2026-12-30T03:31:19.318476+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1865902,
+      "game": "CS2",
+      "name": "Lower Bracket Final: LVG vs WXM",
+      "status": "running",
+      "begin_at": "2026-12-30T03:07:19Z",
+      "scheduled_at": "2026-12-30T03:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 126439,
+          "name": "Lynn Vision",
+          "acronym": "LVG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126439/800px_lynn_vision_gaming_2024_allmode.png",
+          "players": [
+            {
+              "id": 24434,
+              "name": "z4kr",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/24434/mitsuha_in_wesg_2019_greater_china.png",
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 24435,
+              "name": "Westmelon",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 26541,
+              "name": "Starry",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 47577,
+              "name": "EmiliaQAQ",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 48423,
+              "name": "C4LLM3SU3",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139430,
+          "name": "Wept Xyloid Melancholy",
+          "acronym": "WXM",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139430/6a66a6d0ae0b5265817340.png",
+          "players": [
+            {
+              "id": 68472,
+              "name": "Genxiu",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68473,
+              "name": "1romma",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68474,
+              "name": "outccc",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68475,
+              "name": "Kinatie",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 68476,
+              "name": "Currant",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 69239,
+              "name": "Liesr",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 126439,
+          "score": 0
+        },
+        {
+          "team_id": 139430,
+          "score": 0
+        }
+      ],
+      "league": "VOID Masters",
+      "serie": "2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "ru",
+          "main": true,
+          "url": "https://www.twitch.tv/lamm1k"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
