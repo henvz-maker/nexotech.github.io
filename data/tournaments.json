@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T21:06:45.295899+00:00",
+  "updated_at": "2026-12-30T22:04:46.544309+00:00",
   "provider": "PandaScore",
   "count": 27,
   "tournaments": [
@@ -531,7 +531,7 @@
       "serie": "Challenger season 1 2027",
       "location": null,
       "venue": null,
-      "team_count": 4,
+      "team_count": 8,
       "teams": [
         {
           "id": 3248,
@@ -542,11 +542,35 @@
           "players": []
         },
         {
+          "id": 126269,
+          "name": "madlikewizards",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126269/madlikewizards.png",
+          "location": "AU",
+          "players": []
+        },
+        {
+          "id": 133900,
+          "name": "The Huns Esports",
+          "acronym": "THE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png",
+          "location": "MN",
+          "players": []
+        },
+        {
           "id": 134264,
           "name": "Chinggis Warriors",
           "acronym": "CW",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png",
           "location": "MN",
+          "players": []
+        },
+        {
+          "id": 137763,
+          "name": "Morningstar",
+          "acronym": "MSTAR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137763/morningstar_allmode.png",
+          "location": "CN",
           "players": []
         },
         {
@@ -563,6 +587,14 @@
           "acronym": "5S",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
           "location": "MN",
+          "players": []
+        },
+        {
+          "id": 139702,
+          "name": "Avengers",
+          "acronym": "AVG",
+          "image_url": null,
+          "location": "CN",
           "players": []
         }
       ],
@@ -1948,7 +1980,7 @@
       "description": null
     }
   ],
-  "finished_count": 83,
+  "finished_count": 82,
   "finished_tournaments": [
     {
       "id": 22629,
@@ -8064,60 +8096,6 @@
       "live_supported": false,
       "url": null,
       "winner_id": null,
-      "winner_type": "Team",
-      "image_url": null,
-      "league_image_url": null,
-      "serie_image_url": null,
-      "game_image_url": null,
-      "format": null,
-      "description": null,
-      "match_count": 0
-    },
-    {
-      "id": 22645,
-      "name": "Group A",
-      "slug": "cs-go-punto-gamers-cup-2026-group-a",
-      "game": "CS2",
-      "status": "finished",
-      "begin_at": "2026-12-13T19:00:00Z",
-      "end_at": "2026-12-14T00:15:00Z",
-      "prizepool": null,
-      "tier": "d",
-      "league": "Punto Gamers Cup",
-      "serie": "Closed Qualifier season 2 2026",
-      "location": null,
-      "venue": null,
-      "team_count": 3,
-      "teams": [
-        {
-          "id": 126709,
-          "name": "9z",
-          "acronym": "9z",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126709/9z_team_2024_lightmode.png",
-          "location": "AR",
-          "players": []
-        },
-        {
-          "id": 139752,
-          "name": "PAPAGAIO",
-          "acronym": "PPG",
-          "image_url": null,
-          "location": "",
-          "players": []
-        },
-        {
-          "id": 139753,
-          "name": " Villa San Carlos Team",
-          "acronym": "VSC",
-          "image_url": null,
-          "location": "",
-          "players": []
-        }
-      ],
-      "has_bracket": false,
-      "live_supported": false,
-      "url": null,
-      "winner_id": 126709,
       "winner_type": "Team",
       "image_url": null,
       "league_image_url": null,
