@@ -1,8 +1,93 @@
 {
-  "updated_at": "2026-12-30T08:36:56.990597+00:00",
+  "updated_at": "2026-12-30T09:28:56.601069+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1903121,
+      "game": "CS2",
+      "name": "Round 1 match 5: TOOBISIE vs BALU TEAM",
+      "status": "running",
+      "begin_at": "2026-12-30T09:08:05Z",
+      "scheduled_at": "2026-12-30T09:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 139844,
+          "name": "TOOBISIE",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        },
+        {
+          "id": 139738,
+          "name": "BALU TEAM",
+          "acronym": null,
+          "image_url": null,
+          "players": [
+            {
+              "id": 67774,
+              "name": "shixiteo",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 67775,
+              "name": "wiselord",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 67791,
+              "name": "Hammer",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 68245,
+              "name": "Donto",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 69358,
+              "name": "tentaxz",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 139844,
+          "score": 0
+        },
+        {
+          "team_id": 139738,
+          "score": 0
+        }
+      ],
+      "league": "United21",
+      "serie": "Christmas Cup season 2 2026",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/united21_en"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
