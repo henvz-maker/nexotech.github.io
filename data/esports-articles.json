@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-30T01:56:17.763222+00:00",
-  "count": 40,
+  "updated_at": "2026-12-30T02:48:50.363933+00:00",
+  "count": 41,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
+      "game": "Valorant",
+      "title": "VALORANT: Quais equipes já se classificaram ao Champions? - Pichau Arena",
+      "excerpt": "VALORANT: Quais equipes já se classificaram ao Champions? Pichau Arena",
+      "body": "VALORANT: Quais equipes já se classificaram ao Champions? Pichau Arena\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "Pichau Arena",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1RTVXNxeTBkWF9lVVdsNWpGcHI4RmdpLXhkRnZCWEEwcnNtNzVjbFlZRTdGTjREZkZ2aE96dGZmY2dsRjZyR3NMSmVLN054RUh0OGYzSG9ERFp0ZFRVOF9naTdKaFExbTdNOHNIWEVOMXFrTG9KTmZZSUhYaUstcw?oc=5",
+      "publisher_url": "https://www.pichauarena.com.br/valorant/equipes-classificaram-ao-champions/",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-27T09:35:02+00:00",
+      "generated_at": "2026-12-30T02:48:50.363456+00:00",
+      "image_url": "https://www.pichauarena.com.br/wp-content/uploads/2026/08/Paper_Rex_VALORANT_VCT_2026_Pacific_Stage_2-768x512.webp",
+      "image_credit": "Pichau Arena"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
       "game": "CS2",
