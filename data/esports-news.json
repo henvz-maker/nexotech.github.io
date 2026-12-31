@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T17:41:36.778226+00:00",
-  "count": 6,
+  "updated_at": "2026-12-31T18:41:09.698565+00:00",
+  "count": 4,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
@@ -10,16 +10,6 @@
       "source": "Flow Games",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
       "published_at": "2026-12-31T02:52:53+00:00",
-      "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bzZSNXRSN1lBTGZwOFRXQldxdlgwMEJIMWFPVHF0a2xMWUJlZlptOUpNb1pHRVd1STlHbHpJMzhRbFRzUXdqVVc1dm0tYzNoOEJGSlFHWC15YlI1?oc=5",
-      "game": "Rainbow Six Siege",
-      "title": "Visão geral da equipe de Aquila Esports Rainbow 6 (Aquila) e estatísticas dos espectadores - Esports Charts",
-      "summary": " Visão geral da equipe de Aquila Esports Rainbow 6 (Aquila) e estatísticas dos espectadores &nbsp;&nbsp; Esports Charts ",
-      "source": "Esports Charts",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bzZSNXRSN1lBTGZwOFRXQldxdlgwMEJIMWFPVHF0a2xMWUJlZlptOUpNb1pHRVd1STlHbHpJMzhRbFRzUXdqVVc1dm0tYzNoOEJGSlFHWC15YlI1?oc=5",
-      "published_at": "2026-12-30T19:00:24+00:00",
       "image_url": null
     },
     {
@@ -51,20 +41,10 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
       "published_at": "2026-12-28T20:20:29+00:00",
       "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
-      "game": "CS2",
-      "title": "Counter-Strike 2: ranking de FPS dos pros nas LANs de 2026 - games.gg",
-      "summary": " Counter-Strike 2: ranking de FPS dos pros nas LANs de 2026 &nbsp;&nbsp; games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV20wOXVUdkc3Q1F4aWhuX2s3a2dyMUNZVFhmYjZBTkRTLUVYejMzVTl4alY5MFpkZ0VXMHUyZS1Ya05PaDgtS09Td2VWbkhlTkpfMTdRSUNGMnlDR3VCdG5hQTFBQ3BRQmk4UkpUSlROV2QzcnN2MFBZNDRNSlo3aWZPSkVrbklFVnN3NER2bFRTVmJHZnNNNnh3WVJMXzlDMXRYYmxRZDQ?oc=5",
-      "published_at": "2026-12-28T18:17:16+00:00",
-      "image_url": null
     }
   ],
   "collection_notes": [
-    "League of Legends: HTTPError",
-    "PUBG: Battlegrounds: HTTPError"
+    "Valorant: HTTPError",
+    "Rainbow Six Siege: HTTPError"
   ]
 }
