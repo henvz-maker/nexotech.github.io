@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-31T19:40:00.321326+00:00",
-  "count": 46,
+  "updated_at": "2026-12-31T20:34:31.927119+00:00",
+  "count": 47,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
+      "game": "CS2",
+      "title": "FURIA, MIBR e paiN no balanço brasileiro de CS2 em 2026",
+      "excerpt": "Retrospectiva da Pichau Arena destaca as três equipes em mundiais.",
+      "body": "A Pichau Arena publicou um balanço do cenário brasileiro de CS2 em 2026, com destaque para FURIA, MIBR e paiN nos mundiais.",
+      "source": "Pichau Arena",
+      "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
+      "publisher_url": "https://www.pichauarena.com.br/csgo/cs2/cenario-brasileiro-2026/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-31T20:00:19+00:00",
+      "generated_at": "2026-12-31T20:34:31.926663+00:00",
+      "image_url": "https://www.pichauarena.com.br/wp-content/uploads/2026/12/kscerato-fallen-FURIA-major-cs2-2026-768x512.webp",
+      "image_credit": "Pichau Arena"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bzZSNXRSN1lBTGZwOFRXQldxdlgwMEJIMWFPVHF0a2xMWUJlZlptOUpNb1pHRVd1STlHbHpJMzhRbFRzUXdqVVc1dm0tYzNoOEJGSlFHWC15YlI1?oc=5",
       "game": "Rainbow Six Siege",

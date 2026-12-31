@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-31T19:39:50.178340+00:00",
-  "count": 4,
+  "updated_at": "2026-12-31T20:34:15.844937+00:00",
+  "count": 5,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
+      "game": "CS2",
+      "title": "Balanço do cenário brasileiro de CS2 em 2026: FURIA, MIBR e Pain nos mundiais - Pichau Arena",
+      "summary": " Balanço do cenário brasileiro de CS2 em 2026: FURIA, MIBR e Pain nos mundiais &nbsp;&nbsp; Pichau Arena ",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
+      "published_at": "2026-12-31T20:00:19+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
+      "game": "CS2",
+      "title": "Odyssey Cup 2026 é o torneio da Samsung de CS 2 - Flow Games",
+      "summary": " Odyssey Cup 2026 é o torneio da Samsung de CS 2 &nbsp;&nbsp; Flow Games ",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
+      "published_at": "2026-12-31T02:52:53+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bzZSNXRSN1lBTGZwOFRXQldxdlgwMEJIMWFPVHF0a2xMWUJlZlptOUpNb1pHRVd1STlHbHpJMzhRbFRzUXdqVVc1dm0tYzNoOEJGSlFHWC15YlI1?oc=5",
       "game": "Rainbow Six Siege",
@@ -30,16 +50,6 @@
       "source": "Esports Charts",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
       "published_at": "2026-12-29T12:53:35+00:00",
-      "image_url": null
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
-      "game": "Dota 2",
-      "title": "Dota 2 IESF WEC 2026: resultados e ouro da Indonésia - games.gg",
-      "summary": " Dota 2 IESF WEC 2026: resultados e ouro da Indonésia &nbsp;&nbsp; games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTXFpeWVwb0hhRjVWMVJNOWgyc0s3a012N2l6QTlZVnBmMFdhbWV0MTRkWnpLUS1JaHJBWmpLcnFsTmVvM1BBXzZZa0RJVWRfQlAwQmQ5RHV0dlU2UFBXX25kTkhkZzlfSTVpcFlpaXgtVXVFSm9rZl84YUV6b3J5Zlp6U1prd0hZT1ZiOWF1eklkcnA4OW13QUNR?oc=5",
-      "published_at": "2026-12-28T20:20:29+00:00",
       "image_url": null
     }
   ],
