@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:11:45.939227+00:00",
+  "updated_at": "2026-12-31T09:18:15.167407+00:00",
   "count": 2,
   "items": [
     {
@@ -23,5 +23,8 @@
       "published_at": "2026-12-28T21:10:00+00:00"
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "PC: HTTPError",
+    "PC: HTTPError"
+  ]
 }
