@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:56:10.926483+00:00",
+  "updated_at": "2026-12-31T23:30:56.102653+00:00",
   "provider": "PandaScore",
   "count": 0,
   "matches": [],
@@ -18,5 +18,31 @@
       }
     ]
   },
-  "errors": []
+  "errors": [
+    {
+      "game": "CS2",
+      "error": "HTTP 401",
+      "detail": "{\"error\":\"Invalid credentials\"}"
+    },
+    {
+      "game": "League of Legends",
+      "error": "HTTP 508",
+      "detail": "Resource Limit Reached"
+    },
+    {
+      "game": "Valorant",
+      "error": "HTTP 401",
+      "detail": "{\"error\":\"Invalid credentials\"}"
+    },
+    {
+      "game": "Dota 2",
+      "error": "HTTP 401",
+      "detail": "{\"error\":\"Invalid credentials\"}"
+    },
+    {
+      "game": "PUBG: Battlegrounds",
+      "error": "HTTP 401",
+      "detail": "{\"error\":\"Invalid credentials\"}"
+    }
+  ]
 }
