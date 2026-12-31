@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-31T16:43:57.707165+00:00",
-  "count": 14,
+  "updated_at": "2026-12-31T17:41:57.798885+00:00",
+  "count": 15,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
+      "platform": "Nintendo",
+      "game": "Nintendo",
+      "title": "SteamOS recebe atualização voltada a desempenho e controles",
+      "excerpt": "Título da fonte aponta novidades para framerate e controles no SteamOS.",
+      "body": "O SteamOS ganhou uma atualização relacionada ao framerate e aos controles. O título da fonte não informa detalhes sobre as mudanças.",
+      "source": "Flow Games",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
+      "publisher_url": "https://flowgames.gg:2096/steamos-atualizacao-framerate-59-4-deck-remote-play/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-31T08:15:35+00:00",
+      "generated_at": "2026-12-31T17:41:57.798792+00:00",
+      "image_url": "https://flowgames.gg/wp-content/uploads/2024/12/SteamOS.jpg",
+      "image_credit": "Flow Games",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOanlvZGp6UGMzbGZRMU1LVFpFSDZTNEV4aEprMVJ4TUxWOVFTUjF2bEVSdHNyVW9fcEc0YkJVYUdiai1WRlpUemppbl9OYUMwYm9sRzlNOVhvekxDZXlheUZZRXVlZGdIT08tTFVGR1F2OUo5SGxCeXQ0Yms3Q1RBbTg2YjEtdHUzOUh6VlNWWXFxWFR5ZWE1bDdNeTZEUnJNZzhocFhGTWR1dE5PRUdJYUlZU21JTG9GRk9GbG5fMWRpSVdvODJZZTFQa3VJOVFaOGIxZzJ2RmswYVBlNEE?oc=5",
       "platform": "PlayStation",
