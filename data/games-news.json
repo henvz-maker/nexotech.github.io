@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T00:46:09.833110+00:00",
+  "updated_at": "2026-12-31T01:54:14.197217+00:00",
   "count": 3,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONFg4dUNTSjRUckZhakFfWlE5RVYxNElTdzJLYWl5amF1eEpac0NTdVlWaVFsVXZEcmFnbGw5NjBXVTM0aXh4NVZQTmo5anZuZnVvbmpXX2NHWVdrWi1nZnhmLVg4WTZRQ0pIbVpHQkYzVHUtLXFxTDA5X0ZFTDhfWHpvaFlXdFFlamxiTEg4YVFLUW5jNFR5WmR0ZHdCN3NoWjdiNWRlQWYwcjg?oc=5",
-      "platform": "Nintendo",
-      "game": "Nintendo",
+      "platform": "PlayStation",
+      "game": "PlayStation",
       "title": "Dragon Quest Monsters lançado em 2026 ganha update grátis em janeiro - Mix Vale",
       "summary": " Dragon Quest Monsters lançado em 2026 ganha update grátis em janeiro   Mix Vale ",
       "source": "Mix Vale",
@@ -24,8 +24,8 @@
     },
     {
       "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMXZHTFlnUHFWWGRtNTFSUU9lN1JQQzJzYURFS1YzZWhyWXRpdU9xRm5uendMSVRaS1VFNy1mOWh6ZnktZHVoYWVqQ3VVUGVtU2V0VDA2aGk0NUZFdkxqandid2pTazd6WGctVl9HbnBydnFLeS1Bc0tnbkFYOGZ1OFlNcXkxLV9PQzBwUmNHMkcxbFd3SWJaNHp4dEg0bjc1TFRWc1dkT1Z0eDlKeHRDbmpIdUIzZUVEdEJ0TXRSR2FzQjlGb1JncA?oc=5",
-      "platform": "Nintendo",
-      "game": "Nintendo",
+      "platform": "PlayStation",
+      "game": "PlayStation",
       "title": "PS5 jailbreak reaches Sony's latest 14.42 firmware as nexHEN v1.50 adds full support - Notebookcheck",
       "summary": " PS5 jailbreak reaches Sony's latest 14.42 firmware as nexHEN v1.50 adds full support   Notebookcheck ",
       "source": "Notebookcheck",
@@ -33,9 +33,5 @@
       "published_at": "2026-12-28T21:10:00+00:00"
     }
   ],
-  "collection_notes": [
-    "PC: HTTPError",
-    "PlayStation: HTTPError",
-    "Xbox: HTTPError"
-  ]
+  "collection_notes": []
 }
