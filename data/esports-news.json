@@ -1,17 +1,7 @@
 {
-  "updated_at": "2026-12-31T09:18:03.645378+00:00",
-  "count": 6,
+  "updated_at": "2026-12-31T10:18:03.376189+00:00",
+  "count": 5,
   "items": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRnVPNktKbk5rT2JwNFJKRU5YbF9zd3JqT18wbll5eHlxT2p3TEhURFMxa19UNWM2aEN4aTZoRzQxaXVFTjNVTzBnZS1QbGk1SXZpbVN6c0lfUVRZb1dXUEVmZ2c1Tmt2OVBFZDQxallFSTdUVE1DYU41ZW53ZDAzSVEwTnRMYUU0X1J1TENIV3pNaFJkNzdxNk5YUTNuNmFmLXExbGxSTmJhbXFzNm5kUlpzMDM1dW1RV3R4MEUtRdIBxAFBVV95cUxOWktXbHJ6dHBFdHVjOTlWcGhwVmtDQkJMTmxJU1cxS1Fpb2o4SU16Wkx3TU9zRlNGOGx3bFJyRWR3QVJZeEdUWGZDengxa1NWVWZ2SGhiUllKNlI3TFFDVm16NmQwTW5YaDZQT0pxdlFvUVVZMHZsaGd5UmVHcGl6cVNTbE5WZmh2M0U4eUZQZTJiSC1wZ2FESW0tcFcwQ1VZS2RjNlEyMlVJaUVBdVBKbmdzbVc0ekNGdExVMG01WUFfaGpE?oc=5",
-      "game": "CS2",
-      "title": "Counter-Strike 2 e EA SPORTS FC 27 lideram os mais vendidos do Steam no Brasil - Gamers & Games",
-      "summary": " Counter-Strike 2 e EA SPORTS FC 27 lideram os mais vendidos do Steam no Brasil &nbsp;&nbsp; Gamers & Games ",
-      "source": "Gamers & Games",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRnVPNktKbk5rT2JwNFJKRU5YbF9zd3JqT18wbll5eHlxT2p3TEhURFMxa19UNWM2aEN4aTZoRzQxaXVFTjNVTzBnZS1QbGk1SXZpbVN6c0lfUVRZb1dXUEVmZ2c1Tmt2OVBFZDQxallFSTdUVE1DYU41ZW53ZDAzSVEwTnRMYUU0X1J1TENIV3pNaFJkNzdxNk5YUTNuNmFmLXExbGxSTmJhbXFzNm5kUlpzMDM1dW1RV3R4MEUtRdIBxAFBVV95cUxOWktXbHJ6dHBFdHVjOTlWcGhwVmtDQkJMTmxJU1cxS1Fpb2o4SU16Wkx3TU9zRlNGOGx3bFJyRWR3QVJZeEdUWGZDengxa1NWVWZ2SGhiUllKNlI3TFFDVm16NmQwTW5YaDZQT0pxdlFvUVVZMHZsaGd5UmVHcGl6cVNTbE5WZmh2M0U4eUZQZTJiSC1wZ2FESW0tcFcwQ1VZS2RjNlEyMlVJaUVBdVBKbmdzbVc0ekNGdExVMG01WUFfaGpE?oc=5",
-      "published_at": "2026-12-30T15:15:38+00:00",
-      "image_url": null
-    },
     {
       "id": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jcmE2bExEdG53S05mTjNBLWo1V1RJVHlJMkxJcUhJU1l3SkIxZ3A0aW9MS3A0dWlhLXRGcnVuSXJlaUdXSHFFYWJncnZfTkEtLVVv?oc=5",
       "game": "CS2",
@@ -63,5 +53,7 @@
       "image_url": null
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "CS2: HTTPError"
+  ]
 }
