@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T20:34:15.844937+00:00",
-  "count": 5,
+  "updated_at": "2026-12-31T21:31:56.981128+00:00",
+  "count": 6,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
@@ -10,6 +10,16 @@
       "source": "Pichau Arena",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
       "published_at": "2026-12-31T20:00:19+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
+      "game": "CS2",
+      "title": "Data dos principais campeonatos de esports de 2027 - Mais Esports",
+      "summary": " Data dos principais campeonatos de esports de 2027 &nbsp;&nbsp; Mais Esports ",
+      "source": "Mais Esports",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
+      "published_at": "2026-12-31T18:54:41+00:00",
       "image_url": null
     },
     {
@@ -53,5 +63,7 @@
       "image_url": null
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "PUBG: Battlegrounds: HTTPError"
+  ]
 }

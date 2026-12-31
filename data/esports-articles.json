@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-31T20:34:31.927119+00:00",
-  "count": 47,
+  "updated_at": "2026-12-31T21:32:11.716944+00:00",
+  "count": 48,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
+      "game": "CS2",
+      "title": "Data dos principais campeonatos de esports de 2027 - Mais Esports",
+      "excerpt": "Data dos principais campeonatos de esports de 2027 Mais Esports",
+      "body": "Data dos principais campeonatos de esports de 2027 Mais Esports\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "Mais Esports",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
+      "publisher_url": "https://maisesports.com.br/data-dos-principais-campeonatos-de-esports-de-2027",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-31T18:54:41+00:00",
+      "generated_at": "2026-12-31T21:32:11.716624+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Counter-Strike_Global_Offensive.svg/1280px-Counter-Strike_Global_Offensive.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "by GeMet, with help from Sertion. — Public domain",
+      "image_origin": "Wikimedia Commons",
+      "image_license": "Public domain",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike_Global_Offensive.svg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
       "game": "CS2",
