@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-31T18:41:09.698565+00:00",
+  "updated_at": "2026-12-31T19:39:50.178340+00:00",
   "count": 4,
   "items": [
     {
-      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
-      "game": "CS2",
-      "title": "Odyssey Cup 2026 é o torneio da Samsung de CS 2 - Flow Games",
-      "summary": " Odyssey Cup 2026 é o torneio da Samsung de CS 2 &nbsp;&nbsp; Flow Games ",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
-      "published_at": "2026-12-31T02:52:53+00:00",
+      "id": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bzZSNXRSN1lBTGZwOFRXQldxdlgwMEJIMWFPVHF0a2xMWUJlZlptOUpNb1pHRVd1STlHbHpJMzhRbFRzUXdqVVc1dm0tYzNoOEJGSlFHWC15YlI1?oc=5",
+      "game": "Rainbow Six Siege",
+      "title": "Visão geral da equipe de Aquila Esports Rainbow 6 (Aquila) e estatísticas dos espectadores - Esports Charts",
+      "summary": " Visão geral da equipe de Aquila Esports Rainbow 6 (Aquila) e estatísticas dos espectadores &nbsp;&nbsp; Esports Charts ",
+      "source": "Esports Charts",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91bzZSNXRSN1lBTGZwOFRXQldxdlgwMEJIMWFPVHF0a2xMWUJlZlptOUpNb1pHRVd1STlHbHpJMzhRbFRzUXdqVVc1dm0tYzNoOEJGSlFHWC15YlI1?oc=5",
+      "published_at": "2026-12-30T19:00:24+00:00",
       "image_url": null
     },
     {
@@ -43,8 +43,5 @@
       "image_url": null
     }
   ],
-  "collection_notes": [
-    "Valorant: HTTPError",
-    "Rainbow Six Siege: HTTPError"
-  ]
+  "collection_notes": []
 }
