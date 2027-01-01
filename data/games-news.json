@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:21:04.199586+00:00",
+  "updated_at": "2027-01-01T10:20:06.490047+00:00",
   "count": 3,
   "items": [
     {
@@ -33,5 +33,7 @@
       "published_at": "2026-12-28T21:10:00+00:00"
     }
   ],
-  "collection_notes": []
+  "collection_notes": [
+    "Nintendo: HTTPError"
+  ]
 }
