@@ -1,7 +1,26 @@
 {
-  "updated_at": "2027-01-01T13:30:31.703620+00:00",
-  "count": 49,
+  "updated_at": "2027-01-01T14:46:07.081622+00:00",
+  "count": 50,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmNEMG14NjBmeWNGU2FPazgtbDVQaTBsNlRIV0lXcHNDaXVRVGg5VkVZYmZrcHNNMmxxVHpkZWN6RTJNdjREcjM3VHUyZm9FOG4tVXVNY1pFekhvVFBWdE5MWVZWNkVBT0xvU1dGZ0NBS2NTc0FmYlJPZ01GLXhKVmdjQzE1ZVhnOFk1bmlETmYyMk9UalpRejhBbXZyZE9EOHBQT0w5UWlqek5iVnc?oc=5",
+      "game": "CS2",
+      "title": "Mais Esports destaca títulos mundiais do Brasil nos esports em 2026",
+      "excerpt": "A chamada cita CS2, VALORANT e Candy Crush entre os jogos abordados.",
+      "body": "O Mais Esports publicou uma chamada sobre títulos mundiais do Brasil nos esports em 2026. O título menciona CS2, VALORANT e Candy Crush, sem detalhar os resultados.",
+      "source": "Mais Esports",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmNEMG14NjBmeWNGU2FPazgtbDVQaTBsNlRIV0lXcHNDaXVRVGg5VkVZYmZrcHNNMmxxVHpkZWN6RTJNdjREcjM3VHUyZm9FOG4tVXVNY1pFekhvVFBWdE5MWVZWNkVBT0xvU1dGZ0NBS2NTc0FmYlJPZ01GLXhKVmdjQzE1ZVhnOFk1bmlETmYyMk9UalpRejhBbXZyZE9EOHBQT0w5UWlqek5iVnc?oc=5",
+      "publisher_url": "https://maisesports.com.br/cs2-valorant-candy-crush-confira-os-titulos-mundiais-do-brasil-nos-esports-em-2026",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2027-01-01T14:31:25+00:00",
+      "generated_at": "2027-01-01T14:46:07.081211+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Counter-Strike_Global_Offensive.svg/1280px-Counter-Strike_Global_Offensive.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "by GeMet, with help from Sertion. — Public domain",
+      "image_origin": "Wikimedia Commons",
+      "image_license": "Public domain",
+      "image_page": "https://commons.wikimedia.org/wiki/File:Counter-Strike_Global_Offensive.svg"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1R0YmlJNjZnWmNhb3RReVVBUTM5QzNmZjhTYllFU3RHSE54LWptZ28wbkpTelBjMnM1Zl9xRkxEeFRBa3dKdG1wWFpQaEJwYm9Wb3ZTaHQtQVhveWNndE5XQVNCRjVnZFVxdE5XSnZYX3hDOUF1aEpkZ2VYM05hUjVXMA?oc=5",
       "game": "League of Legends",
