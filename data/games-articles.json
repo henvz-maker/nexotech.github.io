@@ -1,7 +1,25 @@
 {
-  "updated_at": "2027-01-01T04:57:49.408312+00:00",
-  "count": 15,
+  "updated_at": "2027-01-01T05:53:29.896469+00:00",
+  "count": 16,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0pfaTRVbXRVYzhKd25JSjl6Q3M3ZGVKNFV5ZV9KenNubDBzdVUzNkJRWGFRVmhzNDdZWElFYkN3d3dUQUtibGxtRlo2RzU0NmJNTE5BVWxXczN3aFZDenZDZlNXMFRQYklILUllbHdSZkJCNWNZUDVZRWZhdXRhTWRfQW9ORS1ydHNEZEdhbw?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "Sauron será chefe de Fortnite em 31 de dezembro, diz título do Notebookcheck",
+      "excerpt": "O título do Notebookcheck informa que a Epic definiu Sauron como chefe de Fortnite para 31 de dezembro.",
+      "body": "Segundo o título publicado pelo Notebookcheck, a Epic definiu Sauron como chefe de Fortnite para 31 de dezembro.",
+      "source": "Notebookcheck",
+      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0pfaTRVbXRVYzhKd25JSjl6Q3M3ZGVKNFV5ZV9KenNubDBzdVUzNkJRWGFRVmhzNDdZWElFYkN3d3dUQUtibGxtRlo2RzU0NmJNTE5BVWxXczN3aFZDenZDZlNXMFRQYklILUllbHdSZkJCNWNZUDVZRWZhdXRhTWRfQW9ORS1ydHNEZEdhbw?oc=5",
+      "publisher_url": "https://www.notebookcheck.net/Epic-sets-Fortnite-Sauron-boss-for-Dec-31.1492118.0.html",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2026-12-30T13:25:00+00:00",
+      "generated_at": "2027-01-01T05:53:29.896390+00:00",
+      "image_url": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Fortnite-x-The-Lord-of-the-Rings.jpg",
+      "image_credit": "Notebookcheck",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
       "platform": "Nintendo",
