@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T10:20:06.490047+00:00",
-  "count": 3,
+  "updated_at": "2027-01-01T11:14:58.057529+00:00",
+  "count": 4,
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
@@ -11,6 +11,16 @@
       "source": "Flow Games",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
       "published_at": "2026-12-31T08:15:35+00:00"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkp0NHRldWJSZnp0Z1RBemNNd1JJQjEzVm9sZ0xIZlZscWYzOTFtNU1BaWR0REFxWkVMcmZtRFpwRGMzd1JnT3p1eVRlTTRzUE96N2FLMGJsX1BLbWFPSnpGYW1sSlEycEhsbUsxc1pHLUhrUWVGMmpjcW1TTDJkdU1NU0NCQWl4UHJ4dUkwdEZsZzJKUUdoakpQeHV5NjdWLXI4V3JxbVdjVm03NG5XVmJqbw?oc=5",
+      "platform": "PC",
+      "game": "PC",
+      "title": "Path of Exile 2 1.0: data de lançamento, horários e download grátis - games.gg",
+      "summary": " Path of Exile 2 1.0: data de lançamento, horários e download grátis   games.gg ",
+      "source": "games.gg",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkp0NHRldWJSZnp0Z1RBemNNd1JJQjEzVm9sZ0xIZlZscWYzOTFtNU1BaWR0REFxWkVMcmZtRFpwRGMzd1JnT3p1eVRlTTRzUE96N2FLMGJsX1BLbWFPSnpGYW1sSlEycEhsbUsxc1pHLUhrUWVGMmpjcW1TTDJkdU1NU0NCQWl4UHJ4dUkwdEZsZzJKUUdoakpQeHV5NjdWLXI4V3JxbVdjVm03NG5XVmJqbw?oc=5",
+      "published_at": "2026-12-30T08:31:03+00:00"
     },
     {
       "id": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQaVl0SGxUUFZrQXJVNW9rZXZEV3RpckxQR3daekFWQjE5QnpmcXR6MEVCeVpSWVdLdTEzQTF2NzFiUmppY0pReFNoM0M3a3pMSVBfWkFCRjVaajdrb0RyZFM3M0gxdDlrVzRFX2NrdHI5U0I3QmdiSURWeUtRbWMxakJSSTQxZ3k2OU13eWc0bG12RVRYVkstQmRWeXlLNUVEU3RlN2ttN3VDcE5nalVTY0VGVVBTTlhoLXE0TzE3eGlYZUxOeC1IWUcxOHNkaDdqd2ZSSFNUaHY1UGxSbEFj?oc=5",
@@ -33,7 +43,5 @@
       "published_at": "2026-12-28T21:10:00+00:00"
     }
   ],
-  "collection_notes": [
-    "Nintendo: HTTPError"
-  ]
+  "collection_notes": []
 }

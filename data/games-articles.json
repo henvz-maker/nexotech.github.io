@@ -1,7 +1,25 @@
 {
-  "updated_at": "2027-01-01T10:20:12.192357+00:00",
-  "count": 16,
+  "updated_at": "2027-01-01T11:15:08.417545+00:00",
+  "count": 17,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkp0NHRldWJSZnp0Z1RBemNNd1JJQjEzVm9sZ0xIZlZscWYzOTFtNU1BaWR0REFxWkVMcmZtRFpwRGMzd1JnT3p1eVRlTTRzUE96N2FLMGJsX1BLbWFPSnpGYW1sSlEycEhsbUsxc1pHLUhrUWVGMmpjcW1TTDJkdU1NU0NCQWl4UHJ4dUkwdEZsZzJKUUdoakpQeHV5NjdWLXI4V3JxbVdjVm03NG5XVmJqbw?oc=5",
+      "platform": "PC",
+      "game": "PC",
+      "title": "Path of Exile 2 1.0: data de lançamento, horários e download grátis - games.gg",
+      "excerpt": "Path of Exile 2 1.0: data de lançamento, horários e download grátis games.gg",
+      "body": "Path of Exile 2 1.0: data de lançamento, horários e download grátis games.gg\n\nEsta nota foi montada a partir do resumo disponibilizado no feed. Consulte a publicação original para acompanhar a atualização completa.",
+      "source": "games.gg",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkp0NHRldWJSZnp0Z1RBemNNd1JJQjEzVm9sZ0xIZlZscWYzOTFtNU1BaWR0REFxWkVMcmZtRFpwRGMzd1JnT3p1eVRlTTRzUE96N2FLMGJsX1BLbWFPSnpGYW1sSlEycEhsbUsxc1pHLUhrUWVGMmpjcW1TTDJkdU1NU0NCQWl4UHJ4dUkwdEZsZzJKUUdoakpQeHV5NjdWLXI4V3JxbVdjVm03NG5XVmJqbw?oc=5",
+      "publisher_url": "https://games.gg/pt-BR/path-of-exile-2/guides/path-of-exile-2-10-datas-exatas-de-lan%C3%A7amento-e-hor%C3%A1rios/",
+      "link_status": "resolved",
+      "brief_status": "limited_source_data",
+      "published_at": "2026-12-30T08:31:03+00:00",
+      "generated_at": "2027-01-01T11:15:08.417446+00:00",
+      "image_url": "https://games.gg/api/og/content/?kind=guide&key=path-of-exile-2-10-datas-exatas-de-lan%C3%A7amento-e-hor%C3%A1rios&lang=pt-BR&u=tqunu1&v=3",
+      "image_credit": "games.gg",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV0pfaTRVbXRVYzhKd25JSjl6Q3M3ZGVKNFV5ZV9KenNubDBzdVUzNkJRWGFRVmhzNDdZWElFYkN3d3dUQUtibGxtRlo2RzU0NmJNTE5BVWxXczN3aFZDenZDZlNXMFRQYklILUllbHdSZkJCNWNZUDVZRWZhdXRhTWRfQW9ORS1ydHNEZEdhbw?oc=5",
       "platform": "PlayStation",
