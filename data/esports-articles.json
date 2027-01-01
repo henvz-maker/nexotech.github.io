@@ -1,7 +1,23 @@
 {
-  "updated_at": "2027-01-01T02:52:55.668720+00:00",
-  "count": 48,
+  "updated_at": "2027-01-01T03:51:29.145397+00:00",
+  "count": 49,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1R0YmlJNjZnWmNhb3RReVVBUTM5QzNmZjhTYllFU3RHSE54LWptZ28wbkpTelBjMnM1Zl9xRkxEeFRBa3dKdG1wWFpQaEJwYm9Wb3ZTaHQtQVhveWNndE5XQVNCRjVnZFVxdE5XSnZYX3hDOUF1aEpkZ2VYM05hUjVXMA?oc=5",
+      "game": "League of Legends",
+      "title": "Título aponta escândalo nos eSports sul-coreanos",
+      "excerpt": "Vietnam.vn menciona um escândalo no cenário sul-coreano e uma possível intervenção ministerial.",
+      "body": "Um título publicado pelo Vietnam.vn aponta um escândalo envolvendo os eSports sul-coreanos e afirma que um ministro precisa intervir. O trecho disponível não informa a natureza do caso nem quem está envolvido.",
+      "source": "Vietnam.vn",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1R0YmlJNjZnWmNhb3RReVVBUTM5QzNmZjhTYllFU3RHSE54LWptZ28wbkpTelBjMnM1Zl9xRkxEeFRBa3dKdG1wWFpQaEJwYm9Wb3ZTaHQtQVhveWNndE5XQVNCRjVnZFVxdE5XSnZYX3hDOUF1aEpkZ2VYM05hUjVXMA?oc=5",
+      "publisher_url": "https://www.vietnam.vn/pt/esport-han-quoc-dinh-be-boi-bo-truong-phai-vao-cuoc",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2027-01-01T02:56:38+00:00",
+      "generated_at": "2027-01-01T03:51:29.145021+00:00",
+      "image_url": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/01/01/1798770199351_esport-han-quoc-dplus-kia-1798768363417235011760-0-0-503-960-crop-1798768371951473279330.jpeg",
+      "image_credit": "Vietnam.vn"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
       "game": "CS2",

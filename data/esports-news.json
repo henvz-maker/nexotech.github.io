@@ -1,7 +1,17 @@
 {
-  "updated_at": "2027-01-01T02:52:44.428721+00:00",
-  "count": 5,
+  "updated_at": "2027-01-01T03:51:13.168599+00:00",
+  "count": 6,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1R0YmlJNjZnWmNhb3RReVVBUTM5QzNmZjhTYllFU3RHSE54LWptZ28wbkpTelBjMnM1Zl9xRkxEeFRBa3dKdG1wWFpQaEJwYm9Wb3ZTaHQtQVhveWNndE5XQVNCRjVnZFVxdE5XSnZYX3hDOUF1aEpkZ2VYM05hUjVXMA?oc=5",
+      "game": "League of Legends",
+      "title": "Escândalo envolve eSports sul-coreanos; ministro precisa intervir. - Vietnam.vn",
+      "summary": " Escândalo envolve eSports sul-coreanos; ministro precisa intervir. &nbsp;&nbsp; Vietnam.vn ",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1R0YmlJNjZnWmNhb3RReVVBUTM5QzNmZjhTYllFU3RHSE54LWptZ28wbkpTelBjMnM1Zl9xRkxEeFRBa3dKdG1wWFpQaEJwYm9Wb3ZTaHQtQVhveWNndE5XQVNCRjVnZFVxdE5XSnZYX3hDOUF1aEpkZ2VYM05hUjVXMA?oc=5",
+      "published_at": "2027-01-01T02:56:38+00:00",
+      "image_url": null
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
       "game": "CS2",
