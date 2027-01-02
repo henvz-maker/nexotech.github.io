@@ -1,8 +1,115 @@
 {
-  "updated_at": "2027-01-02T04:41:45.028496+00:00",
+  "updated_at": "2027-01-02T05:27:28.027796+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1900161,
+      "game": "CS2",
+      "name": "Quarterfinal 1: CW vs AVG",
+      "status": "running",
+      "begin_at": "2027-01-02T05:25:56Z",
+      "scheduled_at": "2027-01-02T05:15:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 134264,
+          "name": "Chinggis Warriors",
+          "acronym": "CW",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png",
+          "players": [
+            {
+              "id": 26732,
+              "name": "cool4st",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 29937,
+              "name": "ROUX",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/29937/f_xo_xi_i_hxmw_pw_x_jpsr_ta.png",
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 47247,
+              "name": "efire",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 62247,
+              "name": "tikuak",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139702,
+          "name": "Avengers",
+          "acronym": "AVG",
+          "image_url": null,
+          "players": [
+            {
+              "id": 24089,
+              "name": "lan",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/24089/ezgif_4b1a330c16d65f.png",
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 24693,
+              "name": "Roninbaby",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/24693/roninbaby_as_shpl_s_player.png",
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 25217,
+              "name": "ChildKing",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 52401,
+              "name": "ProKiller",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 134264,
+          "score": 0
+        },
+        {
+          "team_id": 139702,
+          "score": 0
+        }
+      ],
+      "league": "Asian Champions League",
+      "serie": "Challenger season 1 2027",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://www.twitch.tv/acl"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
