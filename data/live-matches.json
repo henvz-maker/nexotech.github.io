@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T11:16:38.260577+00:00",
+  "updated_at": "2027-01-02T11:52:39.298717+00:00",
   "provider": "PandaScore",
-  "count": 2,
+  "count": 1,
   "matches": [
     {
       "id": 1900135,
@@ -83,90 +83,6 @@
           "language": "en",
           "main": true,
           "url": "https://kick.com/rlgcs"
-        }
-      ],
-      "url": null
-    },
-    {
-      "id": 1900164,
-      "game": "CS2",
-      "name": "Quarterfinal 3: TYLOO vs madlikewizards",
-      "status": "running",
-      "begin_at": "2027-01-02T10:13:26Z",
-      "scheduled_at": "2027-01-02T10:20:00Z",
-      "match_type": "best_of",
-      "number_of_games": 3,
-      "opponents": [
-        {
-          "id": 3248,
-          "name": "TYLOO",
-          "acronym": "TYLOO",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
-          "players": [
-            {
-              "id": 24084,
-              "name": "JamYoung",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/24084/600px_jam_young_at_e_xtremesland_2019.png",
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 29793,
-              "name": "Jee",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 34013,
-              "name": "Mercury",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/34013/1acdc14a43d8f27bd5384854f8961fedf0bfd35e_full.png",
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 40980,
-              "name": "Moseyuh",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 63419,
-              "name": "zero",
-              "image_url": null,
-              "nationality": "CN",
-              "role": null
-            }
-          ]
-        },
-        {
-          "id": 126269,
-          "name": "madlikewizards",
-          "acronym": null,
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/126269/madlikewizards.png",
-          "players": []
-        }
-      ],
-      "results": [
-        {
-          "team_id": 3248,
-          "score": 1
-        },
-        {
-          "team_id": 126269,
-          "score": 0
-        }
-      ],
-      "league": "Asian Champions League",
-      "serie": "Challenger season 1 2027",
-      "tournament": "Playoffs",
-      "videogame": "Counter-Strike",
-      "streams": [
-        {
-          "language": "en",
-          "main": true,
-          "url": "https://www.twitch.tv/acl"
         }
       ],
       "url": null
