@@ -1,7 +1,25 @@
 {
-  "updated_at": "2027-01-02T11:59:37.558611+00:00",
-  "count": 18,
+  "updated_at": "2027-01-02T12:47:13.198475+00:00",
+  "count": 19,
   "articles": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkpmc2w3X3Y1a05tY0lMWEZKZUtEdnAxSHl2eGNMUkxhWEZuOFBrTEhZQ0hqWDRyUW1Vd1FpWTVoV3B6NGZOTVFreEhfVk1CQ2hkeDFjWkdLQXduU05jUkRwWVN2SjJxUG85YVd1Nnp5WTlkdTdNZ0h5ajBBT0ZobWljM3lvWnVpb1pLUmRBaEJOUQ?oc=5",
+      "platform": "PlayStation",
+      "game": "PlayStation",
+      "title": "Prazo da Sony atrasa alguns jogos físicos de Switch",
+      "excerpt": "GGRecon aponta que um prazo da Sony está adiando alguns lançamentos em versão física para Switch.",
+      "body": "Segundo o título publicado pela GGRecon, um prazo da Sony relacionado a discos está atrasando alguns jogos de Switch em edição física. A publicação não informa quais títulos foram afetados nem detalhes sobre o prazo.",
+      "source": "GGRecon",
+      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkpmc2w3X3Y1a05tY0lMWEZKZUtEdnAxSHl2eGNMUkxhWEZuOFBrTEhZQ0hqWDRyUW1Vd1FpWTVoV3B6NGZOTVFreEhfVk1CQ2hkeDFjWkdLQXduU05jUkRwWVN2SjJxUG85YVd1Nnp5WTlkdTdNZ0h5ajBBT0ZobWljM3lvWnVpb1pLUmRBaEJOUQ?oc=5",
+      "publisher_url": "https://www.ggrecon.com/articles/red-art-games-switch-physical-delays-playstation-discs/",
+      "link_status": "resolved",
+      "brief_status": "complete",
+      "published_at": "2027-01-01T09:22:17+00:00",
+      "generated_at": "2027-01-02T12:47:13.198380+00:00",
+      "image_url": "https://www.ggrecon.com/media/w0hdygfi/red-art-games-switch-physical-delays.jpg",
+      "image_credit": "GGRecon",
+      "image_origin": "Publisher"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXNOM3M0aTJQV0wzTC04YmlsaXExTndHRHJNbUYxbW1UVXFXczBGSTN0QmlHZ2NCQWhZcHpYa0o2a1l6Wmg5WElZUDhrSU1XX3FVMEZVQ1dZQklWNTVNTUdWeHVuQV9pSjM2d1hTMVpTNVl6RHVjd3dDaDNxRG5OWXJGTHBfLUN0U2I2RlNwdGx3LXM5Q2p5UVphMWhGWEU?oc=5",
       "platform": "PC",
