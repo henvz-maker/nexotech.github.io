@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-02T14:58:03.353060+00:00",
+  "updated_at": "2027-01-02T15:25:53.469425+00:00",
   "provider": "PandaScore",
-  "count": 27,
+  "count": 28,
   "tournaments": [
     {
       "id": 22747,
@@ -611,6 +611,67 @@
       "description": null
     },
     {
+      "id": 22754,
+      "name": "Playoffs",
+      "slug": "dreamleague-southeast-asia-open-qualifier-1-31-2027-playoffs",
+      "game": "Dota 2",
+      "status": "running",
+      "begin_at": "2027-01-02T08:00:00Z",
+      "end_at": "2027-01-03T13:00:00Z",
+      "prizepool": null,
+      "tier": "d",
+      "league": "DreamLeague",
+      "serie": "Southeast Asia Open Qualifier 1 season 31 2027",
+      "location": null,
+      "venue": null,
+      "team_count": 4,
+      "teams": [
+        {
+          "id": 1660,
+          "name": "Execration",
+          "acronym": "XctN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/1660/771px_execration_2024_full_allmode.png",
+          "location": "PH",
+          "players": []
+        },
+        {
+          "id": 139148,
+          "name": "Team Kinetix",
+          "acronym": null,
+          "image_url": null,
+          "location": "PH",
+          "players": []
+        },
+        {
+          "id": 139605,
+          "name": "Ryvex Esports",
+          "acronym": null,
+          "image_url": null,
+          "location": "",
+          "players": []
+        },
+        {
+          "id": 139852,
+          "name": "Team Imperial Power",
+          "acronym": null,
+          "image_url": null,
+          "location": "PH",
+          "players": []
+        }
+      ],
+      "has_bracket": true,
+      "live_supported": false,
+      "url": null,
+      "winner_id": null,
+      "winner_type": "Team",
+      "image_url": null,
+      "league_image_url": null,
+      "serie_image_url": null,
+      "game_image_url": null,
+      "format": null,
+      "description": null
+    },
+    {
       "id": 22730,
       "name": "Playoffs",
       "slug": "cs-go-res-showdown-fall-europe-5-2027-playoffs",
@@ -708,7 +769,7 @@
       "name": "Playoffs",
       "slug": "cs-go-res-showdown-fall-south-america-5-2027-playoffs",
       "game": "CS2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2027-01-02T15:00:00Z",
       "end_at": "2027-01-04T21:00:00Z",
       "prizepool": null,
