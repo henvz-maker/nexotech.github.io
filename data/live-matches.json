@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:11:46.596453+00:00",
+  "updated_at": "2027-01-02T07:15:11.894592+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
@@ -93,7 +93,7 @@
         },
         {
           "team_id": 139702,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Asian Champions League",
