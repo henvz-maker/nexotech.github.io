@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T13:19:19.521244+00:00",
+  "updated_at": "2027-01-02T14:03:01.892432+00:00",
   "provider": "PandaScore",
   "count": 27,
   "tournaments": [
@@ -810,7 +810,7 @@
       "serie": "North American Qualifier season 1 2027",
       "location": null,
       "venue": null,
-      "team_count": 7,
+      "team_count": 8,
       "teams": [
         {
           "id": 132366,
@@ -865,6 +865,14 @@
           "name": "Without a Roof",
           "acronym": "WaR",
           "image_url": "https://cdn-api.pandascore.co/images/team/image/139158/600px_without_a_roof_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139851,
+          "name": "N6 Esports",
+          "acronym": "N6",
+          "image_url": null,
           "location": "US",
           "players": []
         }
