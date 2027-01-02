@@ -1,8 +1,177 @@
 {
-  "updated_at": "2027-01-02T10:08:52.696290+00:00",
+  "updated_at": "2027-01-02T10:44:55.804063+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 2,
+  "matches": [
+    {
+      "id": 1900135,
+      "game": "CS2",
+      "name": "Quarterfinal 1: BIG vs 1113",
+      "status": "running",
+      "begin_at": "2027-01-02T10:09:41Z",
+      "scheduled_at": "2027-01-02T10:00:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 3249,
+          "name": "BIG",
+          "acronym": "BIG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3249/600px_big_2020_lightmode.png",
+          "players": [
+            {
+              "id": 17683,
+              "name": "tabseN",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17683/600px_tabse_n___iem_cologne_2021.png",
+              "nationality": "DE",
+              "role": null
+            },
+            {
+              "id": 18189,
+              "name": "faveN",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/18189/600px_fave_n_dream_hack_open_leipzig_2020.png",
+              "nationality": "DE",
+              "role": null
+            },
+            {
+              "id": 18290,
+              "name": "blameF",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/18290/600px_blame_f__1_of_8_.png",
+              "nationality": "DK",
+              "role": null
+            },
+            {
+              "id": 25135,
+              "name": "JDC",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/25135/jdc.png",
+              "nationality": "DE",
+              "role": null
+            },
+            {
+              "id": 47893,
+              "name": "gr1ks",
+              "image_url": null,
+              "nationality": "BY",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 139840,
+          "name": "1113",
+          "acronym": null,
+          "image_url": null,
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 3249,
+          "score": 0
+        },
+        {
+          "team_id": 139840,
+          "score": 0
+        }
+      ],
+      "league": "RES Showdown",
+      "serie": "Europe season 5 2027",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/rlgcs"
+        }
+      ],
+      "url": null
+    },
+    {
+      "id": 1900164,
+      "game": "CS2",
+      "name": "Quarterfinal 3: TYLOO vs madlikewizards",
+      "status": "running",
+      "begin_at": "2027-01-02T10:13:26Z",
+      "scheduled_at": "2027-01-02T10:20:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 3248,
+          "name": "TYLOO",
+          "acronym": "TYLOO",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3248/TYLOO.png",
+          "players": [
+            {
+              "id": 24084,
+              "name": "JamYoung",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/24084/600px_jam_young_at_e_xtremesland_2019.png",
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 29793,
+              "name": "Jee",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 34013,
+              "name": "Mercury",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/34013/1acdc14a43d8f27bd5384854f8961fedf0bfd35e_full.png",
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 40980,
+              "name": "Moseyuh",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            },
+            {
+              "id": 63419,
+              "name": "zero",
+              "image_url": null,
+              "nationality": "CN",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 126269,
+          "name": "madlikewizards",
+          "acronym": null,
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/126269/madlikewizards.png",
+          "players": []
+        }
+      ],
+      "results": [
+        {
+          "team_id": 3248,
+          "score": 1
+        },
+        {
+          "team_id": 126269,
+          "score": 0
+        }
+      ],
+      "league": "Asian Champions League",
+      "serie": "Challenger season 1 2027",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://www.twitch.tv/acl"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
