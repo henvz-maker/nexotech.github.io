@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:34:26.875239+00:00",
+  "updated_at": "2027-01-02T05:30:11.609238+00:00",
   "provider": "PandaScore",
   "count": 27,
   "tournaments": [
@@ -522,7 +522,7 @@
       "name": "Playoffs",
       "slug": "cs-go-asian-champions-league-challenger-1-2027-playoffs",
       "game": "CS2",
-      "status": "upcoming",
+      "status": "running",
       "begin_at": "2027-01-02T05:00:00Z",
       "end_at": "2027-01-04T10:00:00Z",
       "prizepool": null,
