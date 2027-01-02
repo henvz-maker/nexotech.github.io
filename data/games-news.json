@@ -1,47 +1,15 @@
 {
-  "updated_at": "2027-01-02T14:30:44.957378+00:00",
-  "count": 4,
-  "items": [
-    {
-      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXNOM3M0aTJQV0wzTC04YmlsaXExTndHRHJNbUYxbW1UVXFXczBGSTN0QmlHZ2NCQWhZcHpYa0o2a1l6Wmg5WElZUDhrSU1XX3FVMEZVQ1dZQklWNTVNTUdWeHVuQV9pSjM2d1hTMVpTNVl6RHVjd3dDaDNxRG5OWXJGTHBfLUN0U2I2RlNwdGx3LXM5Q2p5UVphMWhGWEU?oc=5",
-      "platform": "PC",
-      "game": "PC",
-      "title": "Rumor: «Tides of Annihilation» terá uma data de lançamento este mês - EGW.News",
-      "summary": " Rumor: «Tides of Annihilation» terá uma data de lançamento este mês   EGW.News ",
-      "source": "EGW.News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXNOM3M0aTJQV0wzTC04YmlsaXExTndHRHJNbUYxbW1UVXFXczBGSTN0QmlHZ2NCQWhZcHpYa0o2a1l6Wmg5WElZUDhrSU1XX3FVMEZVQ1dZQklWNTVNTUdWeHVuQV9pSjM2d1hTMVpTNVl6RHVjd3dDaDNxRG5OWXJGTHBfLUN0U2I2RlNwdGx3LXM5Q2p5UVphMWhGWEU?oc=5",
-      "published_at": "2027-01-02T11:02:04+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkpmc2w3X3Y1a05tY0lMWEZKZUtEdnAxSHl2eGNMUkxhWEZuOFBrTEhZQ0hqWDRyUW1Vd1FpWTVoV3B6NGZOTVFreEhfVk1CQ2hkeDFjWkdLQXduU05jUkRwWVN2SjJxUG85YVd1Nnp5WTlkdTdNZ0h5ajBBT0ZobWljM3lvWnVpb1pLUmRBaEJOUQ?oc=5",
-      "platform": "PlayStation",
-      "game": "PlayStation",
-      "title": "Sony's disc deadline is delaying some boxed Switch games - GGRecon",
-      "summary": " Sony's disc deadline is delaying some boxed Switch games   GGRecon ",
-      "source": "GGRecon",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkpmc2w3X3Y1a05tY0lMWEZKZUtEdnAxSHl2eGNMUkxhWEZuOFBrTEhZQ0hqWDRyUW1Vd1FpWTVoV3B6NGZOTVFreEhfVk1CQ2hkeDFjWkdLQXduU05jUkRwWVN2SjJxUG85YVd1Nnp5WTlkdTdNZ0h5ajBBT0ZobWljM3lvWnVpb1pLUmRBaEJOUQ?oc=5",
-      "published_at": "2027-01-01T09:22:17+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
-      "platform": "Nintendo",
-      "game": "Nintendo",
-      "title": "SteamOS ganha interessante update para framerate e controles - Flow Games",
-      "summary": " SteamOS ganha interessante update para framerate e controles   Flow Games ",
-      "source": "Flow Games",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
-      "published_at": "2026-12-31T08:15:35+00:00"
-    },
-    {
-      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkp0NHRldWJSZnp0Z1RBemNNd1JJQjEzVm9sZ0xIZlZscWYzOTFtNU1BaWR0REFxWkVMcmZtRFpwRGMzd1JnT3p1eVRlTTRzUE96N2FLMGJsX1BLbWFPSnpGYW1sSlEycEhsbUsxc1pHLUhrUWVGMmpjcW1TTDJkdU1NU0NCQWl4UHJ4dUkwdEZsZzJKUUdoakpQeHV5NjdWLXI4V3JxbVdjVm03NG5XVmJqbw?oc=5",
-      "platform": "PC",
-      "game": "PC",
-      "title": "Path of Exile 2 1.0: data de lançamento, horários e download grátis - games.gg",
-      "summary": " Path of Exile 2 1.0: data de lançamento, horários e download grátis   games.gg ",
-      "source": "games.gg",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkp0NHRldWJSZnp0Z1RBemNNd1JJQjEzVm9sZ0xIZlZscWYzOTFtNU1BaWR0REFxWkVMcmZtRFpwRGMzd1JnT3p1eVRlTTRzUE96N2FLMGJsX1BLbWFPSnpGYW1sSlEycEhsbUsxc1pHLUhrUWVGMmpjcW1TTDJkdU1NU0NCQWl4UHJ4dUkwdEZsZzJKUUdoakpQeHV5NjdWLXI4V3JxbVdjVm03NG5XVmJqbw?oc=5",
-      "published_at": "2026-12-30T08:31:03+00:00"
-    }
-  ],
-  "collection_notes": []
+  "updated_at": "2027-01-02T15:31:25.825212+00:00",
+  "count": 0,
+  "items": [],
+  "collection_notes": [
+    "PC: HTTPError",
+    "PC: HTTPError",
+    "PlayStation: HTTPError",
+    "PlayStation: HTTPError",
+    "Xbox: HTTPError",
+    "Xbox: HTTPError",
+    "Nintendo: HTTPError",
+    "Nintendo: HTTPError"
+  ]
 }
