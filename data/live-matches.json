@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:32:11.416061+00:00",
+  "updated_at": "2027-01-02T13:26:53.416133+00:00",
   "provider": "PandaScore",
   "count": 2,
   "matches": [
@@ -107,7 +107,7 @@
         },
         {
           "team_id": 137763,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "Asian Champions League",
@@ -234,7 +234,7 @@
         },
         {
           "team_id": 125785,
-          "score": 0
+          "score": 1
         }
       ],
       "league": "RES Showdown",
