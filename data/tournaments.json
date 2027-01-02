@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:26:55.176912+00:00",
+  "updated_at": "2027-01-02T13:19:19.521244+00:00",
   "provider": "PandaScore",
   "count": 27,
   "tournaments": [
@@ -810,8 +810,65 @@
       "serie": "North American Qualifier season 1 2027",
       "location": null,
       "venue": null,
-      "team_count": null,
-      "teams": [],
+      "team_count": 7,
+      "teams": [
+        {
+          "id": 132366,
+          "name": "LAG Gaming",
+          "acronym": "LAG",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/132366/190px_lag_gaming_us_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 133997,
+          "name": "regain",
+          "acronym": "REGAIN",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133997/164px_regain_cs2_team_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 135273,
+          "name": "Wildcard",
+          "acronym": "WC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/135273/188px_wildcard_2024_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 136064,
+          "name": "Chicken Coop Esports",
+          "acronym": "CCE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/136064/136px_chicken_coop_esports_2024_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 137510,
+          "name": "Voca",
+          "acronym": "VOCA",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/137510/190px_team_voca_lightmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139012,
+          "name": "Elusive",
+          "acronym": "ELU",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139012/elusive_allmode.png",
+          "location": "US",
+          "players": []
+        },
+        {
+          "id": 139158,
+          "name": "Without a Roof",
+          "acronym": "WaR",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/139158/600px_without_a_roof_lightmode.png",
+          "location": "US",
+          "players": []
+        }
+      ],
       "has_bracket": true,
       "live_supported": false,
       "url": null,
