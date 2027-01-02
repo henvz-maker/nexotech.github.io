@@ -1,7 +1,17 @@
 {
-  "updated_at": "2027-01-02T11:06:53.557246+00:00",
-  "count": 2,
+  "updated_at": "2027-01-02T11:59:25.451265+00:00",
+  "count": 3,
   "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXNOM3M0aTJQV0wzTC04YmlsaXExTndHRHJNbUYxbW1UVXFXczBGSTN0QmlHZ2NCQWhZcHpYa0o2a1l6Wmg5WElZUDhrSU1XX3FVMEZVQ1dZQklWNTVNTUdWeHVuQV9pSjM2d1hTMVpTNVl6RHVjd3dDaDNxRG5OWXJGTHBfLUN0U2I2RlNwdGx3LXM5Q2p5UVphMWhGWEU?oc=5",
+      "platform": "PC",
+      "game": "PC",
+      "title": "Rumor: «Tides of Annihilation» terá uma data de lançamento este mês - EGW.News",
+      "summary": " Rumor: «Tides of Annihilation» terá uma data de lançamento este mês   EGW.News ",
+      "source": "EGW.News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWXNOM3M0aTJQV0wzTC04YmlsaXExTndHRHJNbUYxbW1UVXFXczBGSTN0QmlHZ2NCQWhZcHpYa0o2a1l6Wmg5WElZUDhrSU1XX3FVMEZVQ1dZQklWNTVNTUdWeHVuQV9pSjM2d1hTMVpTNVl6RHVjd3dDaDNxRG5OWXJGTHBfLUN0U2I2RlNwdGx3LXM5Q2p5UVphMWhGWEU?oc=5",
+      "published_at": "2027-01-02T11:02:04+00:00"
+    },
     {
       "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS2tZWTdvdWRaYUNCVVNLcTZSTXgzREpJN0M5OVJHX29jUFdrWV9hODVORXRicE55UXNfLXU0Y1NPUF81QW9NaHVxOFNvdkJRWkR6SFhuX0VsT1A3VF9EWk9SdVBST1hqMk53RklLNGhTSmFlLWlEWFd0d3lBZGJHYnl1Q24?oc=5",
       "platform": "Nintendo",
@@ -23,7 +33,5 @@
       "published_at": "2026-12-30T08:31:03+00:00"
     }
   ],
-  "collection_notes": [
-    "Xbox: HTTPError"
-  ]
+  "collection_notes": []
 }
