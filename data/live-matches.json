@@ -1,8 +1,143 @@
 {
-  "updated_at": "2027-01-02T14:10:04.554115+00:00",
+  "updated_at": "2027-01-02T14:47:57.843165+00:00",
   "provider": "PandaScore",
-  "count": 0,
-  "matches": [],
+  "count": 1,
+  "matches": [
+    {
+      "id": 1900137,
+      "game": "CS2",
+      "name": "Quarterfinal 3: FNC vs JS",
+      "status": "running",
+      "begin_at": "2027-01-02T14:22:49Z",
+      "scheduled_at": "2027-01-02T14:25:00Z",
+      "match_type": "best_of",
+      "number_of_games": 3,
+      "opponents": [
+        {
+          "id": 3217,
+          "name": "fnatic",
+          "acronym": "FNC",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "players": [
+            {
+              "id": 25545,
+              "name": "fear",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/25545/u_5eb3cd411344d.png",
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 44662,
+              "name": "Jambo",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 50003,
+              "name": "jackasmo",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 51210,
+              "name": "cairne",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            },
+            {
+              "id": 60153,
+              "name": "mazay",
+              "image_url": null,
+              "nationality": "UA",
+              "role": null
+            }
+          ]
+        },
+        {
+          "id": 134188,
+          "name": "Johnny Speeds",
+          "acronym": "JS",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
+          "players": [
+            {
+              "id": 17660,
+              "name": "draken",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17660/900px_draken__william_sundin__dhs19.png",
+              "nationality": "SE",
+              "role": null
+            },
+            {
+              "id": 17852,
+              "name": "hampus",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/17852/900px_hampus_moche_xl_esports_2019.png",
+              "nationality": "SE",
+              "role": null
+            },
+            {
+              "id": 19021,
+              "name": "nawwk",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/19021/900px_nawwk_moche_xl_esports_2019.png",
+              "nationality": "SE",
+              "role": null
+            },
+            {
+              "id": 29152,
+              "name": "Svedjehed",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/29152/svedjehed_at_leo_vegas_open.png",
+              "nationality": "SE",
+              "role": null
+            },
+            {
+              "id": 33542,
+              "name": "Bsover",
+              "image_url": null,
+              "nationality": "SE",
+              "role": null
+            },
+            {
+              "id": 46279,
+              "name": "Rack",
+              "image_url": null,
+              "nationality": "SE",
+              "role": null
+            },
+            {
+              "id": 46590,
+              "name": "dex",
+              "image_url": null,
+              "nationality": "SE",
+              "role": null
+            }
+          ]
+        }
+      ],
+      "results": [
+        {
+          "team_id": 3217,
+          "score": 0
+        },
+        {
+          "team_id": 134188,
+          "score": 0
+        }
+      ],
+      "league": "RES Showdown",
+      "serie": "Europe season 5 2027",
+      "tournament": "Playoffs",
+      "videogame": "Counter-Strike",
+      "streams": [
+        {
+          "language": "en",
+          "main": true,
+          "url": "https://kick.com/rlgcs"
+        }
+      ],
+      "url": null
+    }
+  ],
   "coverage": {
     "available_games": [
       "CS2",
