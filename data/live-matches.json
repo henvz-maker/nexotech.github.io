@@ -1,48 +1,55 @@
 {
-  "updated_at": "2027-01-02T07:15:11.894592+00:00",
+  "updated_at": "2027-01-02T08:07:27.622857+00:00",
   "provider": "PandaScore",
   "count": 1,
   "matches": [
     {
-      "id": 1900161,
+      "id": 1900162,
       "game": "CS2",
-      "name": "Quarterfinal 1: CW vs AVG",
+      "name": "Quarterfinal 2: 5S vs THE",
       "status": "running",
-      "begin_at": "2027-01-02T05:25:56Z",
-      "scheduled_at": "2027-01-02T05:15:00Z",
+      "begin_at": "2027-01-02T07:41:40Z",
+      "scheduled_at": "2027-01-02T08:00:00Z",
       "match_type": "best_of",
       "number_of_games": 3,
       "opponents": [
         {
-          "id": 134264,
-          "name": "Chinggis Warriors",
-          "acronym": "CW",
-          "image_url": "https://cdn-api.pandascore.co/images/team/image/134264/222px_cw_allmode.png",
+          "id": 138284,
+          "name": "5star",
+          "acronym": "5S",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/138284/600px_5star_e_sports_full_lightmode.png",
           "players": [
             {
-              "id": 26732,
-              "name": "cool4st",
+              "id": 24513,
+              "name": "neuz",
               "image_url": null,
               "nationality": "MN",
               "role": null
             },
             {
-              "id": 29937,
-              "name": "ROUX",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/29937/f_xo_xi_i_hxmw_pw_x_jpsr_ta.png",
-              "nationality": "MN",
-              "role": null
-            },
-            {
-              "id": 47247,
-              "name": "efire",
+              "id": 26684,
+              "name": "rate",
               "image_url": null,
               "nationality": "MN",
               "role": null
             },
             {
-              "id": 62247,
-              "name": "tikuak",
+              "id": 26740,
+              "name": "clouden",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 39181,
+              "name": "ariucle",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 51801,
+              "name": "hoolig4n",
               "image_url": null,
               "nationality": "MN",
               "role": null
@@ -50,37 +57,44 @@
           ]
         },
         {
-          "id": 139702,
-          "name": "Avengers",
-          "acronym": "AVG",
-          "image_url": null,
+          "id": 133900,
+          "name": "The Huns Esports",
+          "acronym": "THE",
+          "image_url": "https://cdn-api.pandascore.co/images/team/image/133900/543px_the_huns_esports_2025_allmode.png",
           "players": [
             {
-              "id": 24089,
-              "name": "lan",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/24089/ezgif_4b1a330c16d65f.png",
-              "nationality": "CN",
+              "id": 26688,
+              "name": "Annihilation",
+              "image_url": "https://cdn-api.pandascore.co/images/player/image/26688/annihilation_bodyshot_2023.png",
+              "nationality": "MN",
               "role": null
             },
             {
-              "id": 24693,
-              "name": "Roninbaby",
-              "image_url": "https://cdn-api.pandascore.co/images/player/image/24693/roninbaby_as_shpl_s_player.png",
-              "nationality": "CN",
-              "role": null
-            },
-            {
-              "id": 25217,
-              "name": "ChildKing",
+              "id": 26735,
+              "name": "Bart4k",
               "image_url": null,
-              "nationality": "CN",
+              "nationality": "MN",
               "role": null
             },
             {
-              "id": 52401,
-              "name": "ProKiller",
+              "id": 31302,
+              "name": "controlez",
               "image_url": null,
-              "nationality": "CN",
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 66525,
+              "name": "bexyz",
+              "image_url": null,
+              "nationality": "MN",
+              "role": null
+            },
+            {
+              "id": 69237,
+              "name": "vision",
+              "image_url": null,
+              "nationality": "MN",
               "role": null
             }
           ]
@@ -88,12 +102,12 @@
       ],
       "results": [
         {
-          "team_id": 134264,
+          "team_id": 138284,
           "score": 0
         },
         {
-          "team_id": 139702,
-          "score": 1
+          "team_id": 133900,
+          "score": 0
         }
       ],
       "league": "Asian Champions League",
