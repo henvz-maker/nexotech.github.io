@@ -1,17 +1,52 @@
 {
-  "updated_at": "2027-01-02T15:29:51.476380+00:00",
-  "count": 0,
-  "items": [],
+  "updated_at": "2027-01-02T16:05:58.189295+00:00",
+  "count": 4,
+  "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmNEMG14NjBmeWNGU2FPazgtbDVQaTBsNlRIV0lXcHNDaXVRVGg5VkVZYmZrcHNNMmxxVHpkZWN6RTJNdjREcjM3VHUyZm9FOG4tVXVNY1pFekhvVFBWdE5MWVZWNkVBT0xvU1dGZ0NBS2NTc0FmYlJPZ01GLXhKVmdjQzE1ZVhnOFk1bmlETmYyMk9UalpRejhBbXZyZE9EOHBQT0w5UWlqek5iVnc?oc=5",
+      "game": "CS2",
+      "title": "CS2, VALORANT, Candy Crush: confira os títulos mundiais do Brasil nos esports em 2026 - Mais Esports",
+      "summary": " CS2, VALORANT, Candy Crush: confira os títulos mundiais do Brasil nos esports em 2026 &nbsp;&nbsp; Mais Esports ",
+      "source": "Mais Esports",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTmNEMG14NjBmeWNGU2FPazgtbDVQaTBsNlRIV0lXcHNDaXVRVGg5VkVZYmZrcHNNMmxxVHpkZWN6RTJNdjREcjM3VHUyZm9FOG4tVXVNY1pFekhvVFBWdE5MWVZWNkVBT0xvU1dGZ0NBS2NTc0FmYlJPZ01GLXhKVmdjQzE1ZVhnOFk1bmlETmYyMk9UalpRejhBbXZyZE9EOHBQT0w5UWlqek5iVnc?oc=5",
+      "published_at": "2027-01-01T14:31:25+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
+      "game": "CS2",
+      "title": "Data dos principais campeonatos de esports de 2027 - Mais Esports",
+      "summary": " Data dos principais campeonatos de esports de 2027 &nbsp;&nbsp; Mais Esports ",
+      "source": "Mais Esports",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTmozVzJlbXAtMmdBaWpSRXJKNXBwbHBHejMyel9oWWFkaXp4NHhxY2Mxa2s3Zm5QdHVvb29NSzd0cWV6dm9aU1dkZXJUNWwxYk0tZWt4QzVVbkF4SzNJMFpqc3ZfandRRFpzMXRBYThRTGFjakwwVHVHdFZHSGVPRVlRQQ?oc=5",
+      "published_at": "2027-01-01T12:00:00+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
+      "game": "CS2",
+      "title": "Balanço do cenário brasileiro de CS2 em 2026: FURIA, MIBR e Pain nos mundiais - Pichau Arena",
+      "summary": " Balanço do cenário brasileiro de CS2 em 2026: FURIA, MIBR e Pain nos mundiais &nbsp;&nbsp; Pichau Arena ",
+      "source": "Pichau Arena",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KdzF1c0tGcUh6RFJwZWdSUWoxQ05KajZzcS1hUllsOXpJX2FqVUVaRjRRTWg2dmdKeG5hMHBvcnN4cXFfVmV0OW1LaTQ1dFlxMVU5azVPbm5FMnhOMkNYTmlUcFY2Um41dUt2a2x6N0xxQQ?oc=5",
+      "published_at": "2026-12-31T20:00:19+00:00",
+      "image_url": null
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
+      "game": "CS2",
+      "title": "Odyssey Cup 2026 é o torneio da Samsung de CS 2 - Flow Games",
+      "summary": " Odyssey Cup 2026 é o torneio da Samsung de CS 2 &nbsp;&nbsp; Flow Games ",
+      "source": "Flow Games",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TkVpRUpWc0JONWRZVzVHbTZzSjIzQlVFVFhzMkVHRGJ2QzUycV9hX1BMMWVWSm9BWWVGZUFBbkRIME5iVUNrUmZPVDBfdHJxcm1mbVEzZ1pmRlk1aERiZFV1cDZqcl9wc25TcUpoeFpudw?oc=5",
+      "published_at": "2026-12-31T02:52:53+00:00",
+      "image_url": null
+    }
+  ],
   "collection_notes": [
-    "CS2: HTTPError",
-    "CS2: HTTPError",
-    "League of Legends: HTTPError",
     "League of Legends: HTTPError",
     "Valorant: HTTPError",
-    "Valorant: HTTPError",
-    "Dota 2: HTTPError",
-    "Dota 2: HTTPError",
     "Rainbow Six Siege: HTTPError",
-    "Rainbow Six Siege: HTTPError"
+    "PUBG: Battlegrounds: HTTPError"
   ]
 }
